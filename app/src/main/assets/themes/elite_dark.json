@@ -1,0 +1,24 @@
+{
+  "name": "elite_dark",
+  "settings": [
+    {
+      "settings": {
+        "background": "#FF1A1A1B",
+        "foreground": "#FFC9D1D9",
+        "lineHighlight": "#0AFFFFFF",
+        "selection": "#3380D8FF",
+        "inactiveSelection": "#1180D8FF",
+        "caret": "#FF58A6FF",
+        "gutterForeground": "#FF484F58"
+      }
+    },
+    { "name": "Comments", "scope": "comment, comment.line", "settings": { "foreground": "#FF8B949E", "fontStyle": "italic" } },
+    { "name": "Strings", "scope": "string.quoted.double, string.quoted.single", "settings": { "foreground": "#FFA5D6FF" } },
+    { "name": "Directives", "scope": "keyword.css, keyword.control.directive", "settings": { "foreground": "#FF79C0FF", "fontStyle": "bold" } },
+    { "name": "Instructions", "scope": "keyword.control.statement, keyword.other.instruction", "settings": { "foreground": "#FFD2A8FF" } },
+    { "name": "Registers", "scope": "variable.parameter.register, constant.numeric", "settings": { "foreground": "#FFFFA657" } },
+    { "name": "Types", "scope": "storage.type, meta.return.type", "settings": { "foreground": "#FF7EE787" } },
+    { "name": "Labels", "scope": "token.debug-token, entity.name.label", "settings": { "foreground": "#FFFF7B72" } },
+    { "name": "Methods", "scope": "entity.name.function", "settings": { "foreground": "#FFD2A8FF" } }
+  ]
+}

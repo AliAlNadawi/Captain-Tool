@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:title="Search"
+        android:icon="@drawable/ic_search"
+        android:visible="false"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_night_mode"
+        android:title="Night Mode"
+        android:icon="@drawable/ic_brightness"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_orientation"
+        android:title="Horizontal Scroll"
+        android:icon="@drawable/ic_redo"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_share"
+        android:title="Share"
+        android:icon="@drawable/ic_share"
+        app:showAsAction="never" />
+
+</menu>

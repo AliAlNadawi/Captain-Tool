@@ -1,0 +1,70 @@
+{
+  "name": "MT Dark Pro",
+  "author": "Captain Tools",
+  "settings": [
+    {
+      "settings": {
+        "background": "#1A1C1E",
+        "foreground": "#A9B7C6",
+        "lineHighlight": "#323232",
+        "selection": "#402196F3"
+      }
+    },
+    {
+      "name": "Directives",
+      "scope": "keyword.control.directive, keyword.other.directive, keyword.control.statement",
+      "settings": {
+        "foreground": "#CC7832"
+      }
+    },
+    {
+      "name": "Instructions",
+      "scope": "keyword.other.instruction, entity.name.function, identifier.name",
+      "settings": {
+        "foreground": "#9876AA"
+      }
+    },
+    {
+      "name": "Registers",
+      "scope": "variable.parameter.register, constant.numeric.register, constant.numeric",
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": "string.quoted.double, string.quoted.single, literal",
+      "settings": {
+        "foreground": "#6A8759"
+      }
+    },
+    {
+      "name": "Comments",
+      "scope": "comment.line, comment.block, comment",
+      "settings": {
+        "foreground": "#629755"
+      }
+    },
+    {
+      "name": "Labels",
+      "scope": "entity.name.label, token.debug-token, annotation",
+      "settings": {
+        "foreground": "#629755"
+      }
+    },
+    {
+      "name": "Classes",
+      "scope": "entity.name.type.class, meta.return.type, attribute.name",
+      "settings": {
+        "foreground": "#4E9A06"
+      }
+    },
+    {
+      "name": "Numbers",
+      "scope": "constant.numeric.integer, constant.numeric.float, function.name",
+      "settings": {
+        "foreground": "#6897BB"
+      }
+    }
+  ]
+}

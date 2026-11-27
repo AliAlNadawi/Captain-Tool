@@ -1,0 +1,10 @@
+{
+  "name": "json",
+  "scopeName": "source.json",
+  "rules": [
+    { "type": "type", "regex": "\"(\\\\.|[^\"])*\"\\s*:" },
+    { "type": "string", "regex": "\"(\\\\.|[^\"])*\"" },
+    { "type": "keyword", "regex": "\\b(true|false|null)\\b" },
+    { "type": "number", "regex": "\\b\\d+(\\.\\d+)?\\b" }
+  ]
+}

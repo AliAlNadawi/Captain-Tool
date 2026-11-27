@@ -1,0 +1,11 @@
+{
+  "name": "xml",
+  "scopeName": "text.xml",
+  "rules": [
+    { "type": "comment", "regex": "<!--[\\s\\S]*?-->" },
+    { "type": "directive", "regex": "<\\?[^>]*\\?>" },
+    { "type": "keyword", "regex": "</?[a-zA-Z0-9_:-]+" },
+    { "type": "type", "regex": "[a-zA-Z0-9_:-]+=" },
+    { "type": "string", "regex": "\"(\\\\.|[^\"])*\"|'(\\\\.|[^'])*'" }
+  ]
+}

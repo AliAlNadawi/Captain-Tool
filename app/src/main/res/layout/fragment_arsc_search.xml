@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0F1117">
+
+    <!-- شريط البحث -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="6dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_search_field"
+            android:paddingStart="10dp"
+            android:paddingEnd="4dp">
+
+            <TextView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:text="⌕"
+                android:textColor="#3C4060"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:layout_marginEnd="6dp" />
+
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:hint="@string/search_resources_hint"
+                android:textColorHint="#2E3350"
+                android:textColor="#CDD2E8"
+                android:textSize="13sp"
+                android:background="@null"
+                android:singleLine="true"
+                android:inputType="text"
+                android:imeOptions="actionSearch"
+                android:fontFamily="sans-serif" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- ── Chips لفلترة النوع ── -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp"
+        android:scrollbars="none"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- الكل -->
+            <TextView
+                android:id="@+id/chipAll"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:text="All"
+                android:textColor="#CDD2E8"
+                android:textSize="11.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="6dp"
+                android:background="#4FC3F7"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- String -->
+            <TextView
+                android:id="@+id/chipString"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:text="String"
+                android:textColor="#CDD2E8"
+                android:textSize="11.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="6dp"
+                android:background="#2E3350"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Color -->
+            <TextView
+                android:id="@+id/chipColor"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:text="Color"
+                android:textColor="#CDD2E8"
+                android:textSize="11.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="6dp"
+                android:background="#2E3350"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Dimen -->
+            <TextView
+                android:id="@+id/chipDimen"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:text="Dimen"
+                android:textColor="#CDD2E8"
+                android:textSize="11.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginEnd="6dp"
+                android:background="#2E3350"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Bool -->
+            <TextView
+                android:id="@+id/chipBool"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:text="Bool"
+                android:textColor="#CDD2E8"
+                android:textSize="11.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:background="#2E3350"
+                android:clickable="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#12151E" />
+
+    <!-- نتائج البحث -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"
+        android:background="#0F1117" />
+
+</LinearLayout>

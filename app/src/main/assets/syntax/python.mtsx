@@ -1,0 +1,47 @@
+{
+    name: ["Python", ".py"]
+
+    comment: {
+        startsWith: "#"
+        addToContains: false
+    }
+
+    styles: [
+        "codetag"     #FF0000    #A8C023    @_
+        "comment"     #9C938A    #808080    @_
+        "default"     #282828    #A9B7C6    @_
+        "decorator"   #05A7B0    #BBB529    @_
+        "docstring"   #048600    #629755    @I
+        "dunder"      #3165C5    #B200B2    @_
+        "function"    #1E6F94    #FFCB6B    @_
+        "keyword"     #C70808    #CC7832    @_
+        "method"      #05A7B0    #8888C6    @_
+        "number"      #267F99    #6897BB    @_
+        "parameter"   #830000    #CA5936    @_
+        "shebang"     #000000    #F0F0F0    @BU
+        "string"      #499708    #6A8759    @_
+        "variable"    #3165C5    #94558D    @_
+    ]
+
+    defines: [
+        "alpha": /\b((?i)[a-z_]\w*)\b/
+        "escape": /\\(x[0-9A-Fa-f]{2}|[0-7]{1,3}|[\\"'abfnrtv]|u[0-9A-Fa-f]{4}|U00[0-1]0[0-9A-Fa-f]{4})/
+
+        "flo": {match: /(?<!\w)(?:(?:\.[0-9](?:_?[0-9])*|[0-9](?:_?[0-9])*\.[0-9](?:_?[0-9])*|[0-9](?:_?[0-9])*\.)(?:[eE][+-]?[0-9](?:_?[0-9])*)?|[0-9](?:_?[0-9])*(?:[eE][+-]?[0-9](?:_?[0-9])*))([jJ])?\b/ 0: "number" 1: "keyword"}
+        "dec": {match: /(?<![\w.])(?:[1-9](?:_?[0-9])*|0+|[0-9](?:_?[0-9])*\.?[0-9]*(?:_?[0-9])*([jJ])|0([0-9]+)(?![eE\.]))\b/ 0: "number" 1: "keyword"}
+
+        "#definition.keywords.python": {
+            match: keywordsToRegex(
+                "False await else import pass None break except in raise True" +
+                "class finally is return and continue for lambda try as def from" +
+                "nonlocal while assert del global not with async elif if or yield" +
+                "Ellipsis NotImplemented" +
+                "match case")
+            0: "keyword"
+        }
+    ]
+
+    contains: [
+        {include: "#definition.keywords.python"}
+    ]
+}

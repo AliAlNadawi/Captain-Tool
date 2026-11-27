@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="listItemMarginVertical" format="dimension" />
+    <attr name="listItemMarginHorizontal" format="dimension" />
+    <attr name="listItemPaddingVertical" format="dimension" />
+    <attr name="listItemPaddingHorizontal" format="dimension" />
+    <attr name="listItemCornerRadius" format="dimension" />
+    <attr name="listItemCornerRadiusInner" format="dimension" />
+    <attr name="listItemIndicatorWidth" format="dimension" />
+
+    <attr name="materialAlertViewStyle" format="reference" />
+    <attr name="materialAlertDialogListItemTextStyle" format="reference" />
+    <attr name="materialFullScreenAlertDialogTheme" format="reference" />
+    <attr name="materialSpinnerStyle" format="reference" />
+    <attr name="multiSelectionActionsView" format="reference" />
+
+    <attr name="topSwitchPreferenceStyle" format="reference" />
+    <attr name="alertPreferenceStyle" format="reference" />
+    <attr name="primaryButtonPreferenceStyle" format="reference" />
+
+    <attr name="fastScrollerEnabled" format="boolean" />
+
+    <declare-styleable name="FlowLayout">
+        <attr name="singleLine" format="boolean" />
+        <attr name="childSpacing" format="enum|dimension">
+            <enum name="auto" value="-65536" />
+        </attr>
+        <attr name="minChildSpacing" format="dimension" />
+        <attr name="childSpacingForLastRow" format="enum|dimension">
+            <enum name="auto" value="-65536" />
+            <enum name="align" value="-65537" />
+        </attr>
+        <attr name="rowSpacing" format="enum|dimension">
+            <enum name="auto" value="-65536" />
+        </attr>
+        <attr name="maxRows" format="integer" />
+        <attr name="rowVerticalGravity" format="enum">
+            <enum name="auto" value="-65536" />
+            <enum name="top" value="0x30" />
+            <enum name="center" value="0x10" />
+            <enum name="bottom" value="0x50" />
+        </attr>
+        <attr name="android:gravity" />
+        <attr name="listItem" format="reference" />
+        <attr name="itemCount" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="NestedScrollView">
+        <attr name="fastScrollerEnabled" />
+    </declare-styleable>
+
+    <declare-styleable name="SwipeRefreshLayout">
+        <attr name="progressBackgroundColor" format="color" />
+        <attr name="indicatorColor" format="color" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#121212"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_strings_filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:background="?attr/selectableItemBackground"
+            android:textColor="#EEEEEE"
+            app:iconTint="#AAAAAA"
+            app:icon="@drawable/filter_alt_24px"
+            android:text="Filter"
+            android:textSize="13sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_strings_replace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:background="?attr/selectableItemBackground"
+            android:text="Replace"
+            android:textColor="#EEEEEE"
+            app:iconTint="#AAAAAA"
+            app:icon="@drawable/ic_search_replace"
+            android:textSize="13sp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_strings_apply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:background="?attr/selectableItemBackground"
+            android:text="Apply changes"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#03A9F4"
+            app:iconTint="#03A9F4"
+            app:icon="@drawable/check_circle_24px"
+            android:visibility="gone" />
+</LinearLayout>

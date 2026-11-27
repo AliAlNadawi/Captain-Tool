@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tool_junk_cleaner" type="id" />
+    <item name="tool_debloater" type="id" />
+    <item name="tool_media_converter" type="id" />
+    <item name="tool_smart_gallery" type="id" />
+    <item name="tool_pdf_creator" type="id" />
+    <item name="tool_pdf_tools" type="id" />
+    <item name="tool_text_editor" type="id" />
+    <item name="tool_cloud" type="id" />
+    <item name="tool_manifest_editor" type="id" />
+    <item name="tool_merger" type="id" />
+    <item name="tool_call_recorder" type="id" />
+    <item name="tool_device_info" type="id" />
+    <item name="tool_key_management" type="id" />
+    <item name="undo" type="id" />
+    <item name="redo" type="id" />
+    <item name="save" type="id" />
+    <item name="navigation" type="id" />
+    <item name="edit_menu" type="id" />
+    <item name="smali2java" type="id" />
+    <item name="smali_instruction" type="id" />
+    <item name="jumpToLine" type="id" />
+    <item name="read_only" type="id" />
+    <item name="wrap_text" type="id" />
+    <item name="action_compile" type="id" />
+    <item name="action_preferences" type="id" />
+    <item name="action_exit" type="id" />
+    <item name="close" type="id" />
+    <item name="search" type="id" />
+    <item name="copy_line" type="id" />
+    <item name="cut_line" type="id" />
+    <item name="delete_line" type="id" />
+    <item name="empty_line" type="id" />
+    <item name="duplicate_line" type="id" />
+    <item name="convert_uppercase" type="id" />
+    <item name="convert_lowercase" type="id" />
+    <item name="increase_indent" type="id" />
+    <item name="decrease_indent" type="id" />
+    <item name="toggle_comment" type="id" />
+    <item name="strings_list" type="id" />
+</resources>

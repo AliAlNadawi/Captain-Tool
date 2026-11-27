@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- FOLDER REDESIGN: ADJUSTED DOCUMENT HEIGHT -->
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.92"
+        android:scaleY="0.92"
+        android:translateY="-3.5">
+
+        <!-- 1. FOLDER BACK: Deep Structure -->
+        <path
+            android:pathData="M26,35 C26,32.8 27.8,31 30,31 L48,31 C50,31 51,32 52,33 L56,37 L78,37 C80.2,37 82,38.8 82,41 L82,80 C82,82.2 80.2,84 78,84 L30,84 C27.8,84 26,82.2 26,80 Z"
+            android:fillColor="#1A1A1A" />
+
+        <!-- 2. DOCUMENTS (Reduced Height) -->
+        <!-- Document 1: Solid Blue (Background) -->
+        <group>
+            <!-- Paper Base -->
+            <path
+                android:pathData="M32,50 L32,37 C32,36 33,35 34,35 L50,35 L58,43 L58,50 Z"
+                android:fillColor="#007AFF" />
+            <!-- Folded Corner (Large & Clear) -->
+            <path
+                android:pathData="M50,35 L50,43 L58,43 Z"
+                android:fillColor="#47A1FF" />
+            <!-- Simple Bold Lines -->
+            <path
+                android:pathData="M37,40 L45,40 M37,45 L53,45"
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="2.5"
+                android:strokeLineCap="round" />
+        </group>
+
+        <!-- Document 2: Solid White (Foreground - Tucked Inside) -->
+        <group>
+            <!-- Shadow for separation -->
+            <path
+                android:pathData="M40,42 L42,42 L42,50 L40,50 Z"
+                android:fillColor="#40000000" />
+            <!-- Paper Base (Narrower to stay inside folder) -->
+            <path
+                android:pathData="M42,50 L42,42 C42,41 43,40 44,40 L70,40 L78,48 L78,50 Z"
+                android:fillColor="#FFFFFF" />
+            <!-- Folded Corner (Large & Clear) -->
+            <path
+                android:pathData="M70,40 L70,48 L78,48 Z"
+                android:fillColor="#E0E0E0" />
+            <!-- Simple Bold Lines -->
+            <path
+                android:pathData="M48,44 L58,44 M48,47 L72,47"
+                android:strokeColor="#007AFF"
+                android:strokeWidth="2.5"
+                android:strokeLineCap="round" />
+        </group>
+
+        <!-- 3. FOLDER FRONT COVER (Refined Open Look) -->
+        <!-- Front Flap: Connected and Leaning -->
+        <path
+            android:pathData="M26,80 L26,54 C26,51 28,49 31,49 L77,49 C80,49 82,51 82,54 L82,80 C82,82.2 80.2,84 78,84 L30,84 C27.8,84 26,82.2 26,80 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="54"
+                    android:startY="49"
+                    android:endX="54"
+                    android:endY="84"
+                    android:type="linear">
+                    <item android:offset="0" android:color="#3A3A3A" />
+                    <item android:offset="0.6" android:color="#1A1A1A" />
+                    <item android:offset="1" android:color="#000000" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Polished Top Edge Highlight -->
+        <path
+            android:pathData="M31,49.5 L77,49.5"
+            android:strokeWidth="1.2"
+            android:strokeColor="#4DFFFFFF"
+            android:strokeLineCap="round" />
+
+        <!-- 4. BRANDING (Centered C-Logo) -->
+        <group
+            android:pivotX="54"
+            android:pivotY="68"
+            android:scaleX="1.2"
+            android:scaleY="1.2">
+            <!-- Professional Modern "C" Logo with Yellow to Nut Gradient -->
+            <path
+                android:pathData="M46,68 C46,63.5 49.5,60 54,60 C56.5,60 58.5,61 60,62.5 L57,65.5 C56.2,64.7 55.2,64.2 54,64.2 C51.8,64.2 50,66 50,68.2 C50,70.4 51.8,72.2 54,72.2 C55.2,72.2 56.2,71.7 57,70.9 L60,73.9 C58.5,75.4 56.5,76.4 54,76.4 C49.5,76.4 46,72.9 46,68.4 Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:startX="46"
+                        android:startY="60"
+                        android:endX="60"
+                        android:endY="76.4"
+                        android:type="linear">
+                        <item android:offset="0" android:color="#FFD700" />
+                        <item android:offset="1" android:color="#8B4513" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+        </group>
+
+        <!-- Glossy Sweep -->
+        <path
+            android:pathData="M26,65 L55,45 L75,45 L26,80 Z"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.03" />
+
+    </group>
+
+</vector>

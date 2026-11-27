@@ -1,0 +1,41 @@
+{
+    name: ["XML", ".xml", ".kml", ".plist"]
+    styles: [
+        "tagNameBracket", #000000, #E8BF6A
+    ]
+    comment: {startsWith: "<!--", endsWith: "-->"}
+    bracketPairs: ["<>", "{}", "[]", "()"]
+
+    defines: [
+        "tagName": /[a-zA-Z_][\w:\.\-]*/
+
+        "attrContent": [
+            {match: /[a-zA-Z_][\w\.\-]*/, 0: "attrName"}
+            {match: /\s*=\s*/, 0: "string"}
+            {
+                style: "propVal"
+                start: {match: /"/}
+                end: {match: /"|$/}
+            }
+        ]
+    ]
+
+    contains: [
+        {
+            start: {match: /<\?(xml)/, 0: "tagNameBracket", 1: "tagName"}
+            end: {match: /\?>/, 0: "tagNameBracket"}
+            style: "meta"
+        }
+        {
+            start: {match: /<(/ + include("tagName") + /)/, 0: "tagNameBracket", 1: "tagName"}
+            end: {match: /\/?>|$/, 0: "tagNameBracket"}
+            contains: [{include: "attrContent"}]
+        }
+        {
+            match: /<\/(/ + include("tagName") + /)\s*>/
+            0: "tagNameBracket"
+            1: "tagName"
+        }
+    ]
+    codeFormatter: #BUILT_IN_XML_FORMATTER#
+}

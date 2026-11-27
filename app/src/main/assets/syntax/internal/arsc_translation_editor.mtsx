@@ -1,0 +1,76 @@
+{
+    name: ["ArscTranslationEditor"]
+    styles: [
+        "default", #EE000000, #EED0D0D0
+        "tagNameBracket", #000000, #E8BF6A
+    ]
+    bracketPairs: ["<>", "{}", "[]", "()"]
+
+    defines: [
+        "colorMatcher": {
+            match: /(?<![;&])#([a-fA-F0-9]{3,8})\b/, 0: "parseColor(auto,1,HEX)"
+        }
+
+        "tagName": /[a-zA-Z_][\w:\.\-]*/
+
+        "attrContent": [
+            {
+                match: /(xmlns:)([a-zA-Z_][\w\.\-]*)/
+                1: "attrName"
+                2: "namespace"
+            }
+            {
+                match: /([a-zA-Z_][\w\.\-]*)(:[a-zA-Z_][\w\.\-]*)/
+                1: "namespace"
+                2: "attrName"
+            }
+            {match: /[a-zA-Z_][\w\.\-]*/, 0: "attrName"}
+            {match: /\s*=\s*/, 0: "string"}
+            {
+                style: "propVal"
+                start: {match: /"/}
+                end: {match: /"|$/}
+                contains: [
+                    {include: "colorMatcher"}
+                    {match: /&([a-zA-Z_][\w:\.\-]*|#\d+|#x[0-9a-fA-F]+);/, 0: "strEscape"}
+                    {match: /&/, 0: "error"}
+                ]
+            }
+            {
+                style: "propVal"
+                start: {match: /'/}
+                end: {match: /'|$/}
+                contains: [
+                    {include: "colorMatcher"}
+                    {match: /&([a-zA-Z_][\w:\.\-]*|#\d+|#x[0-9a-fA-F]+);/, 0: "strEscape"}
+                    {match: /&/, 0: "error"}
+                ]
+            }
+        ]
+    ]
+
+    contains: [
+        {
+            match: /(?s)<!--.*?-->/
+            0: "comment"
+        }
+        {
+            start: {match: /<!\[CDATA\[/, 0: "meta"}
+            end: {match: /\]\]>/, 0: "meta"}
+            style: "string"
+        }
+        {
+            start: {match: /<(/ + include("tagName") + /)/, 0: "tagNameBracket", 1: "tagName"}
+            end: {match: /\/?>|$/, 0: "tagNameBracket"}
+            contains: [{include: "attrContent"}]
+        }
+        {
+            match: /<\/(/ + include("tagName") + /)\s*>/
+            0: "tagNameBracket"
+            1: "tagName"
+        }
+        {match: /&([a-zA-Z_][\w:\.\-]*|#\d+|#x[0-9a-fA-F]+);/, 0: "strEscape"}
+        {match: /&/, 0: "error"}
+        {include: "colorMatcher"}
+    ]
+}

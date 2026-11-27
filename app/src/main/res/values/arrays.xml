@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="archive_formats">
+        <item>ZIP</item>
+        <item>7Z</item>
+        <item>TAR</item>
+        <item>GZ</item>
+    </string-array>
+
+    <string-array name="compression_levels">
+        <item>@string/level_none</item>
+        <item>@string/level_fastest</item>
+        <item>@string/level_fast</item>
+        <item>@string/level_normal</item>
+        <item>@string/level_maximum</item>
+        <item>@string/level_ultra</item>
+    </string-array>
+
+    <string-array name="compression_methods">
+        <item>Deflate</item>
+        <item>LZMA</item>
+        <item>BZIP2</item>
+        <item>ZSTD</item>
+    </string-array>
+
+    <string-array name="encryption_methods">
+        <item>@string/encryption_none</item>
+        <item>@string/encryption_data</item>
+        <item>@string/encryption_data_names</item>
+    </string-array>
+
+    <string-array name="split_sizes">
+        <item>@string/no</item>
+        <item>10 MB</item>
+        <item>100 MB</item>
+        <item>700 MB (CD)</item>
+        <item>2 GB</item>
+        <item>4 GB (FAT32)</item>
+    </string-array>
+</resources>

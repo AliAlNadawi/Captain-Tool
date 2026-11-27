@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_start_here"
+        android:icon="@drawable/ic_save"
+        android:title="@string/start_app_here" />
+    <item
+        android:id="@+id/menu_show_hidden"
+        android:title="@string/show_hidden_files"
+        android:checkable="true" />
+    <item
+        android:id="@+id/menu_select_all"
+        android:title="@string/menu_select_all"
+        android:icon="@drawable/ic_select_all_pro" />
+    <item
+        android:id="@+id/menu_customization"
+        android:title="@string/customization"
+        android:icon="@drawable/ic_settings_dropdown" />
+</menu>

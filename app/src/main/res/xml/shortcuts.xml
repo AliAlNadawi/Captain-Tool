@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_apps"
+        android:enabled="true"
+        android:icon="@drawable/ic_apk"
+        android:shortcutShortLabel="@string/installed_apps">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.captain.tools"
+            android:targetClass="io.captain.tools.ui.apps.AppsActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_internal"
+        android:enabled="true"
+        android:icon="@drawable/ic_storage"
+        android:shortcutShortLabel="@string/storage">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.captain.tools"
+            android:targetClass="io.captain.tools.ui.main.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_settings"
+        android:enabled="true"
+        android:icon="@drawable/ic_settings"
+        android:shortcutShortLabel="@string/settings">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.captain.tools"
+            android:targetClass="io.captain.tools.ui.common.SettingsActivity" />
+    </shortcut>
+</shortcuts>
+

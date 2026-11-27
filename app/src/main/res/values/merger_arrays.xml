@@ -1,0 +1,10 @@
+<resources>
+    <string-array name="merger_langs_display">
+        <item>العربية</item>
+        <item>English</item>
+    </string-array>
+    <string-array name="merger_langs">
+        <item>ar</item>
+        <item>en</item>
+    </string-array>
+</resources>

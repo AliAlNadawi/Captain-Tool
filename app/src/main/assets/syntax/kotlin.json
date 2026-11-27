@@ -1,0 +1,11 @@
+{
+  "name": "kotlin",
+  "scopeName": "source.kotlin",
+  "rules": [
+    { "type": "comment", "regex": "//.*|/\\*[\\s\\S]*?\\*/" },
+    { "type": "string", "regex": "\"\"\"[\\s\\S]*?\"\"\"|\"(\\\\.|[^\"])*\"" },
+    { "type": "keyword", "regex": "\\b(val|var|fun|class|object|interface|package|import|return|if|else|when|while|for|try|catch|finally|throw|is|as|null|true|false|this|super|override|open|private|protected|public|internal|inline|crossinline|noinline|suspend|companion|sealed|data|enum)\\b" },
+    { "type": "type", "regex": "\\b[A-Z][a-zA-Z0-9_]*\\b" },
+    { "type": "number", "regex": "\\b0x[0-9a-fA-F]+L?\\b|\\b\\d+(\\.\\d+)?f?L?\\b" }
+  ]
+}

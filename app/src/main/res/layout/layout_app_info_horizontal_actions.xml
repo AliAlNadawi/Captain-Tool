@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:scrollbars="none"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOpenApp"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/open"
+            android:textColor="@color/success"
+            app:icon="@android:drawable/ic_media_play"
+            app:iconTint="@color/success" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShareApk"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/share"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_share"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnExtractApk"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/system_apps_extract"
+            android:textColor="@color/success"
+            app:icon="@drawable/ic_save"
+            app:iconTint="@color/success" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFreezeApp"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/freeze"
+            android:textColor="@color/warning"
+            app:icon="@drawable/ic_lock"
+            app:iconTint="@color/warning" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnForceStop"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/stop"
+            android:textColor="@color/error"
+            app:icon="@drawable/ic_undo"
+            app:iconTint="@color/error" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAppOps"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="App Ops"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_manage"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSsaid"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SSAID"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_fingerprint"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUsage"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Usage"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_hourglass"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnActivities"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activities"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_doc_code"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnServices"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/services"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_doc_code"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReceivers"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/receivers"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_doc_code"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnProviders"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/providers"
+            android:textColor="@color/info"
+            app:icon="@drawable/ic_doc_code"
+            app:iconTint="@color/info" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUninstall"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/uninstall"
+            android:textColor="@color/error"
+            app:icon="@drawable/ic_delete"
+            app:iconTint="@color/error" />
+
+    </LinearLayout>
+</HorizontalScrollView>

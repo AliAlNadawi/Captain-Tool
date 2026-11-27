@@ -1,0 +1,2943 @@
+#Collected by @developer-krushna.
+#Join Telegram Channel @Modder_Hub for more updates..
+#List covers Android permissions from API 1 to API 37 (Android 17). Last update: 18 Aug 2026
+
+android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+Allows an app to request to ignore battery optimizations.
+
+android.permission.ACCESS_CHECKIN_PROPERTIES
+Read and write access to the "properties" table in the checkin database, which values can be modified for upload (Android 1.0).
+
+android.permission.ACCESS_COARSE_LOCATION
+Allows an app to access approximate location (network-based) (Android 1.0).
+
+android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+Run foreground service with the type "mediaProjection"
+
+android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED
+Run foreground service with the type "systemExempted"
+
+android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+Run foreground service with the type "specialUse"
+
+android.permission.ACCESS_SUPERUSER
+Allows application to gain superuser access
+
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+Run foreground service with the type "mediaPlayback"
+
+android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+Read user selected image and video files from shared storage
+
+android.permission.ACCESS_FINE_LOCATION
+Access precise location (Android 1.0).
+
+android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+Access extra location provider commands (Android 1.0).
+
+android.permission.ACCESS_MOCK_LOCATION
+Acquire mock location information
+
+android.permission.ACCESS_NETWORK_STATE
+View network connections (Android 1.0).
+
+android.permission.ACCESS_SURFACE_FLINGER
+Utilize SurfaceFlinger's low-level features
+
+android.permission.ACCESS_WIFI_STATE
+Access Wi-Fi network state information (Android 1.0).
+
+android.permission.ADD_SYSTEM_SERVICE
+Publish system-level services
+
+android.permission.BATTERY_STATS
+Update battery statistics (Android 1.0).
+
+android.permission.CREDENTIAL_MANAGER_SET_ORIGIN
+Allows a browser to invoke credential manager APIs on behalf of another RP.
+
+android.permission.BLUETOOTH
+Pair with Bluetooth devices
+
+android.permission.BLUETOOTH_ADMIN
+Access Bluetooth settings
+
+android.permission.BRICK
+Request the ability to disable the device (very dangerous)
+
+android.permission.BROADCAST_PACKAGE_REMOVED
+Broadcast an intent after an app package has been removed
+
+android.permission.BROADCAST_STICKY
+Send sticky broadcasts
+
+android.permission.CALL_PHONE
+☠️ Make phone calls
+
+android.permission.CALL_PRIVILEGED
+☠️ Make calls to any number, including emergency numbers
+
+android.permission.CAMERA
+💀 Take pictures or videos
+
+android.permission.CHANGE_COMPONENT_ENABLED_STATE
+Change the enable state of a component
+
+android.permission.CHANGE_CONFIGURATION
+Modify current configuration, such as localization
+
+android.permission.CHANGE_NETWORK_STATE
+Change network connectivity status
+
+android.permission.CHANGE_WIFI_STATE
+Connect to or disconnect from Wi-Fi
+
+android.permission.CLEAR_APP_CACHE
+Clear cache from all installed apps on the device
+
+android.permission.CLEAR_APP_USER_DATA
+Clear user data
+
+android.permission.CONTROL_LOCATION_UPDATES
+Enable or prevent location update prompts from the wireless module
+
+android.permission.DELETE_CACHE_FILES
+Delete cache files
+
+android.permission.DETECT_SCREEN_CAPTURE
+Allows an app to get notified when a screen capture of its windows is attempted.
+
+android.permission.DETECT_SCREEN_RECORDING
+Allows an app to get notified when it is being recorded.
+
+android.permission.DELETE_PACKAGES
+Delete packages
+
+android.permission.DEVICE_POWER
+Access low-level power management
+
+android.permission.DIAGNOSTIC
+Read and write to diagnostic resources
+
+android.permission.DISABLE_KEYGUARD
+Disable keyguard lock
+
+android.permission.DELIVER_COMPANION_MESSAGES
+Allows an app to deliver companion messages to system
+
+android.permission.DUMP
+Retrieve state dump information from system services
+
+android.permission.EXPAND_STATUS_BAR
+Expand or collapse the status bar
+
+android.permission.FACTORY_TEST
+Run as a factory test application, under the root user
+
+android.permission.FLASHLIGHT
+Access the flashlight
+
+android.permission.FORCE_BACK
+Force a back operation on top-level activities
+
+android.permission.FOREGROUND_SERVICE_DATA_SYNC
+Allows the app to synchronize data with other services while its foreground service is running.
+
+android.permission.FOTA_UPDATE
+May be a reserved permission
+
+android.permission.GET_ACCOUNTS
+Find accounts on the device
+
+android.permission.GET_ACCOUNTS_PRIVILEGED
+Allows access to the list of accounts in the Accounts Service
+
+android.permission.GET_PACKAGE_SIZE
+Measure application storage space
+
+android.permission.GET_TASKS
+Retrieve information about currently running apps
+
+android.permission.HARDWARE_TEST
+Access hardware
+
+android.permission.HIDE_OVERLAY_WINDOWS
+Allows an app to prevent non-system-overlay windows from being drawn on top of it
+
+android.permission.INJECT_EVENTS
+Intercept user actions such as keystrokes, touch, trackball events, etc.
+
+android.permission.INSTALL_LOCATION_PROVIDER
+Install location providers
+
+android.permission.INSTALL_PACKAGES
+Install packages
+
+android.permission.INSTALL_PACKAGES_AS_REGISTERED_APP_STORE
+Permission to allow installing and updating apps as a registered app store.
+
+android.permission.INTERNAL_SYSTEM_WINDOW
+Open windows using the system UI
+
+android.permission.INTERNET
+Have full internet access
+
+android.permission.MANAGE_APP_TOKENS
+Manage application tokens in the window manager
+
+android.permission.MASTER_CLEAR
+May be to clear all data, similar to a factory reset
+
+android.permission.MODIFY_AUDIO_SETTINGS
+Change your audio settings
+
+android.permission.MODIFY_PHONE_STATE
+Modify phone state, such as power, user interface, etc.
+
+android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+Mount and unmount file systems on removable storage
+
+android.permission.PERSISTENT_ACTIVITY
+Make application always run
+
+android.permission.PROCESS_OUTGOING_CALLS
+💀 Reroute outgoing calls
+
+android.permission.PROVIDE_OWN_AUTOFILL_SUGGESTIONS
+Allows an application to display its suggestions using the autofill framework.
+
+android.permission.PROVIDE_PRIVATE_COMPUTE_SERVICES
+Allows an application to act as Private Compute Services, which allows the application to communicate with Private Compute Core components (Android 17).
+
+android.permission.READ_CALENDAR
+Read calendar events and details
+
+android.permission.READ_CONTACTS
+Read contact data
+
+android.permission.READ_FRAME_BUFFER
+Capture screen wave or more general access to frame buffer data
+
+android.permission.READ_INPUT_STATE
+Return current key states
+
+android.permission.READ_LOGS
+Read low-level system log files
+
+android.permission.READ_OWNER_DATA
+Read owner data
+
+android.permission.READ_SMS
+☠️ Read text messages
+
+android.permission.READ_SYNC_SETTINGS
+Read synchronization settings
+
+android.permission.READ_SYNC_STATS
+Read synchronization stats
+
+android.permission.READ_SYSTEM_PREFERENCES
+Allows an application to access the Settings Preference services to read settings exposed by the system Settings app and system apps that contribute settings surfaced by the Settings app (Android 16).
+
+com.android.voicemail.permission.READ_VOICEMAIL
+Allows an application to read voicemails in the system.
+
+android.permission.REBOOT
+Allows an app to reboot/re-start the device.
+
+android.permission.RECEIVE_BOOT_COMPLETED
+Boot startup
+
+android.permission.RECEIVE_MMS
+☠️ Receive messages (MMS)
+
+android.permission.RECEIVE_SMS
+☠️ Receive messages (SMS)
+
+android.permission.RECEIVE_WAP_PUSH
+Allows an app to receive WAP push messages.
+
+android.permission.RECORD_AUDIO
+Record audio
+
+android.permission.REORDER_TASKS
+Reorder running apps
+
+android.permission.REPOSITION_SELF_WINDOWS
+Allows an application to programmatically move and resize its tasks when the system is in a state that allows such operations, e.g. in a desktop-like environment. It is only extended to the default browser and OEM specific signature apps (Android 17).
+
+android.permission.RESTART_PACKAGES
+Restart other apps
+
+android.permission.SEND_SMS
+☠️ Send text messages
+
+android.permission.SET_ACTIVITY_WATCHER
+Monitor or control activities that have been launched in the system
+
+android.permission.SET_ALWAYS_FINISH
+Control whether activities are immediately finished when put in the background
+
+android.permission.SET_ANIMATION_SCALE
+Modify global animation scale
+
+android.permission.SET_DEBUG_APP
+Configure an app for debugging
+
+android.permission.SET_ORIENTATION
+Low-level access to setting the screen orientation and actual rotation
+
+android.permission.SET_PREFERRED_apps
+Modify the list parameters of PackageManager.addPackageToPreferred() and PackageManager.removePackageFromPreferred() methods
+
+android.permission.SET_PROCESS_FOREGROUND
+Force the current running application to the foreground
+
+android.permission.SET_PROCESS_LIMIT
+Set the maximum number of running processes
+
+android.permission.SET_TIME_ZONE
+Set the time zone
+
+android.permission.SET_WALLPAPER
+Set wallpaper
+
+android.permission.SET_WALLPAPER_HINTS
+Adjust your wallpaper size
+
+android.permission.SHOW_POWER_MENU
+Permission needed to request to show the Power Menu (Android 17).
+
+android.permission.SHOW_POWER_MENU_PRIVILEGED
+Permission needed to request to show the Power Menu (Android 17).
+
+android.permission.SIGNAL_PERSISTENT_PROCESSES
+Request to send signals to all visible processes
+
+android.permission.SMS_FINANCIAL_TRANSACTIONS
+Allows financial apps to read filtered sms messages. Protection level: signature|appop Android 10 - Android 12.
+
+android.permission.STATUS_BAR
+Open, close, or disable the status bar and its icons
+
+android.permission.SUBSCRIBED_FEEDS_READ
+Access subscribed RSS Feed content provider
+
+android.permission.SUBSCRIBED_FEEDS_WRITE
+This setting is reserved by the system for future use
+
+android.permission.SYSTEM_ALERT_WINDOW
+This app can appear on top of other apps
+
+android.permission.VIBRATE
+Control vibration
+
+android.permission.WAKE_LOCK
+Prevent the phone from going to sleep
+
+android.permission.WRITE_APN_SETTINGS
+Write APN settings
+
+android.permission.WRITE_CALENDAR
+Add or modify calendar events
+
+android.permission.WRITE_CONTACTS
+Modify your contacts
+
+android.permission.WRITE_GSERVICES
+Modify Google service map
+
+android.permission.WRITE_OWNER_DATA
+Write but not read owner data
+
+android.permission.WRITE_SETTINGS
+Modify system settings
+
+android.permission.WRITE_SMS
+☠️ Write text messages
+
+android.permission.WRITE_SYNC_SETTINGS
+Enable or disable synchronization
+
+android.permission.WRITE_SYSTEM_PREFERENCES
+Allows an application to access the Settings Preference services to write settings values exposed by the system Settings app and system apps that contribute settings surfaced in the Settings app (Android 16).
+
+android.permission.WRITE_USER_DICTIONARY
+Add new words to the user dictionary
+
+android.permission.WRITE_SOCIAL_STREAM
+Modify the social stream
+
+android.permission.WRITE_SECURE_SETTINGS
+Modify secure system settings
+
+android.permission.WRITE_PROFILE
+Allows writing user profile data.
+
+android.permission.WRITE_EXTERNAL_STORAGE
+Modify or delete the contents of your shared storage space
+
+android.permission.WRITE_CALL_LOG
+☠️ Create/modify/delete call log entries
+
+android.permission.USE_SIP
+Allows an app to use SIP service for VoIP.
+
+android.permission.USE_CREDENTIALS
+Request authentication tokens from the AccountManager
+
+android.permission.UPDATE_DEVICE_STATS
+Update device statistics
+
+android.permission.TRANSMIT_IR
+Transmit infrared
+
+android.permission.SET_TIME
+Set system time
+
+android.permission.SET_POINTER_SPEED
+Cannot be obtained by third-party apps; system permission
+
+android.permission.SEND_RESPOND_VIA_MESSAGE
+💀 Send an instant text message reply using your app during incoming calls
+
+android.permission.READ_USER_DICTIONARY
+Get data from a provider; apps need "read access permission" for the corresponding provider
+
+android.permission.READ_SOCIAL_STREAM
+Read the user's social stream
+
+android.permission.READ_PROFILE
+Access user personal profile
+
+android.permission.READ_PHONE_STATE
+💀 Read phone status and identity
+
+android.permission.READ_EXTERNAL_STORAGE
+Read the contents of your shared storage space
+
+android.permission.READ_CALL_LOG
+☠️ Read call log entries
+
+android.permission.READ_COLOR_ZONES
+Allows an application to read the aggregated color zones on the screen for use cases like TV ambient backlight usages (Android 16).
+
+android.permission.NFC
+Perform NFC near field communication operations
+
+android.permission.NFC_PREFERRED_PAYMENT_INFO
+Allows applications to receive NFC preferred payment service information.
+
+android.permission.NFC_TRANSACTION_EVENT
+Allows applications to receive NFC transaction events.
+
+android.permission.OVERRIDE_MEDIA_SESSION_OWNER
+Allows an application to override the owner of a MediaSession (Android 17).
+
+android.permission.MOUNT_FORMAT_FILESYSTEMS
+Format removable file systems, such as formatting a SD card
+
+android.permission.MEDIA_CONTENT_CONTROL
+Access to know what is playing and control its content, not used by third-party apps
+
+android.permission.MEDIA_ROUTING_CONTROL
+Allows an application to control the routing of media apps (Android 15).
+
+android.permission.MANAGE_DOCUMENTS
+Manage access to documents Android 4.4 (KitKat).
+
+android.permission.MANAGE_ACCOUNTS
+Manage the list of accounts in the AccountManager
+
+android.permission.LOCATION_HARDWARE
+Use location hardware features, not used by third-party apps
+
+android.permission.LOCK_APPS
+Permission granted to apps holding the RoleManager.ROLE_HOME role that allows them to enable app lock. This is also granted to the recents component, which is typically the system launcher, to ensure a consistent user experience. App Lock is a feature that allows users to require authentication before opening apps.
+
+android.permission.MANAGE_ASSISTANT_AUDIO
+Allows control of audio behavior related to Assistant experiences, including routing, mode change and volume control of the Assistant audio stream.
+
+android.permission.MANAGE_CONTACTS
+Allows an application to manage user's contacts. Intended to be used by a limited number of apps that need full management capabilities.
+
+android.permission.KILL_BACKGROUND_PROCESSES
+Call killBackgroundProcesses(String) to terminate background processes
+
+android.permission.GLOBAL_SEARCH
+Global search capabilities across the system
+
+android.permission.GET_TOP_ACTIVITY_INFO
+Retrieve private information about the current top activity, not used by third-party apps
+
+android.permission.CHANGE_WIFI_MULTICAST_STATE
+Receive Wi-Fi multicast
+
+android.permission.CAPTURE_VIDEO_OUTPUT
+Capture video output, not used by third-party apps
+
+android.permission.CAPTURE_SECURE_VIDEO_OUTPUT
+Capture secure video output, not used by third-party apps
+
+android.permission.CAPTURE_AUDIO_OUTPUT
+Capture audio output, not used by third-party apps
+
+android.permission.BROADCAST_WAP_PUSH
+Broadcast an intent when a WAP PUSH is received
+
+android.permission.BROADCAST_SMS
+☠️ Broadcast an intent when an SMS is received
+
+android.permission.BLUETOOTH_PRIVILEGED
+💀 Pair with Bluetooth devices without user interaction
+
+android.permission.BIND_WALLPAPER
+Must be requested through the WallpaperService. Only the system can use this
+
+android.permission.BIND_VPN_SERVICE
+Bind to a VPN service
+
+android.permission.BIND_TEXT_SERVICE
+Must be required by a TextService (e.g., SpellcheckerService) to ensure that only the system can bind to it
+
+android.permission.BIND_REMOTEVIEWS
+Must be requested through RemoteViewsService. Only the system can use this
+
+android.permission.BIND_PRINT_SERVICE
+Must be required by a PrintService to ensure that only the system can bind to it
+
+android.permission.BIND_NOTIFICATION_LISTENER_SERVICE
+Must be required by a NotificationListenerService to ensure that only the system can bind to it
+
+android.permission.BIND_NFC_SERVICE
+Must be ensured by HostApduService or OffHostApduService that only the system can bind to it
+
+android.permission.BIND_INPUT_METHOD
+☠️ Request an InputMethodService Android 1.5 (Cupcake).
+
+android.permission.BIND_DEVICE_ADMIN
+☠️ Request to become a device administrator Android 2.2 (Froyo).
+
+android.permission.BIND_APPWIDGET
+Allows an app to tell the AppWidget service to access apps's widget data (Android 1.5 (Cupcake).
+
+android.permission.BIND_ACCESSIBILITY_SERVICE
+Request an AccessibilityService (Android 4.1 (Jelly Bean).
+
+android.permission.AUTHENTICATE_ACCOUNTS
+Allows an app to act as an AccountAuthenticator for the AccountManager.
+
+android.permission.ACCOUNT_MANAGER
+Access account authentication credentials, primarily for GMail account information. Only accessible by system-level processes (Android 2.0 Eclair).
+
+com.android.browser.permission.READ_HISTORY_BOOKMARKS
+Read browser's favorites and history.
+
+com.android.alarm.permission.SET_ALARM
+Set alarm reminders.
+
+com.android.browser.permission.WRITE_HISTORY_BOOKMARKS
+Write to browser history or bookmarks but does not allow reading.
+
+com.android.launcher.permission.INSTALL_SHORTCUT
+Install shortcut.
+
+com.android.launcher.permission.UNINSTALL_SHORTCUT
+Remove shortcut.
+
+com.android.voicemail.permission.ADD_VOICEMAIL
+Allows an app to add voicemails into the system (Android 4.0–4.0.2 (Ice Cream Sandwich).
+
+android.permission.REQUEST_INSTALL_PACKAGES
+Request installation of packages.
+
+android.permission.REQUEST_DELETE_PACKAGES
+Request deletion of packages.
+
+android.permission.READ_INSTALL_SESSIONS
+Read installation sessions.
+
+android.permission.READ_CELL_BROADCASTS
+Read cell broadcasts.
+
+android.permission.NEARBY_WIFI_DEVICES
+Interact with nearby WLAN devices.
+
+android.permission.USE_FINGERPRINT
+Use fingerprint hardware.
+
+android.permission.USE_BIOMETRIC
+(deprecated) Use fingerprint authentication.
+
+android.permission.FOREGROUND_SERVICE
+Run foreground service (Android 9).
+
+android.permission.QUERY_ALL_PACKAGES
+Allows an app to query all installed packages (Android 11+)
+
+android.permission.QUERY_APP_USAGE
+Allows the holder to query app usage stats.
+
+android.permission.RANGING
+Required to be able to range to devices using generic ranging module (Android 16).
+
+android.permission.ACCESS_BACKGROUND_LOCATION
+Allows an app to access location in the background (Android 10+).
+
+android.permission.ACTIVITY_RECOGNITION
+Allows an app to recognize and access the user's physical activity (Android 10).
+
+android.permission.ACCESS_MEDIA_LOCATION
+Allows an app to access geographic location embedded in the user's shared photos and videos (Android 10).
+
+android.permission.UWB_RANGING
+Allows an app to use Ultra Wideband (UWB) technology to measure the distance to other devices.
+
+android.permission.BLUETOOTH_SCAN
+Allows an app to scan for Bluetooth devices, requiring either location visibility or BLUETOOTH_ADMIN permission (Android 12).
+
+android.permission.BLUETOOTH_CONNECT
+Allows an app to connect to paired Bluetooth devices (Android 12).
+
+android.permission.MANAGE_EXTERNAL_STORAGE
+Allows read and write access to all shared storage content (Android 11).
+
+android.permission.BLUETOOTH_ADVERTISE
+Allows an app to broadcast via Bluetooth (Android 12).
+
+android.permission.REQUIRE_MANAGED_USER_SPLIT
+This permission indicates that apps requires the ability to run within a managed profile or work profile.
+
+android.permission.USE_BACKGROUND_EXECUTION_WITHOUT_FOREGROUND
+Allows apps to execute tasks in the background without showing a persistent notification.
+
+android.permission.ANSWER_PHONE_CALLS
+☠️ Allows an app to answer incoming phone calls (Android 8.0 (Oreo)).
+
+android.permission.READ_MEDIA_AUDIO
+Allows an app to access audio data from media files Android 13.
+
+android.permission.READ_MEDIA_VIDEO
+Allows an app to access video data from media files Android 13.
+
+android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS
+👽 Allows an app to manage device and profile owners.
+
+android.permission.USE_BACKGROUND_EXECUTION_WHEN_CROSS_PROFILE_IS_SETTINGS_PROVIDER
+Allows an app to use background execution when the settings provider is in a cross-profile context.
+
+android.permission.USE_MEDIA_SESSION_IN_BACKGROUND
+Allows an app to use media sessions in the background.
+
+android.permission.MANAGE_MEMORY_POLICY
+Permits an app to manage memory policies, potentially affecting how apps and processes are killed to reclaim memory.
+
+android.permission.READ_MEDIA_IMAGE_DATA
+Allows an app to read image data from media files.
+
+android.permission.USE_DEVICE_SPECIFIC_CAMERA
+💀 Allows an app to access device-specific camera features.
+
+android.permission.USE_RESERVED_NETWORK
+Allows an app to use reserved network interfaces, which may be restricted for specific purposes.
+
+android.permission.USE_RESERVED_FEATURE
+Allows an app to use reserved device features, which might be restricted to certain apps or functionalities.
+
+android.permission.USE_COARSE_LOCATION
+Allows an app to access approximate location, typically derived from network location sources.
+
+android.permission.USE_REMOTE_VOICE_INTERACTION
+☠️ Allows an app to use remote voice interaction without activating the device's microphone.
+
+android.permission.USE_VR_FEATURE
+Enables an app to use Virtual Reality (VR) features without a VR headset being present.
+
+android.permission.USE_WALLPAPER_SERVICE
+Allows an app to use the WallpaperService, which is responsible for managing live wallpapers.
+
+android.permission.SYSTEM_OVERLAY_WINDOW
+Allows the app to display windows on top of other apps.
+
+com.android.vending.BILLING
+Allows the app to conduct sales through Google Play's In-app Billing Service.
+
+android.permission.RECEIVE_USER_PRESENT
+Allows an app to be notified when the user has unlocked the device and is present to interact with it.
+
+com.android.launcher.permission.READ_SETTINGS
+Allows an app to read the preferences and configuration settings of the home screen launcher on an Android device.
+
+android.permission.POST_NOTIFICATIONS
+Allows apps to display notifications on an Android device (Android 13).
+
+android.permission.POST_PROMOTED_NOTIFICATIONS
+Required for apps to post promoted notifications (Android 16.1).
+
+com.google.android.gms.permission.AD_ID
+Allows the app to access the advertising ID.
+
+com.google.android.c2dm.permission.RECEIVE
+Allows the app to receive messages from Google Cloud Messaging
+
+android.permission.WRITE_APP_BADGE
+Allows the app to modify the badge number displayed on its app icon.
+
+android.permission.SCHEDULE_EXACT_ALARM
+Allows the setting of precise alarms.
+
+android.permission.READ_MEDIA_IMAGES
+Allows access to the images stored on the device (Android 13).
+
+android.permission.INSTANT_APP_FOREGROUND_SERVICE
+Allows an instant app to create foreground services
+
+android.permission.LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE
+Allows an app to capture screen content to perform a screenshot using the intent action
+
+android.permission.MANAGE_DEVICE_LOCK_STATE
+Allows financed device kiosk apps to perform actions on the Device Lock service
+
+android.permission.MANAGE_DEVICE_POLICY_ACCESSIBILITY
+Allows an app to manage policy related to accessibility.
+
+android.permission.MANAGE_DEVICE_POLICY_ACCOUNT_MANAGEMENT
+Allows an application to set policy related to account management.
+
+android.permission.MANAGE_DEVICE_POLICY_ACROSS_USERS
+Allows an application to set device policies outside the current user that are required for securing device ownership without accessing user data.
+
+android.permission.MANAGE_DEVICE_POLICY_ACROSS_USERS_FULL
+Allows an application to set device policies outside the current user.
+
+android.permission.MANAGE_DEVICE_POLICY_ACROSS_USERS_SECURITY_CRITICAL
+Allows an application to set device policies outside the current user that are critical for securing data within the current user.
+
+android.permission.MANAGE_DEVICE_POLICY_AIRPLANE_MODE
+Allows an application to set policy related to airplane mode.
+
+android.permission.MANAGE_DEVICE_POLICY_APPS_CONTROL
+Allows an application to manage policy regarding modifying applications.
+
+android.permission.MANAGE_DEVICE_POLICY_APP_FUNCTIONS
+Allows an application to manage policy related to AppFunctions.
+
+android.permission.MANAGE_DEVICE_POLICY_APP_RESTRICTIONS
+Allows an application to manage application restrictions.
+
+android.permission.MANAGE_DEVICE_POLICY_APP_USER_DATA
+Allows an application to manage policy related to application user data.
+
+android.permission.MANAGE_DEVICE_POLICY_ASSIST_CONTENT
+Allows an application to set policy related to sending assist content to a privileged app such as the Assistant app.
+
+android.permission.MANAGE_DEVICE_POLICY_AUDIO_OUTPUT
+Allows an application to set policy related to audio output.
+
+android.permission.MANAGE_DEVICE_POLICY_AUTOFILL
+Allows an application to set policy related to autofill.
+
+android.permission.MANAGE_DEVICE_POLICY_BACKUP_SERVICE
+Allows an application to manage backup service policy.
+
+android.permission.MANAGE_DEVICE_POLICY_BLOCK_UNINSTALL
+Allows an application to manage policy related to block package uninstallation.
+
+android.permission.MANAGE_DEVICE_POLICY_BLUETOOTH
+Allows an application to set policy related to bluetooth.
+
+android.permission.MANAGE_DEVICE_POLICY_BUGREPORT
+Allows an application to request bugreports with user consent.
+
+android.permission.MANAGE_DEVICE_POLICY_CALLS
+Allows an application to manage calling policy.
+
+android.permission.MANAGE_DEVICE_POLICY_CAMERA
+Allows an application to set policy related to restricting a user's ability to use or enable and disable the camera.
+
+android.permission.MANAGE_DEVICE_POLICY_CAMERA_TOGGLE
+Allows an application to manage policy related to camera toggle.
+
+android.permission.MANAGE_DEVICE_POLICY_CERTIFICATES
+Allows an application to set policy related to certificates.
+
+android.permission.MANAGE_DEVICE_POLICY_COMMON_CRITERIA_MODE
+Allows an application to manage policy related to common criteria mode.
+
+android.permission.MANAGE_DEVICE_POLICY_CONTENT_PROTECTION
+Allows an application to manage policy related to content protection.
+
+android.permission.MANAGE_DEVICE_POLICY_DEBUGGING_FEATURES
+Allows an application to manage debugging features policy.
+
+android.permission.MANAGE_DEVICE_POLICY_DEFAULT_SMS
+Allows an application to set policy related to the default sms application.
+
+android.permission.MANAGE_DEVICE_POLICY_DEVICE_IDENTIFIERS
+Allows an application to manage policy related to device identifiers.
+
+android.permission.MANAGE_DEVICE_POLICY_DISPLAY
+Allows an application to set policy related to the display.
+
+android.permission.MANAGE_DEVICE_POLICY_FACTORY_RESET
+Allows an application to set policy related to factory reset.
+
+android.permission.MANAGE_DEVICE_POLICY_FUN
+Allows an application to set policy related to fun.
+
+android.permission.MANAGE_DEVICE_POLICY_INPUT_METHODS
+Allows an application to set policy related to input methods.
+
+android.permission.MANAGE_DEVICE_POLICY_INSTALL_UNKNOWN_SOURCES
+Allows an application to manage installing from unknown sources policy.
+
+android.permission.MANAGE_DEVICE_POLICY_KEEP_UNINSTALLED_PACKAGES
+Allows an application to set policy related to keeping uninstalled packages.
+
+android.permission.MANAGE_DEVICE_POLICY_KEYGUARD
+Allows an application to manage policy related to keyguard features. Like whether the camera, notifications are allowed on the secure keyguard screens.
+
+android.permission.MANAGE_DEVICE_POLICY_LOCALE
+Allows an application to set policy related to locale.
+
+android.permission.MANAGE_DEVICE_POLICY_LOCATION
+Allows an application to set policy related to location.
+
+android.permission.MANAGE_DEVICE_POLICY_LOCK
+Allows an application to lock a profile or the device with the appropriate cross-user permission.
+
+android.permission.MANAGE_DEVICE_POLICY_LOCK_CREDENTIALS
+Allows an application to set policy related to lock credentials.
+
+android.permission.MANAGE_DEVICE_POLICY_LOCK_TASK
+Allows an application to manage lock task policy.
+
+android.permission.MANAGE_DEVICE_POLICY_MANAGED_SUBSCRIPTIONS
+Allows an application to set policy related to subscriptions downloaded by an admin.
+
+android.permission.MANAGE_DEVICE_POLICY_METERED_DATA
+Allows an application to manage policy related to metered data.
+
+android.permission.MANAGE_DEVICE_POLICY_MICROPHONE
+Allows an application to set policy related to restricting a user's ability to use or enable and disable the microphone.
+
+android.permission.MANAGE_DEVICE_POLICY_MICROPHONE_TOGGLE
+Allows an application to manage policy related to microphone toggle.
+
+android.permission.MANAGE_DEVICE_POLICY_MOBILE_NETWORK
+Allows an application to set policy related to mobile networks.
+
+android.permission.MANAGE_DEVICE_POLICY_MODIFY_USERS
+Allows an application to manage policy preventing users from modifying users.
+
+android.permission.MANAGE_DEVICE_POLICY_MTE
+Allows an application to manage policy related to the Memory Tagging Extension (MTE).
+
+android.permission.MANAGE_DEVICE_POLICY_NEARBY_COMMUNICATION
+Allows an application to set policy related to nearby communications (e.g. Beam and nearby streaming).
+
+android.permission.MANAGE_DEVICE_POLICY_NETWORK_LOGGING
+Allows an application to set policy related to network logging.
+
+android.permission.MANAGE_DEVICE_POLICY_ORGANIZATION_IDENTITY
+Allows an application to manage the identity of the managing organization.
+
+android.permission.MANAGE_DEVICE_POLICY_OVERRIDE_APN
+Allows an application to set policy related to override APNs.
+
+android.permission.MANAGE_DEVICE_POLICY_PACKAGE_STATE
+Allows an application to set policy related to hiding and suspending packages.
+
+android.permission.MANAGE_DEVICE_POLICY_PHYSICAL_MEDIA
+Allows an application to set policy related to physical media.
+
+android.permission.MANAGE_DEVICE_POLICY_PRINTING
+Allows an application to set policy related to printing.
+
+android.permission.MANAGE_DEVICE_POLICY_PRIVATE_DNS
+Allows an application to set policy related to private DNS.
+
+android.permission.MANAGE_DEVICE_POLICY_PROFILES
+Allows an application to set policy related to profiles.
+
+android.permission.MANAGE_DEVICE_POLICY_PROFILE_INTERACTION
+Allows an application to set policy related to interacting with profiles (e.g. Disallowing cross-profile copy and paste).
+
+android.permission.MANAGE_DEVICE_POLICY_PROXY
+Allows an application to set a network-independent global HTTP proxy.
+
+android.permission.MANAGE_DEVICE_POLICY_QUERY_SYSTEM_UPDATES
+Allows an application query system updates.
+
+android.permission.MANAGE_DEVICE_POLICY_RESET_PASSWORD
+Allows an application to force set a new device unlock password or a managed profile challenge on current user.
+
+android.permission.MANAGE_DEVICE_POLICY_RESTRICT_PRIVATE_DNS
+Allows an application to set policy related to restricting the user from configuring private DNS.
+
+android.permission.MANAGE_DEVICE_POLICY_RUNTIME_PERMISSIONS
+Allows an application to set the grant state of runtime permissions on packages.
+
+android.permission.MANAGE_DEVICE_POLICY_RUN_IN_BACKGROUND
+Allows an application to set policy related to users running in the background.
+
+android.permission.MANAGE_DEVICE_POLICY_SAFE_BOOT
+Allows an application to manage safe boot policy.
+
+android.permission.MANAGE_DEVICE_POLICY_SCREEN_CAPTURE
+Allows an application to set policy related to screen capture.
+
+android.permission.MANAGE_DEVICE_POLICY_SCREEN_CONTENT
+Allows an application to set policy related to the usage of the contents of the screen.
+
+android.permission.MANAGE_DEVICE_POLICY_SECURITY_LOGGING
+Allows an application to set policy related to security logging.
+
+android.permission.MANAGE_DEVICE_POLICY_SETTINGS
+Allows an application to set policy related to settings.
+
+android.permission.MANAGE_DEVICE_POLICY_SMS
+Allows an application to set policy related to sms.
+
+android.permission.MANAGE_DEVICE_POLICY_STATUS_BAR
+Allows an application to set policy related to the status bar.
+
+android.permission.MANAGE_DEVICE_POLICY_SUPPORT_MESSAGE
+Allows an application to set support messages for when a user action is affected by an active policy.
+
+android.permission.MANAGE_DEVICE_POLICY_SUSPEND_PERSONAL_APPS
+Allows an application to set policy related to suspending personal apps.
+
+android.permission.MANAGE_DEVICE_POLICY_SYSTEM_APPS
+Allows an application to manage policy related to system apps.
+
+android.permission.MANAGE_DEVICE_POLICY_SYSTEM_DIALOGS
+Allows an application to set policy related to system dialogs.
+
+android.permission.MANAGE_DEVICE_POLICY_SYSTEM_UPDATES
+Allows an application to set policy related to system updates.
+
+android.permission.MANAGE_DEVICE_POLICY_THREAD_NETWORK
+Allows an application to set policy related to Thread network.
+
+android.permission.MANAGE_DEVICE_POLICY_TIME
+Allows an application to manage device policy relating to time.
+
+android.permission.MANAGE_DEVICE_POLICY_UNIVERSAL_CLIPBOARD
+Allows an application to manage policy related to Universal Clipboard feature.
+
+android.permission.MANAGE_DEVICE_POLICY_USB_DATA_SIGNALLING
+Allows an application to set policy related to usb data signalling.
+
+android.permission.MANAGE_DEVICE_POLICY_USB_FILE_TRANSFER
+Allows an application to set policy related to usb file transfers.
+
+android.permission.MANAGE_DEVICE_POLICY_USERS
+Allows an application to set policy related to users.
+
+android.permission.MANAGE_DEVICE_POLICY_VPN
+Allows an application to set policy related to VPNs.
+
+android.permission.MANAGE_DEVICE_POLICY_WALLPAPER
+Allows an application to set policy related to the wallpaper.
+
+android.permission.MANAGE_DEVICE_POLICY_WIFI
+Allows an application to set policy related to Wifi.
+
+android.permission.MANAGE_DEVICE_POLICY_WINDOWS
+Allows an application to set policy related to windows.
+
+android.permission.MANAGE_DEVICE_POLICY_WIPE_DATA
+Allows an application to manage policy related to wiping data.
+
+android.permission.READ_HOME_APP_SEARCH_DATA
+Allows an app to query over global data in AppSearch that's visible to the HOME role.
+
+android.permission.READ_APP_BADGE
+Allows an app to read the current badge count displayed on another app's launcher icon.
+
+android.permission.ACCESS_CACHE_FILESYSTEM
+Allows access to the cache filesystem. (Rare, system-level)
+
+android.permission.ACCESS_IMS_CALL
+☠️ Allows access to IMS calls (IP Multimedia Subsystem calls).
+
+android.permission.ACCESS_MTP
+Access the media transfer protocol. (System-level)
+
+android.permission.ACCESS_TUNNEL_MODE
+Allows an app to create a TUN network interface. (Usually used by VPN apps)
+
+android.permission.CAPTURE_AUDIO_HOTWORD
+Allows access to the hotword detection system
+
+android.permission.MANAGE_USB
+Allows an app to manage USB devices.
+
+android.permission.WRITE_MEDIA_STORAGE
+Allows write access to the media storage.
+
+com.google.android.gms.permission.ACTIVITY_RECOGNITION
+Allows access to activity recognition (walking, running, etc.)
+
+com.google.android.providers.gsf.permission.READ_GSERVICES
+Allows reading of Google Service Framework (GSF) settings.
+
+com.google.android.providers.gsf.permission.WRITE_GSERVICES
+Allows writing of Google Service Framework (GSF) settings.
+
+com.google.android.providers.gsf.permission.BROADCAST_ALARM
+Allows the app to broadcast alarms to Google services.
+
+com.google.android.gms.permission.GET_INSTALLED_APP_SIGNATURES
+Allows Google Play services to retrieve the signature of installed apps.
+
+android.permission.READ_PRIVILEGED_PHONE_STATE
+💀 Allows privileged read access to phone state.
+
+android.permission.CAPTURE_NETWORK_TRAFFIC
+Allows capturing network traffic.
+
+android.permission.ACCESS_WIFI_SCAN
+Allows app to perform WiFi scan.
+
+android.permission.ACCESS_KEYGUARD_SECURE_STORAGE
+Access secure key storage.
+
+android.permission.ACCESS_BROADCAST_MANAGER
+Allows to control broadcast manager.
+
+android.permission.ACCESS_CHECKIN
+Allows access to the check-in service. (Used by Google services).
+
+android.permission.ACCESS_CONTEXT_HUB
+Allows to access Context Hub functionality.
+
+android.permission.ACCESS_NOTIFICATION_POLICY
+Allows access to notification policy (Android 6.0).
+
+android.permission.ACCESS_VOICE_INTERACTION_SERVICE
+Allows an app to interact with the voice interaction service.
+
+android.permission.BACKUP
+Allows an app to perform backup operations.
+
+android.permission.BIND_CARRIER_MESSAGING_SERVICE
+Allows an app to bind to carrier messaging services. Deprecated in API level 23; use BIND_CARRIER_SERVICES instead.
+
+android.permission.BIND_CARRIER_SERVICES
+The system process that is allowed to bind to services in carrier apps will have this permission. Carrier apps should use this permission to protect their services that only the system is allowed to bind to (Android 6.0).
+
+android.permission.BIND_DIRECTORY_SEARCH
+Allows to bind directory search service.
+
+android.permission.BIND_DREAM_SERVICE
+Allows an app to bind to the dream service (screen saver service) Android 5.0.
+
+android.permission.BIND_MIDI_DEVICE_SERVICE
+Allows an app to bind to a MIDI device service (Android 6.0).
+
+android.permission.BIND_TELECOM_CONNECTION_SERVICE
+Allows to bind telecom connection service.
+
+android.permission.BIND_TV_INPUT
+Allows to bind TV input service.
+
+android.permission.BIND_TV_INTERACTIVE_APP
+Must be required by a TvInteractiveAppService to ensure that only the system can bind to it.
+
+android.permission.BIND_VISUAL_VOICEMAIL_SERVICE
+Must be required by a link VisualVoicemailService to ensure that only the system can bind to it.
+
+android.permission.BIND_VOICE_INTERACTION
+Allows to bind voice interaction service.
+
+android.permission.CONTROL_VPN
+Allows app to control the VPN service.
+
+android.permission.CREATE_USERS
+Allows creation of new user profiles.
+
+android.permission.GET_INSTALLED_PACKAGES
+Allows app to get list of installed packages.
+
+android.permission.IDENTIFY_PHONE_STATE
+Allows an app to access identify phone state
+
+android.permission.INVOKE_CARRIER_SETUP
+Allows an app to invoke carrier setup.
+
+android.permission.LOADER_USAGE_STATS
+Allows access to loader usage stats.
+
+android.permission.MANAGE_USERS
+Allows managing user profiles.
+
+android.permission.MODIFY_NETWORK_CONFIGURATION
+Allows an app to modify network configurations.
+
+android.permission.MODIFY_TELEPHONY_STATE
+Allows modifying telephony state.
+
+android.permission.OVERRIDE_WIFI_CONFIG
+Allows to override Wi-Fi configuration.
+
+android.permission.PACKAGE_USAGE_STATS
+Allows accessing detailed package usage stats.
+
+android.permission.PEERS_MAC_ADDRESS
+Allows access to the peer's mac address.
+
+android.permission.PERFORM_CDMA_PROVISIONING
+Allows carrier related tasks
+
+android.permission.READ_DREAM_STATE
+Allows to read dream state.
+
+android.permission.READ_WIFI_CREDENTIALS
+Allows reading of Wi-Fi credentials.
+
+android.permission.RECOVERY
+Allows app to perform recovery action
+
+android.permission.REMOVE_TASKS
+Allows an app to remove tasks.
+
+android.permission.START_ACTIVITIES_FROM_BACKGROUND
+Allows an app to launch activity in background.
+
+android.permission.STATUS_BAR_SERVICE
+Allows app to control the status bar
+
+android.permission.SYSTEM_APPLICATION_COMPONENT
+Allows to access system application components.
+
+android.permission.USE_ICC_AUTH
+Allows access to ICC Authentication.
+
+android.permission.USE_RESERVED_DISK
+Allows app to utilize reserved disk space
+
+com.google.android.providers.gsf.permission.BROADCAST_SMS
+☠️ Allows Google services to broadcast SMS.
+
+com.google.android.gm.permission.READ_CONTENT
+Allows reading of Gmail content.
+
+com.google.android.providers.gsf.permission.INSTALL_PACKAGES
+Allows Google services to install packages.
+
+com.google.android.setupwizard.SETUP_COMPLETED
+Allows setup wizard to register that setup is completed
+
+android.permission.UPDATE_APP_OPS_STATS
+Allows to update apps ops stats.
+
+android.permission.BIND_QUICK_SETTINGS_TILE
+Allows an app to create quick settings tiles.
+
+android.permission.CONTROL_DEVICE_POLICY
+Allows control device policy
+
+android.permission.MANAGE_DEVICE_ADMINS
+Allows managing device administrators.
+
+android.permission.START_VIEW_PERMISSION_USAGE
+Allows app to request permission to access sensitive information.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH
+Allows apps to see the usernames (email addresses) of the Google account(s) you have configured.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.adsense
+Allows apps to sign in to ALL Google services using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.adwords
+Allows apps to sign in to unspecified Google services using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.ah
+Allows apps to sign in to Google App Engine using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.ALL_SERVICES
+Allows apps to sign in to ALL Google services using the account(s) stored on this Android device.
+
+android.permission.ACCESS_ALL_EXTERNAL_STORAGE
+Allows apps to access external storage for all users.
+
+com.google.android.xmpp.permission.SEND_RECEIVE
+Allows Google apps to send and receive XMPP messages to and from Google servers.
+
+android.permission.CHANGE_WIMAX_STATE
+Allows apps to connect the phone to and disconnect the phone from WiMAX networks.
+
+android.permission.DOWNLOAD_WITHOUT_NOTIFICATION
+Allows apps to download files through the download manager without any notification being shown to the user.
+
+android.permission.MANAGE_ACTIVITY_STACKS
+💀 Allows apps to add, remove, and modify the activity stacks in which other apps run.
+
+android.permission.BIND_CALL_SERVICE
+💀 Allows apps to control when and how the user sees the in-call screen.
+
+android.permission.ASEC_ACCESS
+Allows apps to get information on internal storage.
+
+android.permission.CHANGE_BACKGROUND_DATA_SETTING
+Allows apps to change the background data usage setting.
+
+android.permission.GET_DETAILED_TASKS
+💀 Allows apps to retrieve detailed information about currently and recently running tasks.
+
+android.permission.FORCE_STOP_PACKAGES
+Allows apps to forcibly stop other apps.
+
+android.permission.START_ANY_ACTIVITY
+Allows apps to start any activity, regardless of permission protection or exported state.
+
+android.permission.ASEC_CREATE
+Allows apps to create internal storage.
+
+android.permission.ASEC_RENAME
+Allows apps to rename internal storage.
+
+android.permission.GET_APP_OPS_STATS
+🚫 Allows apps to retrieve collected application operation statistics. 
+
+android.permission.ASEC_MOUNT_UNMOUNT
+Allows apps to mount/unmount internal storage.
+
+android.permission.SET_SCREEN_COMPATIBILITY
+💀 Allows apps to control the screen compatibility mode of other apps.
+
+android.permission.ASEC_DESTROY
+Allows apps to destroy internal storage.
+
+android.permission.INTERACT_ACROSS_USERS
+💀 Allows apps to perform actions across different users on the device. 
+
+com.google.android.gtalkservice.permission.GTALK_SERVICE
+💀 Used for server cloud to device messages and for sync notifications. Google Talk uses this service to exchange messages and to synchronize presence status.
+
+android.permission.RECEIVE_EMERGENCY_BROADCAST
+🚫 Allows apps to receive and process emergency broadcast messages.
+
+com.google.android.providers.talk.permission.READ_ONLY
+Allows apps to read data from the Google Talk content provider.
+
+com.google.android.providers.talk.permission.WRITE_ONLY
+Allows apps to write data to the Google Talk content provider.
+
+com.android.email.permission.READ_ATTACHMENT
+Allows apps to read your email attachments.
+
+android.permission.RETRIEVE_WINDOW_CONTENT
+💀 Allows apps to retrieve the content of the active window.
+
+com.android.voicemail.permission.READ_WRITE_ALL_VOICEMAIL
+Allows apps to store and retrieve all voicemails that this device can access.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.android
+Allows apps to sign in to Android services using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.orkut
+Allows apps to sign in to Orkut using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.doraemon
+Allows apps to sign in to the Google Catalogs service using the account(s) stored on this phone.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.lh2
+Allows apps to sign in to Picasa Web Albums using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.wise
+Allows apps to sign in to Google Spreadsheets using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.speechpersonalization
+Allows apps to sign in to the Personalized Speech Recognition service using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.notebook
+Allows apps to sign in to Google Notebook using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.sierra
+Allows apps to sign in to Google Checkout (and potentially make purchases) using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.groups2
+Allows apps to sign in to Google Groups using the account(s) stored on this Android device
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.goanna_mobile
+Allows apps to sign in to the Google Tasks service using the account(s) stored on this phone.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.knol
+Allows apps to sign in to Knol using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.blogger
+Allows apps to sign in to Blogger using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.sierraqa
+Allows apps to sign in to Google Checkout QA using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.speech
+Allows apps to sign in to Google Voice Search using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.health
+Allows apps to sign in to Google Health using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.sierrasandbox
+Allows apps to sign in to Google Checkout Sandbox using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.writely
+Allows apps to sign in to Google Docs using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.print
+Allows apps to sign in to Google Book Search using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.news
+Allows apps to sign in to Google News using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.androidsecure
+Allows apps to sign in to Android services using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.ig
+Allows apps to sign in to iGoogle using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.talk
+Allows apps to sign in to Google Talk using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.youtube
+Allows apps to sign in to YouTube using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.jotspot
+Allows apps to sign in to JotSpot using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.dodgeball
+Allows apps to sign in to Dodgeball using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.OTHER_SERVICES
+Allows apps to sign in to unspecified Google services using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.reader
+Allows apps to sign in to the Google Reader service using the account(s) stored on this phone.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.geowiki
+Allows apps to sign in to the Google Map maker service using the account(s) stored on this phone.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.grandcentral
+Allows apps to sign in to Google Voice using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.adwords
+Allows apps to sign in to Google AdWords using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.YouTubeUser
+Allows apps to see the YouTube username(s) associated with the Google account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.mail
+Allows apps to request authentication tokens.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.sitemaps
+Allows apps to sign in to Google Webmaster Tools using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.local
+Allows apps to sign in to Google Maps using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.cp
+Allows apps to access the contacts and profile information of account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.wifi
+Allows apps to sign in to Google Wi-Fi using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.cl
+Allows apps to sign in to Google Calendar using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.mobile
+Allows apps to sign in to Google mobile apps using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.gbase
+Allows apps to sign in to Google Base using the account(s) stored on this Android device.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.panoramio
+Allows apps to sign in to the Panoramio service using the account(s) stored on this phone.
+
+com.google.android.googleapps.permission.GOOGLE_AUTH.finance
+Allows apps to sign in to Google Finance using the account(s) stored on this Android device.
+
+com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+Allows apps to access information about how they were installed onto your device.
+
+com.google.android.apps.docs.permission.SYNC_STATUS
+Allows apps to access and manage the synchronization status of documents and data.
+
+com.google.android.apps.photos.permission.ACCESS_MEDIA
+Allows apps to manage, view, upload or sync photo-related resources.
+
+com.google.android.apps.photos.permission.UPDATE_MEDIA
+Allows apps to modify media data
+
+com.google.android.apps.photos.permission.UPLOAD_MEDIA
+Allows apps to upload media files to Google cloud services.
+
+com.google.android.apps.photos.permission.SYNC_MEDIA
+Allows apps to manage synchronization of photos with the cloud services.
+
+com.google.android.gms.permission.CAR_FUEL
+Allows apps to access car fuel related information.
+
+com.google.android.gms.permission.CAR_SPEED
+Allows apps to access car speed related information.
+
+com.google.android.gms.permission.CAR_NAVIGATION
+Allows apps to access car navigation related information.
+
+com.google.android.gms.permission.LOCATION
+Allows apps to access location-related functionalities.
+
+com.google.android.apps.maps.permission.MAPS_DATA
+Allows apps to manage map related resources.
+
+com.google.android.apps.maps.permission.LOCATION_UPDATE
+Allows apps to receive and handle location updates.
+
+com.google.android.apps.docs.permission.C2D_MESSAGE
+Receives Google Docs push messages.
+
+android.permission.ACCESS_FPS_COUNTER
+Accesses system FPS counter.
+
+android.permission.MANAGE_GAME_ACTIVITY
+Manages game activities.
+
+android.permission.MANAGE_GAME_MODE
+Manages device game mode.
+
+android.permission.MODIFY_ADSERVICES_STATE
+💀 Modifies Android Ad Services state.
+
+android.permission.ACCESS_ADSERVICES_STATE
+Accesses Android Ad Services state.
+
+android.permission.MODIFY_ADSERVICES_STATE_COMPAT
+💀 Modifies Ad Services (compat).
+
+android.permission.ACCESS_ADSERVICES_STATE_COMPAT
+Accesses Ad Services (compat).
+
+android.permission.UPDATE_PRIVILEGED_AD_ID
+👽 Updates privileged ad ID.
+
+android.permission.UPDATE_PRIVILEGED_AD_ID_COMPAT
+👽 Updates privileged ad ID (compat).
+
+android.permission.READ_DROPBOX_DATA
+💀Reads system Dropbox data (logs/crashes).
+
+com.google.android.gms.trustagent.permission.TRUSTAGENT_STATE
+💀Accesses/manages Trust Agent state.
+
+com.google.android.apps.enterprise.dmagent.permission.AutoSyncPermission
+Triggers Google Enterprise sync.
+
+com.google.android.providers.settings.permission.READ_GSETTINGS
+Reads Google specific settings.
+
+com.google.android.providers.settings.permission.WRITE_GSETTINGS
+💀Modifies Google specific settings.
+
+com.google.android.gms.auth.cryptauth.permission.CABLEV2_SERVER_LINK
+Establishes CryptAuth secure link.
+
+com.google.android.gms.permission.REQUEST_SCREEN_LOCK_COMPLEXITY
+Requests screen lock complexity.
+
+android.permission.SET_BIOMETRIC_DIALOG_ADVANCED
+💀Customizes biometric dialog.
+
+android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS
+💀 Uses restricted networks.
+
+android.permission.ALLOCATE_AGGRESSIVE
+👽 Aggressively allocates system resources.
+
+android.car.permission.CAR_POWER
+Manages car power.
+
+com.google.android.wearable.WRITE_SETTINGS
+Modifies wearable settings.
+
+com.google.android.gms.permission.APPINDEXING
+Uses Google App Indexing.
+
+android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS
+💀 Modifies default audio effects.
+
+android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME
+Replaces app name in notifications.
+
+android.permission.SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON
+Replaces share target name/icon.
+
+android.permission.MANAGE_VOICE_KEYPHRASES
+💀 Manages voice keyphrases.
+
+android.permission.COMPANION_APPROVE_WIFI_CONNECTIONS
+Allows a companion app to approve Wi-Fi connections, enabling control over network connections for paired devices.
+
+android.permission.UWB
+Allows the app to use Ultra-Wideband (UWB) technology for short-range, secure communication and location.
+
+android.permission.MANAGE_WIFI_INTERFACES
+Allows the app to manage Wi-Fi interfaces, controlling aspects like enabling/disabling Wi-Fi adapters (Android 13).
+
+android.permission.MANAGE_WIFI_NETWORK_SELECTION
+Allows the app to manage the selection of Wi-Fi networks, potentially prioritizing or choosing networks (Android 13).
+
+android.permission.USE_FULL_SCREEN_INTENT
+Allows the app to display full-screen intents, enabling immersive or critical notifications.
+
+android.permission.USE_ICC_AUTH_WITH_DEVICE_IDENTIFIER
+Allows to read device identifiers and use ICC based authentication like EAP-AKA. Often required in authentication to access the carrier's server and manage services of the subscriber (Android 13).
+
+android.permission.USE_LOCATION_BUTTON
+Allows an app use location button, which grants temporary location permission when a user clicks the button (Android 17).
+
+android.permission.USE_PINNED_WINDOWING_LAYER
+Allows an application to use (Android 17).
+
+com.google.android.gms.permission.ACCESS_NEARBY_SHARE_API
+Allows the app to use Google's Nearby Share API for file sharing and device discovery.
+
+com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK
+Allows the app to receive callbacks for exposure notifications from Google's Exposure Notification API.
+
+android.permission.REQUEST_COMPANION_PROFILE_COMPUTER
+Allows the app to request access to a companion device's profile of a computer type.
+
+android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND
+Allows the app to request permission to run in the background when it's a companion app.
+
+android.permission.REQUEST_COMPANION_SELF_MANAGED
+Allows the app to be a self-managed companion app, controlling its own lifecycle.
+
+android.permission.REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND
+Allows a companion app to start a foreground service from the background.
+
+android.permission.REQUEST_COMPANION_USE_DATA_IN_BACKGROUND
+Allows a companion app to use data in the background.
+
+android.permission.CONTROL_DISPLAY_SATURATION
+Allows the app to control the color saturation of the device's display.
+
+android.permission.TETHER_PRIVILEGED
+Allows the app to perform privileged tethering actions, such as enabling or configuring tethering options.
+
+android.permission.REAL_GET_TASKS
+Allows the app to retrieve a list of real tasks (processes and activities), including background tasks.
+
+com.google.android.gms.permission.SAFETY_NET
+Allows the app to use Google's SafetyNet API for device integrity checks and security verifications.
+
+android.permission.ACCESS_NETWORK_CONDITIONS
+Allows the app to access information about network conditions, like signal strength or connectivity quality.
+
+android.permission.SCORE_NETWORKS
+Allows the app to provide network quality scores, potentially influencing network selection on the device.
+
+android.permission.USER_ACTIVITY
+Allows the app to track user activity, such as movement or screen usage, for various purposes, including fitness or context awareness.
+
+android.permission.MODIFY_AUDIO_ROUTING
+Allows the app to modify audio routing, changing where audio is directed (e.g., to speaker, headphones, or Bluetooth devices).
+
+android.permission.MODIFY_DAY_NIGHT_MODE
+Allows the app to modify the system's day/night mode (dark/light theme), potentially automating theme changes.
+
+com.google.android.finsky.permission.GEARHEAD_SERVICE
+Allows an app to use the Google Play Store Gearhead service, related to device management.
+
+com.google.android.permission.ACCESSIBILITY_SCAN_SERVICE
+Allows an app to implement an accessibility scanning service, used to scan the screen for various tasks.
+
+android.permission.START_TASKS_FROM_RECENTS
+Allows the app to launch tasks from the recent tasks list, enabling shortcuts or task management features.
+
+android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+Allows an app to access attribution data provided by Android's AdServices framework.
+
+android.permission.ACCESS_ADSERVICES_AD_ID
+Allows an app to access to the user's advertising ID (AAID).
+
+android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE
+Allows an app to access attribution data provided by Android's AdServices API.
+
+android.permission.ACCESS_ADSERVICES_TOPICS
+Allows an app to access the user's interest categories (also called "topics") as determined by Android's AdServices API.
+
+android.permission.CONTROL_INCALL_EXPERIENCE
+Controls in-call UI & handling.
+
+android.permission.FOREGROUND_SERVICE_MICROPHONE
+💀 Microphone access in foreground service.
+
+android.permission.CALL_AUDIO_INTERCEPTION
+☠️ Intercepts and modifies call audio.
+
+android.permission.THREAD_NETWORK_PRIVILEGED 
+💀 Privileged network access.
+
+android.permission.WRITE_VERIFICATION_STATE_E2EE_CONTACT_KEYS
+Modifies e2e contact key verification.
+
+android.permission.SATELLITE_COMMUNICATION
+Uses satellite communication.
+
+android.permission.PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE
+Acts as default credential provider.
+
+android.permission.PROVIDE_REMOTE_CREDENTIALS
+💀 Accesses remote credentials Android 14.
+
+com.android.vending.APP_ERRORS_SERVICE
+Accesses Play Store error reports.
+
+android.permission.UPDATE_FONTS
+Modifies system fonts.
+
+android.permission.RESET_PASSWORD
+☠️ Resets device password.
+
+android.permission.LOCK_DEVICE
+Locks the device screen.
+
+android.permission.CONTROL_KEYGUARD_SECURE_NOTIFICATIONS
+Controls secure lock screen notifications.
+
+android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS
+Hides non-system overlay windows.
+
+android.permission.SET_LOW_POWER_STANDBY_PORTS
+Manages low-power standby ports.
+
+android.permission.SCHEDULE_PRIORITIZED_ALARM
+Schedules prioritized alarms.
+
+com.google.android.apps.nest.CAST_AUTH_SERVICE
+Uses Google Nest authentication.
+
+android.permission.READ_WIFI_CREDENTIAL
+💀 Reads stored Wi-Fi credentials.
+
+android.permission.READ_DEVICE_CONFIG
+Reads device configuration.
+
+android.permission.WRITE_DEVICE_CONFIG
+👽 Modifies device configuration.
+
+android.permission.INTENT_FILTER_VERIFICATION_AGENT
+Allows the app to verify intent filters.
+
+android.permission.DOMAIN_VERIFICATION_AGENT
+Permits the app to verify app domain ownership.
+
+android.permission.LOCAL_MAC_ADDRESS
+Grants access to the device's local MAC address.
+
+android.permission.ACCESS_BROADCAST_RESPONSE_STATS
+Allows access to broadcast response statistics.
+
+android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST
+Enables the app to modify the device's idle temp whitelist.
+
+com.google.android.gms.permission.BIOAUTH_CONSENT
+Allows the app to request consent for biometric authentication.
+
+com.google.android.setupwizard.SETUP_COMPAT_SERVICE
+Permits interaction with the Android Setup Wizard.
+
+android.permission.MANAGE_TIME_AND_ZONE_DETECTION
+Allows control over time and time zone detection.
+
+android.permission.PREPARE_FACTORY_RESET
+Enables the app to prepare for a factory reset.
+
+android.permission.EMERGENCY_INSTALL_PACKAGES
+Permits installing packages during an emergency.
+
+android.permission.MANAGE_ROLLBACKS
+Allows the app to manage system rollback operations.
+
+android.car.permission.CAR_POWERTRAIN
+Access to car powertrain information (engine, transmission).
+
+android.car.permission.CAR_ENERGY
+Access to car energy-related data (battery, fuel).
+
+android.car.permission.CAR_ENERGY_PORTS
+Access to car's energy port information (charging).
+
+android.car.permission.CAR_EXTERIOR_LIGHTS
+Access to car's exterior light information.
+
+android.car.permission.CAR_INFO
+Access to general car information.
+
+android.car.permission.CAR_MILEAGE
+Access to the car's mileage information.
+
+android.car.permission.CAR_TIRES
+Access to tire-related data.
+
+android.car.permission.CONTROL_CAR_CLIMATE
+Control of car's climate settings.
+
+android.car.permission.CONTROL_CAR_DOORS
+Control of car door locks.
+
+android.car.permission.CONTROL_CAR_EXTERIOR_LIGHTS
+Control of the car's exterior lights.
+
+android.car.permission.CONTROL_CAR_MIRRORS
+Control of car mirror adjustments.
+
+android.car.permission.CONTROL_CAR_SEATS
+Control of car seat adjustments.
+
+android.car.permission.CONTROL_CAR_WINDOWS
+Control of car windows.
+
+android.car.permission.READ_CAR_DISPLAY_UNITS
+Access to car's display unit settings.
+
+android.permission.UWB_PRIVILEGED
+Allows apps for privileged access to Ultra-Wideband (UWB) functionality.
+
+android.permission.ACTIVITY_EMBEDDING
+Allows embedding of activities into other activities.
+
+com.google.android.gms.auth.authzen.permission.DEVICE_SYNC_FINISHED
+Google auth device sync finished.
+
+com.google.android.gms.magictether.permission.CLIENT_TETHERING_PREFERENCE_CHANGED
+Magic Tether pref change.
+
+com.google.android.gms.magictether.permission.CONNECTED_HOST_CHANGED
+Magic Tether connected host changed.
+
+com.google.android.gms.magictether.permission.DISABLE_SOFT_AP
+Disables Magic Tether hotspot.
+
+com.google.android.gms.magictether.permission.SCANNED_DEVICE
+Accesses Magic Tether scanned devices.
+
+android.permission.SEND_SMS_NO_CONFIRMATION
+☠️ Sends SMS without confirmation.
+
+com.google.android.gms.auth.api.phone.permission.SEND
+☠️ Sends SMS via Google auth API.
+
+com.google.android.gms.permission.GOOGLE_PAY
+Uses Google Pay features.
+
+com.google.android.finsky.permission.INSTANT_APP_STATE
+Accesses Instant App state.
+
+android.permission.ACCESS_VIBRATOR_STATE
+Checks vibrator state.
+
+android.permission.LOCATION_BYPASS
+💀 Bypasses location settings.
+
+android.permission.TURN_SCREEN_ON
+Turns screen on.
+
+android.permission.TV_IMPLICIT_ENTER_PIP
+Allows an app to enter Picture-in-Picture mode when the user is not explicitly requesting it.
+
+android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS
+Closes system dialogs.
+
+android.permission.INSTALL_LOCATION_TIME_ZONE_PROVIDER_SERVICE 
+Installs location/timezone service.
+
+com.google.android.googlequicksearchbox.permission.PAUSE_HOTWORD
+Pauses Google Search hotword.
+
+android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS
+💀 Modifies eSIM subscriptions.
+
+android.permission.MANAGE_SOUND_TRIGGER
+💀 Manages sound trigger system.
+
+android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS
+Observes permission changes.
+
+android.permission.READ_SYSTEM_GRAMMATICAL_GENDER
+Reads grammatical gender settings.
+
+com.google.android.gms.permission.INTERNAL_BROADCAST
+Receives Google internal broadcasts.
+
+android.permission.REMOTE_DISPLAY_PROVIDER
+Provides a remote display service.
+
+android.permission.RECEIVE_DATA_ACTIVITY_CHANGE
+Receives data activity changes.
+
+com.android.vending.INTENT_VENDING_ONLY
+Sends intents to Play Store.
+
+android.permission.DISPATCH_PROVISIONING_MESSAGE
+Dispatches provisioning messages.
+
+android.permission.RECOVER_KEYSTORE
+☠️ Recovers device keystore.
+
+android.permission.PRE_FACTORY_RESET
+☠️ Performs tasks pre-factory reset.
+
+android.permission.MANAGE_FACTORY_RESET_PROTECTION 
+☠️ Manages factory reset protection.
+
+android.permission.CHECK_REMOTE_LOCKSCREEN
+💀 Checks remote lockscreen state.
+
+android.permission.CONFIGURE_FACTORY_RESET_PROTECTION
+☠️ Configures factory reset protection.
+
+android.permission.PROVIDE_TRUST_AGENT
+💀 Acts as a device trust agent.
+
+com.google.android.setupwizard.SETUP_PROGRESS_SERVICE
+Setup Wizard progress service.
+
+android.permission.SEND_SAFETY_CENTER_UPDATE
+Sends Safety Center updates.
+
+android.permission.INSTALL_GRANT_RUNTIME_PERMISSIONS
+💀 Installs and grants runtime permissions.
+
+android.permission.GRANT_RUNTIME_PERMISSIONS
+💀 Grants runtime permissions.
+
+android.permission.REVOKE_RUNTIME_PERMISSIONS
+💀 Revokes runtime permissions.
+
+android.permission.ACCESS_DOWNLOAD_MANAGER
+Accesses the Download Manager.
+
+android.permission.ACCESS_DOWNLOAD_MANAGER_ADVANCED
+Advanced access to Download Manager.
+
+android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS
+Sends download completion intents.
+
+android.permission.CONNECTIVITY_INTERNAL
+💀 Internal network connectivity access.
+
+android.permission.SET_PREFERRED_APPLICATIONS
+💀 Sets preferred applications.
+
+android.permission.ACCESS_INSTANT_APPS
+Accesses Instant Apps.
+
+android.permission.MANAGE_APP_OPS_MODES
+💀 Manages app operation modes.
+
+android.permission.PACKAGE_VERIFICATION_AGENT
+💀 Acts as package verification agent.
+
+android.permission.SET_HARMFUL_APP_WARNINGS
+💀 Sets harmful app warnings.
+
+android.permission.MANAGE_USERS
+👽 Manages device users.
+
+com.google.android.gms.permission.CAR
+Google Play Services car access.
+
+com.google.android.gms.permission.AD_ID_NOTIFICATION
+Google Ad ID notifications.
+
+com.google.android.gms.WRITE_VERIFY_APPS_CONSENT
+Writes app verification consent.
+
+com.google.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE
+Google account change notifications.
+
+com.google.android.partnersetup.permission.WRITE_APP_PROVIDER
+Writes to partner setup app provider.
+
+com.sec.android.provider.badge.permission.READ
+Reads badge data (Samsung specific).
+
+android.permission.READ_RUNTIME_PROFILES
+💀 Reads runtime profiles.
+
+com.android.chrome.permission.SHOW_COMPLIANCE_SCREEN
+Shows Chrome compliance screen.
+
+android.permission.CHANGE_OVERLAY_PACKAGES
+👽 Changes overlay packages.
+
+android.permission.SEND_DEVICE_CUSTOMIZATION_READY
+Signals device customization ready.
+
+com.android.permission.USE_INSTALLER_V2
+Uses Installer V2 features.
+
+android.permission.OVERRIDE_COMPAT_CHANGE_CONFIG_ON_RELEASE_BUILD
+👽 Overrides compatibility config.
+
+android.permission.ENFORCE_UPDATE_OWNERSHIP
+👽 Enforces update ownership.
+
+android.permission.LAUNCH_TWO_PANE_SETTINGS_DEEP_LINK
+Launches two-pane settings.
+
+com.android.vending.permission.C2D_MESSAGE
+Allows the app to receive Cloud to Device (C2D) messages from the Google Play Store. This is related to push notifications for apps.
+
+com.android.vending.billing.IN_APP_NOTIFY.permission.C2D_MESSAGE
+Allows the app to receive Cloud to Device (C2D) messages specifically related to in-app billing notifications from Google Play Store.
+
+com.android.vending.TOS_ACKED
+Indicates the app has acknowledged the Google Play Store Terms of Service (TOS).
+
+com.google.android.apps.now.CURRENT_ACCOUNT_ACCESS
+Allows the app to access the currently active Google account on the device, and related account information.
+
+android.permission.READ_SETTINGS
+💀 Allows an app to read the user's system settings.
+
+android.permission.ACCESS_BROADCAST_RADIO
+Allows an app to receive broadcast messages sent by the radio interface.
+
+android.permission.INTERACT_ACROSS_PROFILES
+Allows an app to interact with users of different user profiles.
+
+android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS
+Allows an app to query for stored credentials using the Credential Manager API (Android 14).
+
+android.permission.RUN_USER_INITIATED_JOBS
+Allows an app to initiate user initiated background jobs.
+
+android.permission.CREDENTIAL_MANAGER_SET_ALLOWED_PROVIDERS
+Allows an app to specify which credential providers the user is allowed to use (Android 14).
+
+android.permission.HAND_TRACKING
+Allows an app to track the user's hand movements.
+
+com.chrome.permission.DEVICE_EXTRAS
+Allows an app, specific to chrome, to access Chrome related device features.
+
+android.permission.SHUTDOWN
+Allows the app to shut down the device.
+
+android.permission.UPDATE_LOCK
+Allows the app to update the device's lock pattern/PIN/password.
+
+android.permission.STOP_APP_SWITCHES
+Allows the app to stop other apps from being switched to or displayed on the screen.
+
+android.permission.INSTALL_DRM
+Allows the app to install DRM (Digital Rights Management) content.
+
+android.permission.CONTROL_KEYGUARD
+Allows the app to control the device's keyguard (lock screen).
+
+android.permission.SET_KEYBOARD_LAYOUT
+Allows the app to change the keyboard layout.
+
+android.permission.ACCESS_WIMAX_STATE
+Allows access to WiMAX state information.
+
+android.permission.OEM_UNLOCK_STATE
+Allows access to the OEM unlock state, used for bootloader unlocking.
+
+android.permission.MOVE_PACKAGE
+Allows the app to move an installed package.
+
+android.permission.WRITE_DREAM_STATE
+Allows the app to change the daydream (screen saver) settings.
+
+android.permission.INTERACT_ACROSS_USERS_FULL
+Allows full interaction across different users on a multi-user device.
+
+com.android.smspush.WAPPUSH_MANAGER_BIND
+Allows binding to the system's WAP Push manager.
+
+com.android.server.telecom.permission.REGISTER_PROVIDER_OR_SUBSCRIPTION
+Allows registration as a telecom provider or subscription.
+
+android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND
+Allows the app to start foreground services even when it's in the background.
+
+android.permission.ACCESS_CONTENT_PROVIDERS_EXTERNALLY
+Allows access to data of content providers that are exported from other apps.
+
+android.permission.GRANT_REVOKE_PERMISSIONS
+Allows granting or revoking permissions to other applications.
+
+com.android.certinstaller.INSTALL_AS_USER
+Allows the app to install certificates for any user on the device.
+
+com.android.launcher.permission.WRITE_SETTINGS
+Allows the app to modify settings of the device's launcher
+
+android.permission.TRUST_LISTENER
+Allows the app to act as a trust listener.
+
+android.permission.READ_SEARCH_INDEXABLES
+Allows reading of searchable index data.
+
+com.android.email.permission.ACCESS_PROVIDER
+Allows access to the email provider.
+
+com.android.email.permission.READ_ATTACHMENT
+Allows reading attachments from emails.
+
+android.permission.MMS_PUSH
+Allows the app to receive MMS push messages.
+
+android.permission.READ_PRECISE_PHONE_STATE
+Allows the app to access precise phone state information.
+
+android.permission.PERFORM_IMS_SINGLE_REGISTRATION
+Allows performing IMS (IP Multimedia Subsystem) single registration.
+
+android.permission.ACCESS_RCS_USER_CAPABILITY_EXCHANGE
+Allows access to RCS user capability exchange.
+
+android.permission.ACCESS_MESSAGES_ON_ICC
+Allows accessing messages stored on the ICC card (SIM).
+
+com.google.android.ims.providers.ACCESS_DATA
+Allows access to IMS provider data.
+
+com.google.android.ims.LOG_ACCESS
+Allows logging of IMS data.
+
+com.google.android.setupwizard.READ_DEVICE_ORIGIN
+Allows reading the device origin information.
+
+com.google.android.setupwizard.READ_DEVICE_ORIGIN_FIRST_PARTY
+Allows reading the device origin for first-party apps.
+
+android.permission.READ_NETWORK_USAGE_HISTORY
+Allows reading network usage history.
+
+android.permission.ACCESS_NOTIFICATIONS
+Allows access to notifications.
+
+android.permission.REMOTE_AUDIO_PLAYBACK
+Allows the app to control remote audio playback.
+
+android.permission.CONFIGURE_WIFI_DISPLAY
+Allows the app to configure Wi-Fi Display settings (Android 14).
+
+android.permission.MANAGE_MEDIA_PROJECTION
+Allows the app to manage media projection (screen recording/casting).
+
+android.permission.RETRIEVE_WINDOW_TOKEN
+Allows retrieving a window token.
+
+android.permission.MANAGE_NETWORK_POLICY
+Allows the app to manage network policies.
+
+android.permission.BLUETOOTH_STACK
+Allows the app to access the Bluetooth stack directly.
+
+android.permission.FRAME_STATS
+Allows access to frame statistics.
+
+android.permission.COPY_PROTECTED_DATA
+💀 Allows copying protected data.
+
+android.permission.ADJUST_RUNTIME_PERMISSIONS_POLICY
+Allows modification of runtime permission policies (e.g., granting or denying permissions).
+
+android.permission.GET_RUNTIME_PERMISSIONS
+Allows retrieval of runtime permissions information.
+
+com.android.permission.INSTALL_EXISTING_PACKAGES
+Allows the app to installing existing packages.
+
+android.permission.INSTALL_TEST_ONLY_PACKAGE
+Allows the app to installing test-only packages.
+
+android.permission.INTERNAL_DELETE_CACHE_FILES
+Allows the app to deleting cache files.
+
+android.permission.KILL_UID
+Allows the app to terminating processes by their user ID.
+
+android.permission.MANAGE_APPOPS
+Allows the app to managing app operation restrictions.
+
+android.permission.MANAGE_NOTIFICATION_LISTENERS
+Allows the app to managing notification listeners.
+
+android.permission.SUSPEND_APPS
+Allows the app to suspending applications.
+
+android.permission.UPDATE_DOMAIN_VERIFICATION_USER_SELECTION
+Allows the app to modifying the user's selection for domain verification.
+
+android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION
+💀 Allows the app to updating packages without user interaction.
+
+android.permission.MANAGE_SENSORS
+Allows the app to control and configure device sensors like accelerometers, gyroscopes, etc. (Potentially for unusual data collection).
+
+android.permission.READ_BASIC_PHONE_STATE
+Allows the app to read basic phone information like the phone number, current cellular network info, and call status. 
+
+android.permission.MANAGE_OWN_CALLS
+☠️ Allows the app to make and manage phone calls directly, without going through the default dialer.
+
+android.permission.READ_PHONE_NUMBERS
+👽 Allows the app to read phone numbers stored on the device.
+
+android.permission.ACCESS_WEATHERCLOCK_PROVIDER
+Allows access to a specific weather provider, potentially for displaying weather data on a clock or widget.
+
+android.permission.ACCESS_GPS
+Allows access to precise location data using GPS.
+
+android.permission.ACCESS_ASSISTED_GPS
+Allows access to precise location data using GPS with assistance from cellular or Wi-Fi data.
+
+android.permission.ACCESS_LOCATION
+Allows access to device location data (can be coarse or fine depending on the app's requested level).
+
+android.permission.FOREGROUND_SERVICE_LOCATION
+Allows the app to keep running as a foreground service while using location, even when the user is not actively using it.
+
+android.permission.BROADCAST_PACKAGE_ADDED
+Allows the app to receive broadcasts when a new package (app) is installed.
+
+android.permission.BROADCAST_PACKAGE_CHANGED
+Allows the app to receive broadcasts when a package (app) is changed.
+
+android.permission.BROADCAST_PACKAGE_INSTALL
+Allows the app to receive broadcasts related to app installation.
+
+android.permission.BROADCAST_PACKAGE_REPLACED
+Allows the app to receive broadcasts when an app is replaced (updated).
+
+android.permission.READ_CLIPBOARD
+💀 Allows the app to read data copied to the device's clipboard.
+
+android.permission.INSTALL_SHORTCUT
+Allows the app to create shortcuts on the user's home screen.
+
+android.permission.NETWORK_STATE_CHANGED_ACTION
+Allows the app to receive broadcasts about changes to the device's network state (e.g., Wi-Fi/cellular).
+
+android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+Allows the app to run as a foreground service while connected to a device, like a bluetooth peripheral.
+
+android.permission.FOREGROUND_SERVICE_CAMERA
+Allows the app to run as a foreground service while using the camera.
+
+com.sec.android.provider.badge.permission.WRITE
+Allows the app to write to the badge counter of Samsung devices. (For notification badges).
+
+com.google.android.apps.now.OPT_IN_WIZARD
+Allows the app to display the Google Now opt-in wizard (likely related to Google app functionality).
+
+com.google.android.googleapps.permission.ACCESS_GOOGLE_PASSWORD
+☠️ Allows the app to potentially access a Google password.
+
+com.android.vending.setup.PLAY_SETUP_SERVICE
+Allows the app to communicate with the Play Store setup service, likely for initial app installation.
+
+com.google.android.c2dm.permission.SEND
+Allows the app to send messages through Google's Cloud to Device Messaging (C2DM) service (now FCM - Firebase Cloud Messaging).
+
+com.google.android.launcher.permission.READ_SETTINGS
+Allows the app to read settings related to the Google launcher (home screen).
+
+com.google.android.xmpp.permission.BROADCAST
+Allows an app to use XMPP broadcasts, for instant messaging functionality.
+
+android.permission.FOREGROUND_SERVICE_PHONE_CALL
+☠️ Allows a foreground service to access phone call related information.
+
+android.permission.UPDATE_APP_BADGE
+Allows an app to modify the notification badge on its icon.
+
+android.permission.MMS_SEND_OUTBOX_MSG
+Allows an app to send MMS messages from the outbox.
+
+android.permission.READ_DATABASE
+💀 Allows an app to read data from a database.
+
+android.permission.WRITE_DATABASE
+💀 Allows an app to write data to a database.
+
+android.permission-group.CALL_LOG
+💀 Group permission for accessing call logs.
+
+android.permission-group.CONTACTS
+💀 Group permission for accessing contacts.
+
+Manifest.permission.READ_CONTACTS
+💀 Allows an app to read contact data.
+
+Manifest.permission.READ_EXTERNAL_STORAGE
+💀 Allows an app to read files from the device's external storage (e.g., SD card).
+
+Manifest.permission.SEND_SMS
+Allows an app to send SMS messages.
+
+Manifest.permission.READ_CALENDAR
+💀 Allows an app to read calendar events.
+
+android.permission.HIGH_SAMPLING_RATE_SENSORS
+Allows access to sensors at a very high sampling rate.
+
+android.permission.MODIFY_QUIET_MODE
+Allows an app to change the device's quiet mode settings (e.g., do not disturb).
+
+android.permission.LOG_COMPAT_CHANGE
+Allows an app to log compatibility changes.
+
+android.permission.READ_COMPAT_CHANGE_CONFIG
+Allows an app to read compatibility change configurations.
+
+com.google.android.calendar.permission.READ_OOBE
+Allows reading of out-of-box experience data from Google Calendar.
+
+android.permission.REQUEST_PASSWORD_COMPLEXITY
+Allows an app to request a specific password complexity policy.
+
+android.permission.MANAGE_MEDIA
+Allows an application to manage media on the device (Android 12).
+
+android.permission.REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE
+Allows an app to observe the presence of companion devices.
+
+android.permission.REQUEST_OBSERVE_DEVICE_UUID_PRESENCE
+Allows an application to subscribe to notifications about the nearby devices' presence status change base on the UUIDs (Android 16).
+
+android.permission.ENTER_CAR_MODE_PRIORITIZED
+Allows an app to enter car mode with higher priority.
+
+android.permission.ADD_ALWAYS_UNLOCKED_DISPLAY
+Allows adding a display that is always unlocked.
+
+android.permission.CREATE_VIRTUAL_DEVICE
+Allows creating a virtual device.
+
+android.permission.TOGGLE_AUTOMOTIVE_PROJECTION
+Allows toggling automotive projection.
+
+android.permission.REQUEST_COMPANION_PROFILE_AUTOMOTIVE_PROJECTION
+Allows requesting companion profile for automotive projection.
+
+android.permission.ADD_TRUSTED_DISPLAY
+Allows adding a trusted display.
+
+android.permission.ASSOCIATE_COMPANION_DEVICES
+Allows associating companion devices.
+
+android.permission.RECEIVE_SENSITIVE_NOTIFICATIONS
+💀 Allows receiving sensitive notifications.
+
+android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING
+Allows running a foreground service for media processing.
+
+android.permission.OVERRIDE_COMPAT_CHANGE_CONFIG
+Allows an app to override compatibility change configurations.
+
+android.permission.DOWNLOAD_CACHE_NON_PURGEABLE
+Allows an app to create a download cache that cannot be purged.
+
+android.permission.MODIFY_NETWORK_ACCOUNTING
+Allows an app to modify network accounting data.
+
+android.permission.ACCESS_ALL_DOWNLOADS
+Allows an app to access all downloads on the device.
+
+android.permission.INSTALL_SELF_UPDATES
+Allows an app to install its own updates.
+
+android.permission.GET_INTENT_SENDER_INTENT
+Allows an app to get an intent sender intent.
+
+android.permission.SUPPRESS_CLIPBOARD_ACCESS_NOTIFICATION
+Allows an app to suppress notifications about clipboard access.
+
+android.permission.SET_MEDIA_KEY_LISTENER
+Allows setting a media key listener.
+
+android.permission.SET_VOLUME_KEY_LONG_PRESS_LISTENER
+Allows setting a volume key long press listener.
+
+android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE
+Allows subscribing to keyguard locked state changes.
+
+android.permission.CAPTURE_MEDIA_OUTPUT
+Allows capturing media output.
+
+android.permission.EXECUTE_APP_FUNCTIONS
+Allows executing app functions.
+
+android.permission.FOREGROUND_SERVICE_REMOTE_MESSAGING
+Allows running a foreground service for remote messaging.
+
+android.permission.QUERY_USERS
+Allows querying user information.
+
+android.permission.MANAGE_CLOUDSEARCH
+Allows managing cloud search.
+
+android.permission.QUERY_ADVANCED_PROTECTION_MODE
+Allows querying advanced protection mode Android 16.
+
+android.permission.MANAGE_ROLE_HOLDERS
+Allows managing role holders.
+
+android.permission.UNLIMITED_TOASTS
+Allows an app to display an unlimited number of toast notifications.
+
+com.google.android.gm.permission.READ_GMAIL
+☠️ Allows an app to read Gmail messages.
+
+com.google.android.gm.permission.WRITE_GMAIL
+☠️ Allows an app to write Gmail messages.
+
+com.google.android.voicesearch.AUDIO_FILE_ACCESS
+Allows access to audio files for voice search.
+
+com.google.android.email.permission.ACCESS_PROVIDER
+Allows access to the email provider.
+
+com.android.email.partnerprovider.PARTNER_PROVIDER
+Permission related to a partner email provider.
+
+com.google.android.apps.dynamite.permission.C2D_MESSAGE
+Allows receiving cloud-to-device messages for Dynamite.
+
+com.google.android.googlequicksearchbox.permission.LENS_SERVICE
+Allows access to the Lens service within Google Quick Search Box.
+
+com.google.android.googlequicksearchbox.permission.LENSVIEW_BROADCAST
+Allows broadcasting to LensView.
+
+com.google.android.googlequicksearchbox.permission.LAUNCH_FROM_GMM
+Allows launching from Google Mobile Maps.
+
+com.android.launcher3.permission.READ_SETTINGS
+Allows reading settings for the Launcher3 app.
+
+com.android.launcher3.permission.WRITE_SETTINGS
+Allows writing settings for the Launcher3 app.
+
+com.android.browser.permission.READ_HOMEPAGE
+Allows reading the homepage setting of the browser.
+
+com.android.browser.permission.WRITE_HOMEPAGE
+Allows writing the homepage setting of the browser.
+
+com.android.chrome.PRERENDER_URL
+Allows Chrome to prerender URLs.
+
+com.google.android.finsky.permission.DSE
+Permission related to the Digital Sales Engine (Play Store).
+
+com.google.android.finsky.permission.DEVELOPER_GROUP_ID_INFO
+Permission related to developer group ID information in the Play Store.
+
+com.android.vending.BIOAUTH_CONSENT
+Permission related to biometric authentication consent in the Play Store.
+
+com.google.android.settings.setup.dock.RUN_DOCK_SETUP
+Allows running dock setup for Google Settings.
+
+com.google.android.finsky.permission.PLAY_BILLING_LIBRARY_BROADCAST
+ Permission for Play Billing Library broadcasts.
+
+com.google.android.finsky.permission.INTERNAL_BROADCAST
+Permission for internal Play Store broadcasts.
+
+com.android.launcher3.permission.KILL_BG_APPS
+Allows the launcher to kill background apps.
+
+com.android.launcher.WRITE_SPEEDUP_WHITE_LIST
+Allows writing to the speed-up whitelist for the launcher.
+
+com.android.launcher.READ_SPEEDUP_WHITE_LIST
+Allows the app reading from the speed-up whitelist for the launcher.
+
+android.permission.RECORD_VIDEO
+💀 Allows the app to record video using camera.
+
+android.permission.READ_ASSISTANT_APP_SEARCH_DATA
+💀 Allows the app to read the assistant application search data.
+
+android.permission.READ_ASSIST_STRUCTURE_SCREEN_CONTENT
+Allows an assistant application to read screen content in the AssistStructure (Android 17).
+
+android.permission.SOUND_TRIGGER_RUN_IN_BATTERY_SAVER
+Allows sound trigger to run in battery saver mode.
+
+android.permission.MANAGE_HOTWORD_DETECTION
+Allows the app to manage hotword detection.
+
+android.permission.EXECUTE_APP_ACTION
+Allows executing an application action.
+
+android.permission.BODY_SENSORS
+Allows an app to access data from body sensors such as heart rate monitors.
+
+android.permission.BODY_SENSORS_BACKGROUND
+Allows an app to access data from body sensors even when the app is running in the background (Android 13).
+
+android.permission.FOREGROUND_SERVICE_HEALTH
+Allows an app to use foreground services with the type "health".
+
+android.permission.USE_EXACT_ALARM
+Allows an app to use exact alarms without needing to request the SCHEDULE_EXACT_ALARM permission (for specific use cases).
+
+android.permission.REQUEST_COMPANION_PROFILE_WATCH
+Allows an app to request a companion device profile for a watch.
+
+android.permission.REQUEST_COMPANION_PROFILE_GLASSES
+Allows an app to request a companion device profile for glasses.
+
+android.permission.REQUEST_COMPANION_PROFILE_MEDICAL
+Allows application to request to associate with a AssociationRequest.DEVICE_PROFILE_MEDICAL device via CompanionDeviceManager (Android 17).
+
+android.permission.REQUEST_COMPANION_PROFILE_NEARBY_DEVICE_STREAMING
+Allows an app to request a companion device profile for streaming content to a nearby device.
+
+android.permission.READ_NEARBY_STREAMING_POLICY
+Allows an app to read the nearby streaming policy.
+
+android.permission.USE_REMOTE_AUTH
+Allows an app to use remote authentication.
+
+android.permission.ACCESS_HIDDEN_PROFILES
+💀 Allows access to hidden profiles on the device (Android 15).
+
+android.permission.ACCESS_HID
+Required by apps wanting to query for and/or access Human Interface Device (HID) nodes using HidManager (Android 17.1).
+
+android.permission.ACCESS_LAUNCHER_DATA
+This permission protects a content provider within home/launcher applications, enabling management of home screen metadata such as shortcut placement, launch intents, and labels (Android 16.1).
+
+android.permission.MANAGE_ONGOING_CALLS
+☠️ Allows an app to manage ongoing calls on the device (Android 12).
+
+android.permission.BIND_GMS_SERVICE
+Allows an app to bind to Google Play Services.
+
+com.huawei.android.launcher.permission.CHANGE_BADGE
+Allows a Huawei app to change the badge count on the home screen icon.
+
+com.huawei.android.launcher.permission.READ_SETTINGS
+Allows reading the Huawei launcher settings.
+
+com.huawei.android.launcher.permission.WRITE_SETTINGS
+Allows writing the Huawei launcher settings.
+
+com.oppo.launcher.permission.READ_SETTINGS
+Allows reading the Oppo launcher settings.
+
+com.oppo.launcher.permission.WRITE_SETTINGS
+Allows writing the Oppo launcher settings.
+
+me.everything.badger.permission.BADGE_COUNT_READ
+Allows an app to read badge counts from the ShortcutBadger library.
+
+me.everything.badger.permission.BADGE_COUNT_WRITE
+Allows an app to write badge counts via the ShortcutBadger library.
+
+android.permission.SET_UNPUBLISHED_HOTWORD_STATE
+Allows an app to set the state of an unpublished hotword.
+
+android.permission.MANAGE_APP_HIBERNATION
+👽 Allows an app to manage the hibernation state of other apps.
+
+android.permission.READ_SAFETY_CENTER_STATUS
+Allows an app to read the status of the Safety Center.
+
+android.permission.RECEIVE_SANDBOXED_DETECTION_TRAINING_DATA
+👽 Allows an app to receive sandboxed detection training data.
+
+android.permission.MANAGE_VIRTUAL_DEVICE
+👽 Allows an app to manage virtual devices.
+
+android.permission.MONITOR_INPUT
+💀 Allows an app to monitor all input events (mouse, keyboard, touch) sent to the system. Highly dangerous.
+
+android.permission.ACCESS_DRM_CERTIFICATES
+👽 Allows an app to access DRM certificates.
+
+android.permission.ACCESS_NETWORK_STACK
+👽 Allows an app to use the low-level network stack.
+
+android.permission.BIND_AUTOFILL_SERVICE
+💀 Allows an app to bind to an autofill service. Can intercept user credentials Android 8.0 (Oreo).
+
+android.permission.BIND_SCREENING_SERVICE
+☠️ Allows an app to bind to a call screening service.
+
+android.permission.BIND_IMS_SERVICE
+👽 Allows an app to bind to the IMS service.
+
+android.permission.BIND_EUICC_SERVICE
+👽 Allows an app to bind to the eUICC (eSIM) service.
+
+android.permission.BIND_CONDITION_PROVIDER_SERVICE
+Allows an app to bind to a condition provider service (Android 7.0).
+
+android.permission.BIND_CHOOSER_TARGET_SERVICE
+Allows an app to bind to a chooser target service (Android 6.0 - Android 11).
+
+android.permission.BIND_KEYGUARD_APPWIDGET
+Allows an app to bind to a keyguard widget.
+
+android.permission.BIND_RESOLVER_RANKER_SERVICE
+Allows an app to bind to a resolver ranker service.
+
+android.permission.BIND_SCREEN_INTERACTION_SERVICE
+💀 Allows an app to interact with the screen.
+
+android.permission.BIND_SOUND_TRIGGER_DETECTION_SERVICE
+Allows an app to bind to a sound trigger detection service.
+
+android.permission.BIND_VR_LISTENER_SERVICE
+Allows an app to bind to a VR listener service.
+
+android.permission.CRYPT_KEEPER
+👽 Internal permission for device encryption management.
+
+android.permission.CONFIRM_FULL_BACKUP
+👽 Allows an app to confirm a full backup/restore operation.
+
+android.permission.INSTALL_DYNAMIC_SYSTEM
+👽 Allows an app to install a dynamic system image.
+
+android.permission.MANAGE_BIOMETRIC
+💀 Allows an app to manage biometric credentials.
+
+android.permission.MANAGE_FINGERPRINT
+💀 Allows an app to manage fingerprint credentials.
+
+android.permission.RESET_FACE_LOCK
+💀 Allows an app to reset face lock credentials.
+
+android.permission.MODIFY_PARENTAL_CONTROLS
+Allows an app to modify parental controls.
+
+android.permission.REGISTER_STATS_PULL_ATOM
+Allows an app to register a pull atom for stats collection.
+
+android.permission.UNLIMITED_SHORTCUTS_API_CALLS
+Allows an app to call shortcut APIs an unlimited number of times.
+
+android.permission.WRITE_BLOCKED_NUMBERS
+💀 Allows an app to write to the blocked numbers list.
+
+android.permission.READ_BLOCKED_NUMBERS
+💀 Allows an app to read the blocked numbers list.
+
+com.miui.securitycenter.permission.SECURITY_CENTER
+👽 Xiaomi Security Center internal permission.
+
+com.xiaomi.permission.ACCESS_SERVICE
+💀 Xiaomi internal access service permission.
+
+com.hihonor.android.launcher.permission.CHANGE_BADGE
+Allows an app to change the badge count on Honor devices.
+
+com.hihonor.android.launcher.permission.READ_SETTINGS
+Allows reading Honor launcher settings.
+
+com.hihonor.android.launcher.permission.WRITE_SETTINGS
+Allows writing Honor launcher settings.
+
+com.vivo.notification.permission.BADGE_WRITE
+Allows an app to write to the badge counter on Vivo devices.
+
+com.htc.launcher.permission.READ_SETTINGS
+Allows reading HTC launcher settings.
+
+com.htc.launcher.permission.WRITE_SETTINGS
+Allows writing HTC launcher settings.
+
+com.htc.launcher.permission.UPDATE_SHORTCUT
+Allows updating HTC launcher shortcuts.
+
+android.permission.BIND_COMPANION_DEVICE_SERVICE
+Allows an app to bind to a companion device service (Android 12).
+
+android.permission.ACCESS_INPUT_FLINGER
+👽 Internal permission for low-level input management.
+
+android.permission.MANAGE_ACCESSIBILITY
+💀 Allows an app to manage accessibility settings.
+
+android.permission.OBSERVE_SENSOR_PRIVACY
+👽 Allows an app to observe sensor privacy changes.
+
+android.permission.MANAGE_SENSOR_PRIVACY
+👽 Allows an app to manage sensor privacy.
+
+android.permission.BRIGHTNESS_SLIDER_USAGE
+👽 Allows an app to access brightness slider usage stats.
+
+android.permission.ACCESS_AMBIENT_LIGHT_STATS
+👽 Allows an app to access ambient light statistics.
+
+android.permission.CONTROL_DEVICE_LIGHTS
+👽 Allows an app to control the device lights.
+
+android.permission.MANAGE_LOW_POWER_STANDBY
+👽 Allows an app to manage low-power standby.
+
+com.asus.launcher.permission.READ_SETTINGS
+Allows reading ASUS launcher settings.
+
+com.asus.launcher.permission.WRITE_SETTINGS
+Allows writing ASUS launcher settings.
+
+com.lge.launcher.permission.READ_SETTINGS
+Allows reading LG launcher settings.
+
+com.lge.launcher.permission.WRITE_SETTINGS
+Allows writing LG launcher settings.
+
+android.permission.MANAGE_ROLES
+👽 Allows an app to manage system roles.
+
+android.permission.CHANGE_APP_IDLE_STATE
+👽 Allows an app to change the idle state of other apps.
+
+android.permission.MANAGE_TEST_NETWORKS
+👽 Allows an app to manage test networks.
+
+android.permission.REGISTER_NSD_CONF_SETTLER_SERVICE
+👽 Allows an app to register a settler service for NSD.
+
+android.permission.LAUNCH_DEVICE_SETTLER
+👽 Allows an app to launch the device settler.
+
+android.permission.MANAGE_ETHERNET_NETWORKS
+👽 Allows an app to manage Ethernet networks.
+
+android.permission.RENOUNCE_PERMISSIONS
+👽 Allows an app to renounce its own permissions.
+
+android.permission.MANAGE_ONE_HANDED_MODE
+👽 Allows an app to manage one-handed mode settings.
+
+android.permission.MANAGE_SMARTSPACE
+👽 Allows an app to manage the smartspace service.
+
+android.permission.MANAGE_WALLPAPER_EFFECTS_GENERATION
+👽 Allows an app to manage wallpaper effects generation.
+
+android.permission.MANAGE_CACHED_APPS_HIGH_PRIORITY
+👽 Allows an app to manage cached apps with high priority.
+
+android.permission.USE_COLOR_DISPLAY
+👽 Allows an app to manage color display settings.
+
+android.permission.MANAGE_NOTIFICATIONS
+💀 Allows an app to manage notifications.
+
+android.permission.MANAGE_NOTIFICATION_LIST_STATE
+👽 Allows an app to manage the notification list state.
+
+com.samsung.android.launcher.permission.READ_SETTINGS
+Allows reading Samsung launcher settings.
+
+com.samsung.android.launcher.permission.WRITE_SETTINGS
+Allows writing Samsung launcher settings.
+
+com.sonymobile.launcher.permission.WRITE_SETTINGS
+Allows writing Sony launcher settings.
+
+com.oneplus.launcher.permission.READ_SETTINGS
+Allows reading OnePlus launcher settings.
+
+com.oneplus.launcher.permission.WRITE_SETTINGS
+Allows writing OnePlus launcher settings.
+
+android.permission.QUERY_AUDIO_STATE
+Allows an app to query the current audio state.
+
+android.permission.MANAGE_HOTWORD_DETECTION
+Allows an app to manage hotword detection services.
+
+android.permission.SET_SCREEN_LOCK_TIMEOUT
+Allows an app to set the screen lock timeout.
+
+android.permission.ACCESS_SHORTCUTS
+Allows an app to access and manage shortcuts.
+
+android.permission.START_VIEW_APP_FEATURES
+👽 Allows an app to start the view for app features.
+
+android.permission.START_VIEW_PERMISSION_USAGE_FOR_PERIOD
+👽 Allows an app to start the view for permission usage for a period.
+
+android.permission.MANAGE_FACE
+💀 Allows an app to manage face authentication credentials.
+
+android.permission.MANAGE_IRIS
+💀 Allows an app to manage iris authentication credentials.
+
+android.permission.MANAGE_CLOUDSEARCH
+Allows an app to manage cloud search services.
+
+android.permission.ACCESS_VR_STATE
+Allows an app to access VR state information.
+
+android.permission.MANAGE_DEBUGGING
+👽 Allows an app to manage device debugging.
+
+android.permission.ACCESS_MTP
+👽 Allows an app to access MTP (Media Transfer Protocol).
+
+android.permission.MANAGE_USB
+👽 Allows an app to manage USB devices.
+
+android.permission.MANAGE_REMOTE_AUTH
+👽 Allows an app to manage remote authentication.
+
+android.permission.SYSTEM_CAMERA
+💀 Allows an app to access the system cameras. Only available to system apps.
+
+android.permission.CAPTURE_VOICE_COMMUNICATION_OUTPUT
+💀 Allows an app to capture voice communication audio (e.g. VoIP calls).
+
+android.permission.SYSTEM_APPLICATION_OVERLAY
+Allows an app to display a window on top of all other applications.
+
+android.permission.SET_SYSTEM_AUDIO_CAPTION
+👽 Allows an app to set the system audio caption state.
+
+android.permission.REQUEST_NOTIFICATION_ASSISTANT_SERVICE
+Allows an app to request to become the notification assistant.
+
+android.permission.MANAGE_APP_PREDICTIONS
+👽 Allows an app to manage app prediction services.
+
+android.permission.ACCESS_TEXT_CLASSIFIER_BY_TYPE
+Allows an app to access text classification services.
+
+android.permission.MONITOR_DEFAULT_SMS_PACKAGE
+💀 Allows an app to monitor the default SMS application.
+
+android.permission.READ_OEM_UNLOCK_STATE
+👽 Allows an app to read the OEM unlock state (bootloader status).
+
+android.permission.USE_ON_DEVICE_INTELLIGENCE
+Allows an app to use on-device intelligence (AI) services.
+
+android.permission.PERSONAL_CONTEXT_PUBLISH_HINTS
+Allows an app to publish hints about personal context.
+
+android.permission.PERSONAL_CONTEXT_RECEIVE_HINTS
+Allows an app to receive hints about personal context.
+
+android.permission.CAPTURE_KEYBOARD
+💀 Allows an app to capture keyboard input. Potential keylogger behavior (Android 16.1).
+
+android.permission.USE_LOOPBACK_INTERFACE
+Allows an app to use the network loopback interface.
+
+com.android.chrome.permission.READ_WRITE_BOOKMARK_FOLDERS
+Allows Chrome to read and write to bookmark folders.
+
+android.permission.REQUEST_COMPANION_PROFILE_APP_STREAMING
+Allows an app to request a companion profile for app streaming.
+
+android.permission.REQUEST_TASK_HANDOFF
+Allows an app to request task handoff between devices.
+
+android.permission.READ_REMOTE_TASKS
+Allows an app to read tasks running on remote devices.
+
+android.permission.READ_HANDOFF_SETTINGS
+Allows an app to read handoff settings.
+
+android.permission.MODIFY_HANDOFF_SETTINGS
+Allows an app to modify handoff settings.
+
+android.permission.POST_BRIDGED_NOTIFICATIONS
+Allows an app to post notifications bridged from another device.
+
+android.permission.BYPASS_CONCURRENT_RECORD_AUDIO_RESTRICTION
+👽 Allows an app to record audio even when another app is recording.
+
+android.permission.READ_WALLPAPER_INTERNAL
+👽 Allows an app to read wallpaper data internally.
+
+android.permission.SET_WALLPAPER_COMPONENT
+Allows an app to set the current wallpaper component.
+
+android.permission.SET_WALLPAPER_DIM_AMOUNT
+Allows an app to set the dim amount of the wallpaper.
+
+android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS
+👽 Allows an app to control color transforms on the display.
+
+android.permission.LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK
+Allows launching a multi-pane settings screen via deep link.
+
+android.permission.ACCESS_AMBIENT_CONTEXT_EVENT
+Allows access to events from the ambient context service.
+
+android.permission.START_CROSS_PROFILE_ACTIVITIES
+Allows an app to start activities in a different user profile.
+
+android.permission.INJECT_KEY_EVENTS
+💀 Allows an app to inject key events (simulated typing). Highly sensitive.
+
+android.permission.PERSONAL_CONTEXT_RECEIVE_INSIGHTS
+Allows an app to receive insights based on personal context.
+
+android.permission.PERSONAL_CONTEXT_HOST_INSIGHT_SURFACE
+Allows an app to host surfaces for personal context insights.
+
+com.google.android.apps.nest.DOCK_MANAGER_SERVICE
+Allows access to the Google Nest Dock Manager service.
+
+com.microsoft.appmanager.permission.QS_TILE_PROVIDER
+Allows Microsoft App Manager to provide quick settings tiles.
+
+com.samsung.android.knox.permission.KNOX_ENTERPRISE_DEVICE_ADMIN
+👽 Samsung Knox Enterprise device administrator permission.
+
+com.samsung.android.knox.permission.KNOX_CERTIFICATE
+Samsung Knox certificate management permission.
+
+com.samsung.android.knox.permission.KNOX_SECURITY
+Samsung Knox security management permission.
+
+com.samsung.android.knox.permission.KNOX_CERT_PROVISIONING
+Samsung Knox certificate provisioning permission.
+
+android.permission.sec.ENTERPRISE_DEVICE_ADMIN
+👽 Samsung Enterprise device administrator permission.
+
+android.permission.sec.MDM_SECURITY
+Samsung MDM (Mobile Device Management) security permission.
+
+android.permission.sec.MDM_CERTIFICATE
+Samsung MDM certificate management permission.
+
+com.samsung.android.mdx.permission.GET_INSTANT_HOTSPOT_EVENT
+Allows access to Samsung instant hotspot events.
+
+com.google.android.as.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+Internal Google Android System Intelligence permission.
+
+com.google.android.gm.exchange.BIND
+Allows binding to the Gmail Exchange service.
+
+com.google.android.hangouts.START_HANGOUT
+Allows an app to start a Google Hangouts session.
+
+com.google.android.deskclock.permission.RECEIVE_ALERT_BROADCASTS
+Allows receiving alerts from the Google Desk Clock.
+
+android.permission.ACCESS_LOCAL_NETWORK
+A local network refers to an IP network that utilizes a broadcast-capable network interface, such as Wi-Fi or Ethernet, but excludes cellular (WWAN) or VPN connections (Android 17).
+
+android.permission.ACCEPT_HANDOVER
+Allows a calling app to continue a call which was started in another app (Android 9).
+
+android.permission.ACCESS_BIOMETRIC_SENSOR_STRENGTHS
+Allows an application to retrieve the sensor security strengths of the biometric sensors (Android 17).
+
+android.permission.ACCESS_BLOBS_ACROSS_USERS
+Allows an application to access data blobs across users (Android 12).
+
+android.permission.APPLY_PICTURE_PROFILE
+Allows an app to apply a PictureProfile to a layer via MediaCodec and, additionally, system apps via SurfaceControl.Transaction (Android 16).
+
+android.permission.BIND_ALTERNATIVE_MESSAGE_TRANSPORT_SERVICE
+Permission needed to ensure that only the system process can bind with the AlternativeMessageTransportService (Android 17).
+
+android.permission.BIND_APP_FUNCTION_SERVICE
+Must be required by an AppFunctionService, to ensure that only the system can bind to it (Android 16).
+
+android.permission.BIND_CALL_REDIRECTION_SERVICE
+Must be required by a CallRedirectionService, to ensure that only the system can bind to it (Android 10).
+
+android.permission.BIND_CARRIER_MESSAGING_CLIENT_SERVICE
+A subclass of CarrierMessagingClientService must be protected with this permission (Android 10).
+
+android.permission.BIND_CONTENT_RESTRICTION_SERVICE
+Permission required to bind content restriction service.
+
+android.permission.BIND_CONTENT_SAFETY_SERVICE
+Ensures only the platform can bind to the content safety service.
+
+android.permission.BIND_CONTROLS
+Allows SystemUI to request third party controls (Android 11).
+
+android.permission.BIND_CREDENTIAL_PROVIDER_SERVICE
+Must be required by a CredentialProviderService to ensure that only the system can bind to it (Android 14).
+
+android.permission.BIND_DATA_MIGRATION_FOR_PRIVATECOMPUTE
+Allows the system to bind to an application's data migration service for Private Compute (Android 17).
+
+android.permission.BIND_INCALL_SERVICE
+Must be required by a InCallService, to ensure that only the system can bind to it (Android 6.0).
+
+android.permission.BIND_PCC_EGRESS_SERVICE
+Allows a system application to bind to the Private Compute Core egress service.
+
+android.permission.BIND_QUICK_ACCESS_WALLET_SERVICE
+Must be required by a QuickAccessWalletService to ensure that only the system can bind to it (Android 11).
+
+android.permission.BIND_TV_AD_SERVICE
+Must be required by a android.media.tv.ad.TvAdService to ensure that only the system can bind to it (Android 16).
+
+android.permission.CALL_COMPANION_APP
+Allows an app which implements the InCallService API to be eligible to be enabled as a calling companion app. This means that the Telecom framework will bind to the app's InCallService implementation when there are calls active. The app can use the InCallService API to view information about calls on the system and control these calls (Android 10).
+
+android.permission.MANAGE_PERIPHERAL_CUSTOMIZATION
+Allows an application to manage peripheral customization (Android 17.1).
+
+com.android.voicemail.permission.WRITE_VOICEMAIL
+Allows an application to modify and remove existing voicemails in the system (Android 5.0).
+
+android.permission-group.ACTIVITY_RECOGNITION
+Used for permissions that are associated with activity recognition (Android 10).
+
+android.permission-group.CALENDAR
+Used for runtime permissions related to user's calendar Android 4.2 (Jelly Bean).
+
+android.permission-group.CAMERA
+Used for permissions that are associated with accessing camera or capturing images/video from the device Android 4.2 (Jelly Bean).
+
+android.permission-group.MICROPHONE
+Used for permissions that are associated with accessing microphone audio from the device. Note that phone calls also capture audio but are in a separate (more visible) permission group Android 4.2 (Jelly Bean).
+
+android.permission-group.NEARBY_DEVICES
+Required to be able to discover and connect to nearby Bluetooth devices (Android 12).
+
+android.permission-group.NOTIFICATIONS
+Used for permissions that are associated with posting notifications (Android 13).
+
+android.permission-group.PHONE
+Used for permissions that are associated telephony features (Android 6.0).
+
+android.permission-group.READ_MEDIA_AURAL
+Required to be able to read audio files from shared storage (Android 13).
+
+android.permission-group.READ_MEDIA_VISUAL
+Required to be able to read image and video files from shared storage (Android 13).
+
+android.permission-group.SENSORS
+Used for permissions that are associated with accessing body or environmental sensors (Android 6.0).
+
+android.permission-group.SMS
+Used for runtime permissions related to user's SMS messages (Android 6.0).
+
+android.permission-group.STORAGE
+Used for runtime permissions related to the shared external storage Android 1.6 (Donut).

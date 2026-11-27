@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- PHP Oval Brand Shape with Gradient -->
+    <path android:pathData="M12,4C6.48,4 2,7.58 2,12s4.48,8 10,8s10,-3.58 10,-8s-4.48,-8 -10,-8z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="2"
+                android:startY="4"
+                android:endX="22"
+                android:endY="20"
+                android:type="linear">
+                <item android:color="#8892C8" android:offset="0.0" />
+                <item android:color="#6C70A8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle depth shading -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.06"
+        android:pathData="M12,4C17.52,4 22,7.58 22,12s-4.48,8 -10,8z" />
+
+    <!-- "php" wordmark - real glyph outlines (evenOdd for letter counters) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M7.05,9.67L6.91,10.32Q7.48,9.60 8.30,9.60Q8.95,9.60 9.33,10.05Q9.71,10.51 9.71,11.29Q9.71,12.52 9.01,13.40Q8.31,14.28 7.32,14.28Q6.48,14.28 6.23,13.56L5.74,15.87L4.59,15.87L5.91,9.67ZM7.82,10.51Q7.30,10.51 6.91,11.09Q6.51,11.67 6.51,12.44Q6.51,12.86 6.71,13.11Q6.91,13.37 7.23,13.37Q7.77,13.37 8.15,12.80Q8.54,12.22 8.54,11.44Q8.54,11.02 8.35,10.77Q8.15,10.51 7.82,10.51ZM11.32,8.12L12.46,8.12L11.99,10.34Q12.62,9.60 13.46,9.60Q13.99,9.60 14.32,9.89Q14.65,10.19 14.65,10.68Q14.65,10.90 14.60,11.13L13.97,14.09L12.82,14.09L13.37,11.53Q13.42,11.27 13.42,11.13Q13.42,10.51 12.82,10.51Q12.43,10.51 12.13,10.81Q11.83,11.10 11.73,11.60L11.19,14.09L10.05,14.09ZM17.05,9.67L16.91,10.32Q17.48,9.60 18.30,9.60Q18.95,9.60 19.33,10.05Q19.71,10.51 19.71,11.29Q19.71,12.52 19.01,13.40Q18.31,14.28 17.32,14.28Q16.48,14.28 16.23,13.56L15.74,15.87L14.59,15.87L15.91,9.67ZM17.82,10.51Q17.30,10.51 16.91,11.09Q16.51,11.67 16.51,12.44Q16.51,12.86 16.71,13.11Q16.91,13.37 17.23,13.37Q17.77,13.37 18.15,12.80Q18.54,12.22 18.54,11.44Q18.54,11.02 18.35,10.77Q18.15,10.51 17.82,10.51Z" />
+
+</vector>

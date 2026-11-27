@@ -1,0 +1,25 @@
+# Captain Tools — AI Agent Coding Rules
+
+## Context Anchors
+- Always refer to `AGENTS.md` for project identity and high-level rules.
+- Architecture details: `/docs/ARCHITECTURE.md`.
+- Coding standards: `/docs/AI_RULES.md`.
+
+## Core Directives
+1. **Logging:** Only use `io.captain.tools.util.ZLog`. Forbid `android.util.Log`.
+2. **Architecture:** Follow MVVM with Hilt. Keep Activities/Fragments lean.
+3. **Packages:**
+    - New DEX logic -> `io.captain.tools.core.dex`
+    - New Archive logic -> `io.captain.tools.core.archive`
+    - New Security logic -> `io.captain.tools.core.security`
+    - New System logic -> `io.captain.tools.core.system`
+4. **Editor:** Maintain `LAYOUT_DIRECTION_LTR` and enable Bidi for Arabic.
+
+## Refusal Criteria
+- Refuse to create duplicate `FileUtils` or `SignUtil`.
+- Refuse to write business logic inside UI classes.
+- Refuse to add new dependencies without checking `libs.versions.toml` first.
+
+## Verification
+- Always ensure `assembleDebug` succeeds after structural changes.
+- Verify `AppDatabase` versioning if schema changes.

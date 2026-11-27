@@ -1,0 +1,21 @@
+{
+    name: ["SQL", ".sql", ".ddl", ".dml"]
+    ignoreCase: true
+    comment: {startsWith: "--"}
+    comment: {startsWith: "/*", endsWith: "*/"}
+    contains: [
+        {
+            start: {match: /'/}
+            end: {match: /(?m)'|$/}
+            style: "string"
+        }
+        {match: keywordsToRegex(
+            "SELECT INSERT UPDATE DELETE FROM WHERE JOIN INNER LEFT RIGHT FULL OUTER CROSS"
+            "ON AS GROUP BY HAVING ORDER ASC DESC LIMIT OFFSET UNION INTERSECT EXCEPT"
+            "CREATE ALTER DROP TRUNCATE TABLE VIEW INDEX DATABASE SCHEMA PROCEDURE FUNCTION"
+            "PRIMARY FOREIGN KEY REFERENCES CHECK DEFAULT UNIQUE NOT NULL AND OR NOT IS"
+        ), 0: "keyword"}
+        {match: keywordsToRegex("INT INTEGER BIGINT VARCHAR TEXT DATE DATETIME BOOLEAN"), 0: "type"}
+        {match: keywordsToRegex("NULL TRUE FALSE"), 0: "constant"}
+    ]
+}

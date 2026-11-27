@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Modern zoom-to-fill icon: 4 diagonal arrows with airy center gap -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M3,7 L3,3 L7,3
+                           M21,7 L21,3 L17,3
+                           M3,17 L3,21 L7,21
+                           M21,17 L21,21 L17,21
+                           M6.5,6.5 L10,10
+                           M17.5,6.5 L14,10
+                           M6.5,17.5 L10,14
+                           M17.5,17.5 L14,14" />
+</vector>

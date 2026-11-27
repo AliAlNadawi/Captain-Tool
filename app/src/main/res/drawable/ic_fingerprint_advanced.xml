@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Modern Tech Fingerprint Design -->
+    <!-- Arc 1 (Top) -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/vault_accent"
+        android:strokeLineCap="round"
+        android:pathData="M7,10c0,-2.76 2.24,-5 5,-5s5,2.24 5,5" />
+
+    <!-- Arc 2 (Middle) -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/vault_accent"
+        android:strokeLineCap="round"
+        android:pathData="M4.5,10c0,-4.14 3.36,-7.5 7.5,-7.5s7.5,3.36 7.5,7.5" />
+
+    <!-- Bottom Segments -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/vault_accent"
+        android:strokeLineCap="round"
+        android:pathData="M9,13.5c-1.1,0.5 -2,1.5 -2,3" />
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/vault_accent"
+        android:strokeLineCap="round"
+        android:pathData="M15,13.5c1.1,0.5 2,1.5 2,3" />
+
+    <!-- Central Scanner Point -->
+    <path
+        android:fillColor="@color/vault_accent"
+        android:pathData="M12,12m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0" />
+
+    <!-- Pulse Line (Visual only) -->
+    <path
+        android:strokeWidth="0.5"
+        android:strokeColor="@color/vault_accent"
+        android:strokeAlpha="0.4"
+        android:pathData="M2,12L22,12" />
+
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Main File Body with subtle gradient-like red -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M14,2H6C4.9,2 4,2.9 4,4V20C4,21.1 4.9,22 6,22H18C19.1,22 20,21.1 20,20V8L14,2Z" />
+
+    <!-- Top Corner Fold (Darker Red) -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M14,2V8H20L14,2Z" />
+
+    <!-- Central PDF Label Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,12h10v4H7z" />
+
+    <!-- PDF Text Cutout -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M9.4,13.1h-1v1.8h0.4v-0.7h0.5c0.4,0 0.7,-0.2 0.7,-0.6C10,13.3 9.8,13.1 9.4,13.1z M9.4,13.9H8.8v-0.4h0.6c0.2,0 0.3,0.1 0.3,0.2C9.7,13.8 9.6,13.9 9.4,13.9z M12.5,13.1h-1v1.8h0.7c0.6,0 1,-0.4 1,-0.9V14C13.2,13.5 12.9,13.1 12.5,13.1z M12.8,14c0,0.4 -0.3,0.6 -0.6,0.6h-0.3v-1.1h0.3C12.5,13.5 12.8,13.7 12.8,14z M15.5,13.1h-1v1.8h0.4v-0.7h0.5v-0.4h-0.5v-0.4h0.6V13.1z" />
+
+    <!-- Bottom Lines for Document Feel -->
+    <path
+        android:fillColor="#FFCDD2"
+        android:pathData="M7,18h10v1H7zM7,20h7v1H7z"
+        android:visibility="gone"/>
+</vector>

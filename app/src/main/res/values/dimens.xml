@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="grid_spacing">2dp</dimen>
+    <dimen name="listItemMarginVertical">1dp</dimen>
+    <dimen name="listItemMarginHorizontal">8dp</dimen>
+    <dimen name="listItemPaddingVertical">12dp</dimen>
+    <dimen name="listItemPaddingHorizontal">16dp</dimen>
+    <dimen name="listItemCornerRadius">28dp</dimen>
+    <dimen name="listItemCornerRadiusInner">4dp</dimen>
+    <dimen name="listItemIndicatorWidth">9dp</dimen>
+
+    <dimen name="tag_cloud_spacing">4dp</dimen>
+    <dimen name="action_button_radius">16dp</dimen>
+</resources>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/bar_background"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvFileName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="File Name"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:stretchColumns="1,2,3">
+
+            <TableRow>
+                <View />
+                <TextView android:text="R" android:textColor="#888" android:gravity="center" />
+                <TextView android:text="W" android:textColor="#888" android:gravity="center" />
+                <TextView android:text="X" android:textColor="#888" android:gravity="center" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="8dp">
+                <TextView android:text="Owner" android:textColor="@color/white" />
+                <CheckBox android:id="@+id/cbOwnerRead" />
+                <CheckBox android:id="@+id/cbOwnerWrite" />
+                <CheckBox android:id="@+id/cbOwnerExec" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="8dp">
+                <TextView android:text="Group" android:textColor="@color/white" />
+                <CheckBox android:id="@+id/cbGroupRead" />
+                <CheckBox android:id="@+id/cbGroupWrite" />
+                <CheckBox android:id="@+id/cbGroupExec" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="8dp">
+                <TextView android:text="Other" android:textColor="@color/white" />
+                <CheckBox android:id="@+id/cbOtherRead" />
+                <CheckBox android:id="@+id/cbOtherWrite" />
+                <CheckBox android:id="@+id/cbOtherExec" />
+            </TableRow>
+        </TableLayout>
+
+        <TextView
+            android:id="@+id/tvOctal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:text="644"
+            android:textColor="@color/colorAccent"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="end">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancel"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cancel" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/save" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

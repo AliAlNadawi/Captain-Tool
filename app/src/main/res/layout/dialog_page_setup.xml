@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/paper_size"
+            android:textAppearance="@style/TextAppearance.Material3.TitleSmall"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgPaperSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <RadioButton android:id="@+id/rbA4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="A4" android:checked="true" />
+            <RadioButton android:id="@+id/rbA3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="A3" android:layout_marginStart="12dp" />
+            <RadioButton android:id="@+id/rbLetter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Letter" android:layout_marginStart="12dp" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/margins"
+            android:textAppearance="@style/TextAppearance.Material3.TitleSmall"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgMargins"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <RadioButton android:id="@+id/rbMarginSmall" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/margin_small" />
+            <RadioButton android:id="@+id/rbMarginNormal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/level_normal" android:checked="true" android:layout_marginStart="12dp" />
+            <RadioButton android:id="@+id/rbMarginLarge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/margin_large" android:layout_marginStart="12dp" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/header_logo"
+            android:textAppearance="@style/TextAppearance.Material3.TitleSmall"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSelectLogo"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_image" />
+
+            <ImageView
+                android:id="@+id/ivLogoPreview"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="16dp"
+                android:scaleType="centerInside"
+                android:visibility="gone"
+                android:contentDescription="Logo preview" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClearLogo"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:icon="@drawable/ic_close_small"
+                android:visibility="gone" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

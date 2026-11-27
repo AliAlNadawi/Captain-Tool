@@ -1,0 +1,17 @@
+package io.captain.tools.ui.apps.details.struct;
+
+import androidx.annotation.NonNull;
+import java.util.Objects;
+
+public class AppDetailsItem<T> {
+    @NonNull public T item;
+    @NonNull public String name = "";
+    public AppDetailsItem(@NonNull T object) { item = object; }
+    @Override public boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof AppDetailsItem)) return false;
+        AppDetailsItem<?> that = (AppDetailsItem<?>) o;
+        return name.equals(that.name);
+    }
+    @Override public int hashCode() { return Objects.hash(name); }
+}

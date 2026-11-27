@@ -1,0 +1,12 @@
+{
+  "name": "cpp",
+  "scopeName": "source.cpp",
+  "rules": [
+    { "type": "comment", "regex": "//.*|/\\*[\\s\\S]*?\\*/" },
+    { "type": "directive", "regex": "^\\s*#\\s*(include|define|undef|ifdef|ifndef|if|else|elif|endif|pragma)\\b.*" },
+    { "type": "string", "regex": "\"(\\\\.|[^\"])*\"|'(\\\\.|[^'])*'" },
+    { "type": "keyword", "regex": "\\b(auto|bool|break|case|catch|char|class|const|continue|default|delete|do|double|else|enum|explicit|export|extern|false|float|for|friend|goto|if|inline|int|long|mutable|namespace|new|operator|private|protected|public|register|reinterpret_cast|return|short|signed|sizeof|static|struct|switch|template|this|throw|true|try|typedef|typeid|typename|union|unsigned|using|virtual|void|volatile|while)\\b" },
+    { "type": "type", "regex": "\\b[A-Z][a-zA-Z0-9_]*_t\\b|\\b[A-Z][a-zA-Z0-9_]*\\b" },
+    { "type": "number", "regex": "\\b0x[0-9a-fA-F]+L?\\b|\\b\\d+(\\.\\d+)?f?L?\\b" }
+  ]
+}

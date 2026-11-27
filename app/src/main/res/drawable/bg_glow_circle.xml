@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_glow_circle.xml — soft teal glow ring behind the loading spinner -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer soft glow -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#0A4FC3F7" />
+            <size android:width="96dp" android:height="96dp" />
+        </shape>
+    </item>
+
+    <!-- Mid ring -->
+    <item
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp">
+        <shape android:shape="oval">
+            <solid android:color="#144FC3F7" />
+        </shape>
+    </item>
+
+    <!-- Inner ring -->
+    <item
+        android:left="18dp"
+        android:top="18dp"
+        android:right="18dp"
+        android:bottom="18dp">
+        <shape android:shape="oval">
+            <solid android:color="#1E1E2E" />
+        </shape>
+    </item>
+
+</layer-list>

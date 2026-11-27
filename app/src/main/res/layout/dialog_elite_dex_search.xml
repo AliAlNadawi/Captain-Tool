@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#121212"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Search Options"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Text to find -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Text to find"
+            android:textColor="#999999"
+            android:textSize="12sp"
+            android:layout_marginBottom="8dp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/et_find"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00B0FF"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:hint="Enter keyword..."
+            android:textColorHint="#444444"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Path and Exclude List -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/pathTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Scope path"
+                android:textColor="#999999"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:id="@+id/layout_exclude_list"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:background="?attr/selectableItemBackground">
+
+                <CheckBox
+                    android:id="@+id/cb_use_exclude_list"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:buttonTint="#00B0FF" />
+
+                <TextView
+                    android:id="@+id/tv_exclude_list"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Exclude List"
+                    android:textColor="#00B0FF"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/et_path"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00B0FF"
+            android:text="/"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Search type -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Search type"
+            android:textColor="#999999"
+            android:textSize="12sp"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinner_search_type"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:backgroundTint="#FFFFFF"
+            android:layout_marginBottom="24dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Checkboxes in a cleaner Grid -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:layoutDirection="ltr">
+
+            <CheckBox
+                android:id="@+id/cb_search_subfolders"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Subfolders"
+                android:textColor="#CCCCCC"
+                android:textSize="13sp"
+                android:buttonTint="#00B0FF"
+                android:checked="true" />
+
+            <CheckBox
+                android:id="@+id/cb_match_case"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Match case"
+                android:textColor="#CCCCCC"
+                android:textSize="13sp"
+                android:buttonTint="#00B0FF" />
+
+            <CheckBox
+                android:id="@+id/cb_regex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Regex"
+                android:textColor="#CCCCCC"
+                android:textSize="13sp"
+                android:buttonTint="#00B0FF" />
+
+            <CheckBox
+                android:id="@+id/cb_exactly_match"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Exact match"
+                android:textColor="#CCCCCC"
+                android:textSize="13sp"
+                android:buttonTint="#00B0FF" />
+
+            <CheckBox
+                android:id="@+id/cb_skip_unimportant"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skip noise"
+                android:textColor="#03A9F4"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:buttonTint="#03A9F4" />
+
+            <CheckBox
+                android:id="@+id/cb_hex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hex"
+                android:textColor="#CCCCCC"
+                android:textSize="13sp"
+                android:buttonTint="#00B0FF"
+                android:visibility="gone" />
+
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>

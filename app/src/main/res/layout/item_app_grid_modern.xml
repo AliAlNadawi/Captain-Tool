@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:checkable="true"
+    app:cardBackgroundColor="@color/app_card_bg_selector"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:rippleColor="#2080D8FF"
+    app:strokeColor="@color/app_card_stroke_selector"
+    app:strokeWidth="2dp"
+    app:checkedIcon="@drawable/ic_check_small"
+    app:checkedIconTint="#4CAF50"
+    app:checkedIconSize="20dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="16dp"
+            android:paddingBottom="12dp"
+            android:paddingHorizontal="8dp">
+
+            <ImageView
+                android:id="@+id/imgAppIcon"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_gravity="center"
+                android:scaleType="fitCenter"
+                android:src="@android:drawable/sym_def_app_icon"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tvAppName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="2"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:lineSpacingExtra="2dp" />
+
+            <TextView
+                android:id="@+id/tvAppSize"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="#AAAAAA"
+                android:textSize="9sp"
+                android:alpha="0.7" />
+
+            <TextView
+                android:id="@+id/tvSplitBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/badge_blue_bg"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="1dp"
+                android:text="SPLIT"
+                android:textColor="#FFFFFF"
+                android:textSize="7sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <!-- Hidden checkbox to maintain logic compatibility without visual clutter -->
+            <CheckBox
+                android:id="@+id/cbSelect"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- ── Top-Right Technical Indicators ── -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/tvArchBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_tag"
+                android:backgroundTint="@color/badge_cpu_64"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="1dp"
+                android:text="64"
+                android:textColor="#FFFFFF"
+                android:textSize="7sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/ivRunningStatus"
+                android:layout_width="6dp"
+                android:layout_height="6dp"
+                android:layout_marginTop="4dp"
+                android:src="@drawable/dot_green"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- ── Bottom-Left API Level ── -->
+        <TextView
+            android:id="@+id/tvTargetSdkBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|start"
+            android:layout_margin="8dp"
+            android:text="34"
+            android:textColor="@color/text_hint"
+            android:textSize="8sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+</com.google.android.material.card.MaterialCardView>
