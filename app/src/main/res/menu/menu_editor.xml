@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_undo"
+        android:title="@string/undo"
+        android:icon="@drawable/ic_undo"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_redo"
+        android:title="@string/redo"
+        android:icon="@drawable/ic_redo"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_search"
+        android:title="@string/search"
+        android:icon="@drawable/ic_search"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_save"
+        android:title="@string/save"
+        android:icon="@android:drawable/ic_menu_save"
+        app:showAsAction="always" />
+
+
+    <item
+        android:id="@+id/action_rtl_mode"
+        android:title="@string/action_rtl_mode"
+        android:checkable="true"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_font_selection"
+        android:title="@string/action_font_selection"
+        app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/action_font_default"
+                    android:title="@string/action_font_default" />
+                <item
+                    android:id="@+id/action_font_jetbrains"
+                    android:title="JetBrains Mono" />
+                <item
+                    android:id="@+id/action_font_noto"
+                    android:title="Noto Sans Arabic" />
+                <item
+                    android:id="@+id/action_font_ibm"
+                    android:title="IBM Plex" />
+                <item
+                    android:id="@+id/action_font_tajawal"
+                    android:title="Tajawal" />
+                <item
+                    android:id="@+id/action_font_mono"
+                    android:title="@string/action_font_mono" />
+            </group>
+        </menu>
+    </item>
+
+
+    <item
+        android:id="@+id/action_close_tab"
+        android:title="إغلاق التبويب"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_close_all"
+        android:title="إغلاق الكل"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_close_others"
+        android:title="إغلاق التبويبات الأخرى"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_export_pdf"
+        android:title="@string/save_as_pdf"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_ai_analyze"
+        android:title="تحليل بالذكاء الاصطناعي"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_goto"
+        android:title="@string/go_to_line"
+        app:showAsAction="never" />
+
+</menu>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="#1E1E1E"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="10dp"
+    app:strokeColor="#333333"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/processing"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Current File Label & Progress -->
+        <TextView
+            android:id="@+id/tvCurrentFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="..."
+            android:textColor="#B0BEC5"
+            android:textSize="13sp"
+            android:singleLine="true"
+            android:ellipsize="middle"
+            android:layout_marginBottom="6dp" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressCurrent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:indicatorColor="#64B5F6"
+            app:trackColor="#2C2C2C"
+            app:trackThickness="4dp"
+            app:trackCornerRadius="2dp" />
+
+        <!-- Total Progress Label & Progress -->
+        <TextView
+            android:id="@+id/tvTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 B / 0 B"
+            android:textColor="#E0E0E0"
+            android:textSize="13sp"
+            android:layout_marginBottom="6dp" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:indicatorColor="#81C784"
+            app:trackColor="#2C2C2C"
+            app:trackThickness="6dp"
+            app:trackCornerRadius="3dp" />
+
+        <!-- Speed & ETA Metrics Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvSpeed"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="0 B/s"
+                android:textColor="#4FC3F7"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvEta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ETA: --:--"
+                android:textColor="#FFCA28"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- Cancel Action Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancelTransfer"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="@string/cancel"
+            android:textColor="#FF5252"
+            app:backgroundTint="#2C2C2C"
+            app:cornerRadius="10dp"
+            app:strokeColor="#FF5252"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

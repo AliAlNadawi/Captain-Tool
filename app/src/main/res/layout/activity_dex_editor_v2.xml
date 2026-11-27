@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fitsSystemWindows="true">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bar_background">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="@string/studio_title"
+            app:titleTextColor="#FFFFFF" />
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/mainTabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:background="@color/bar_background"
+            app:tabIndicatorColor="#2196F3"
+            app:tabSelectedTextColor="#2196F3"
+            app:tabTextColor="#777777"
+            app:tabMode="scrollable"
+            app:tabGravity="fill">
+            <com.google.android.material.tabs.TabItem android:text="@string/tab_explorer_upper" />
+            <com.google.android.material.tabs.TabItem android:text="@string/tab_search_upper" />
+            <com.google.android.material.tabs.TabItem android:text="@string/tab_smart_scan_upper" />
+            <com.google.android.material.tabs.TabItem android:text="@string/tab_multi_search_upper" />
+        </com.google.android.material.tabs.TabLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- Main Content (Explorer/Search/Scan) -->
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/mainViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </FrameLayout>
+
+    <!-- Indexing & Build Overlays -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardIndexing"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="16dp"
+        app:cardBackgroundColor="#222222"
+        app:cardCornerRadius="10dp"
+        android:visibility="gone">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+            <TextView
+                android:id="@+id/tvIndexingStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indexing_dots"
+                android:textColor="#CCCCCC"
+                android:textSize="10sp" />
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progressIndexing"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                app:trackThickness="2dp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/btnBuild"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:text="@string/btn_build"
+        app:icon="@drawable/ic_hammer"
+        android:visibility="gone"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#2196F3" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,20 @@
+{
+    name: ["Java", ".java", ".jsp"]
+    comment: {startsWith: "//"}
+    comment: {startsWith: "/*", endsWith: "*/"}
+
+    contains: [
+        {builtin: #JAVA_QUOTED_STRING#}
+        {builtin: #JAVA_NUMBER#}
+        {match: /@\w+(?:\.\w+)*/, 0: "meta"}
+        {match: keywordsToRegex(
+                "if else switch case default for while do break continue return"
+                "try catch finally throw throws class interface enum extends implements"
+                "public protected private static final abstract synchronized volatile transient native"
+                "void boolean byte char short int long float double new this super instanceof"
+                "package import var record true false null"
+            ), 0: "keyword"
+        }
+    ]
+    codeFormatter: #BUILT_IN_JAVA_FORMATTER#
+}

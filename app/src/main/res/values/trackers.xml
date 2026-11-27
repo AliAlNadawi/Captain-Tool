@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Combined list of tracker package signatures and their names -->
+    <string-array name="tracker_signatures">
+        <item>com.google.android.gms.ads|AdMob</item>
+        <item>com.google.firebase.analytics|Firebase Analytics</item>
+        <item>com.facebook.ads|Facebook Ads</item>
+        <item>com.facebook.accountkit|Facebook AccountKit</item>
+        <item>com.unity3d.ads|Unity Ads</item>
+        <item>com.appsflyer|AppsFlyer</item>
+        <item>com.adjust.sdk|Adjust</item>
+        <item>com.crashlytics|Crashlytics</item>
+        <item>com.mopub|MoPub</item>
+        <item>com.applovin|AppLovin</item>
+        <item>com.vungle|Vungle</item>
+        <item>com.ironsource|ironSource</item>
+        <item>com.adcolony|AdColony</item>
+        <item>com.startapp|StartApp</item>
+        <item>com.tapjoy|Tapjoy</item>
+        <item>com.flurry|Flurry</item>
+        <item>com.umeng.analytics|Umeng Analytics</item>
+        <item>com.yandex.metrica|Yandex Metrica</item>
+        <item>com.mixpanel.android|Mixpanel</item>
+        <item>com.amplitude.api|Amplitude</item>
+        <item>com.segment.analytics|Segment</item>
+        <item>com.onesignal|OneSignal</item>
+        <item>com.pushwoosh|Pushwoosh</item>
+        <item>com.clevertap|CleverTap</item>
+        <item>com.localytics|Localytics</item>
+        <item>com.leanplum|Leanplum</item>
+        <item>com.instabug|Instabug</item>
+        <item>com.bugsnag|Bugsnag</item>
+        <item>com.newrelic|New Relic</item>
+        <item>com.appdynamics|AppDynamics</item>
+        <item>com.dynatrace|Dynatrace</item>
+        <item>io.sentry|Sentry</item>
+        <item>com.microsoft.appcenter|MS App Center</item>
+        <item>com.amazon.device.ads|Amazon Ads</item>
+        <item>com.inmobi|InMobi</item>
+        <item>com.chartboost|Chartboost</item>
+        <item>com.adgatemedia|AdGate Media</item>
+        <item>com.adgem|AdGem</item>
+        <item>com.vungle.warren|Vungle</item>
+        <item>com.fyber|Fyber</item>
+        <item>com.ogury|Ogury</item>
+        <item>com.pangle.ads|Pangle</item>
+        <item>com.smaato.sdk|Smaato</item>
+        <item>com.pubnative|PubNative</item>
+        <item>com.admixer|Admixer</item>
+        <item>com.smartadserver|Smart AdServer</item>
+    </string-array>
+</resources>

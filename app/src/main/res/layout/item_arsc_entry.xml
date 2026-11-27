@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--  item_arsc_entry.xml  –  Config variant row  OR  entry row inside a config  -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:minHeight="46dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="10dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:background="@drawable/ripple_item_dark"
+    android:clickable="true"
+    android:focusable="true">
+
+    <CheckBox
+        android:id="@+id/cbSelect"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginEnd="8dp"
+        android:buttonTint="#4CAF50"
+        android:visibility="gone"
+        android:clickable="false"
+        android:focusable="false" />
+
+    <!-- Colored icon badge  "<>"  or  "S" etc. -->
+    <FrameLayout
+        android:id="@+id/iconContainer"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_icon_entry">
+
+        <TextView
+            android:id="@+id/tvIcon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            android:textColor="#4FC3F7"
+            android:text="&lt;&gt;" />
+
+    </FrameLayout>
+
+    <!-- Text column -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <!-- Entry / config name -->
+        <TextView
+            android:id="@+id/tvEntryName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#CDD2E8"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif-medium"
+            android:singleLine="true"
+            android:ellipsize="end" />
+
+        <!-- Value / hint (entry value, or entry count for configs) -->
+        <TextView
+            android:id="@+id/tvEntryValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:textColor="#464C6A"
+            android:textSize="11.5sp"
+            android:fontFamily="monospace"
+            android:singleLine="true"
+            android:ellipsize="end" />
+
+    </LinearLayout>
+
+    <!-- Optional right chevron (visible for configs, gone for entries) -->
+    <TextView
+        android:id="@+id/tvChevron"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:gravity="center"
+        android:text="›"
+        android:textColor="#2A3050"
+        android:textSize="18sp"
+        android:visibility="gone" />
+
+</LinearLayout>

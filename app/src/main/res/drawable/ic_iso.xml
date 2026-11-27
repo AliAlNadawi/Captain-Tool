@@ -1,0 +1,111 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/apk/res-auto"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Layer 1: Soft Ambient Shadow -->
+    <path
+        android:pathData="M12,12m-10.5,0a10.5,10.5 0,1 1,21,0a10.5,10.5 0,1 1,-21,0"
+        android:fillColor="#000000"
+        android:fillAlpha="0.12"/>
+
+    <!-- Layer 2: Deep Sky Blue Base (Concave Effect) -->
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M12,12m-9.5,0a9.5,9.5 0,1 1,19,0a9.5,9.5 0,1 1,-19,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="12"
+                android:centerY="12"
+                android:gradientRadius="9.5"
+                android:type="radial">
+                <item android:offset="0.0" android:color="#E1F5FE"/>
+                <item android:offset="0.6" android:color="#B3E5FC"/>
+                <item android:offset="1.0" android:color="#4FC3F7"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 3: Anisotropic Refraction (Main Sweep) -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M12,12m-9.5,0a9.5,9.5 0,1 1,19,0a9.5,9.5 0,1 1,-19,0"
+        android:fillAlpha="0.4">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="12"
+                android:centerY="12"
+                android:type="sweep">
+                <item android:offset="0.0" android:color="#00FFFFFF"/>
+                <item android:offset="0.1" android:color="#80FFFFFF"/>
+                <item android:offset="0.2" android:color="#00FFFFFF"/>
+                <item android:offset="0.5" android:color="#00FFFFFF"/>
+                <item android:offset="0.6" android:color="#80FFFFFF"/>
+                <item android:offset="0.7" android:color="#00FFFFFF"/>
+                <item android:offset="1.0" android:color="#00FFFFFF"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 4: Subtle Blue Rim Refraction -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M12,12m-9.5,0a9.5,9.5 0,1 1,19,0a9.5,9.5 0,1 1,-19,0"
+        android:fillAlpha="0.2">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="12"
+                android:centerY="12"
+                android:type="sweep">
+                <item android:offset="0.25" android:color="#00FFFFFF"/>
+                <item android:offset="0.35" android:color="#B3E5FC"/>
+                <item android:offset="0.45" android:color="#00FFFFFF"/>
+                <item android:offset="0.75" android:color="#00FFFFFF"/>
+                <item android:offset="0.85" android:color="#B3E5FC"/>
+                <item android:offset="0.95" android:color="#00FFFFFF"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 5: Inner Metallic Gold Clamp Area -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M12,12m-3,0a3,3 0,1 1,6,0a3,3 0,1 1,-6,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="12"
+                android:centerY="12"
+                android:gradientRadius="3"
+                android:type="radial">
+                <item android:offset="0.0" android:color="#FFECB3"/>
+                <item android:offset="0.7" android:color="#FFD54F"/>
+                <item android:offset="1.0" android:color="#FFA000"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 6: Center Hole (Depth) -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M12,12m-1.5,0a1.5,1.5 0,1 1,3,0a1.5,1.5 0,1 1,-3,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="12"
+                android:centerY="12"
+                android:gradientRadius="1.5"
+                android:type="radial">
+                <item android:offset="0.0" android:color="#212121"/>
+                <item android:offset="1.0" android:color="#616161"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer 7: Final Rim Highlight (Polish) -->
+    <path
+        android:pathData="M12,3c4.97,0 9,4.03 9,9s-4.03,9 -9,9s-9,-4.03 -9,-9s4.03,-9 9,-9zM12,3.2c-4.86,0 -8.8,3.94 -8.8,8.8s3.94,8.8 8.8,8.8s8.8,-3.94 8.8,-8.8s-3.94,-8.8 -8.8,-8.8z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.15"/>
+
+</vector>

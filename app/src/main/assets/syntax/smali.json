@@ -1,0 +1,12 @@
+{
+  "name": "smali",
+  "scopeName": "source.smali",
+  "rules": [
+    { "type": "directive", "regex": "^\\s*\\.(class|super|source|implements|field|subannotation|annotation|enum|method|end|registers|locals|array-data|packed-switch|sparse-switch)" },
+    { "type": "comment", "regex": "#.*" },
+    { "type": "string", "regex": "\"(\\\\.|[^\"])*\"" },
+    { "type": "type", "regex": "L[a-zA-Z0-9_/$]+;" },
+    { "type": "keyword", "regex": "\\b(public|private|protected|static|final|synchronized|bridge|varargs|native|abstract|strictfp|synthetic|constructor|declared-synchronized)\\b" },
+    { "type": "number", "regex": "\\b0x[0-9a-fA-F]+L?\\b|\\b\\d+L?\\b" }
+  ]
+}

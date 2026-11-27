@@ -1,0 +1,11 @@
+{
+  "name": "python",
+  "scopeName": "source.python",
+  "rules": [
+    { "type": "comment", "regex": "#.*" },
+    { "type": "string", "regex": "\"\"\"[\\s\\S]*?\"\"\"|'''[\\s\\S]*?'''|\"(\\\\.|[^\"])*\"|'(\\\\.|[^'])*'" },
+    { "type": "keyword", "regex": "\\b(def|class|import|from|return|if|elif|else|while|for|in|try|except|finally|raise|with|as|pass|break|continue|lambda|global|nonlocal|and|or|not|is|None|True|False|async|await|yield)\\b" },
+    { "type": "type", "regex": "\\b[A-Z][a-zA-Z0-9_]*\\b" },
+    { "type": "number", "regex": "\\b0x[0-9a-fA-F]+\\b|\\b\\d+(\\.\\d+)?\\b" }
+  ]
+}

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Branding -->
+    <color name="colorPrimary">#10B981</color>
+    <color name="colorPrimaryDark">#0D9488</color>
+    <color name="colorAccent">#10B981</color>
+    <color name="colorSecondary">#34D399</color>
+    <color name="pro_gold">#FFD700</color>
+    <color name="pro_gold_variant">#FFC107</color>
+
+    <!-- DARK MODE COLORS (MT Manager Exact Palette) -->
+    <color name="md_theme_dark_background">#262626</color>
+    <color name="md_theme_dark_surface">#202020</color>
+    <color name="md_theme_dark_surfaceVariant">#2D2D2D</color>
+    <color name="md_theme_dark_onSurface">#FFFFFF</color>
+    <color name="md_theme_dark_onSurfaceVariant">#9E9E9E</color>
+
+    <!-- Functional Aliases (Point to Dark values) -->
+    <color name="background">@color/md_theme_dark_background</color>
+    <color name="surface">@color/md_theme_dark_surface</color>
+    <color name="surface_variant">@color/md_theme_dark_surfaceVariant</color>
+    <color name="text_primary">@color/md_theme_dark_onSurface</color>
+    <color name="text_secondary">@color/md_theme_dark_onSurfaceVariant</color>
+    <color name="dialog_background">@color/md_theme_dark_surface</color>
+    <color name="divider">#1EFFFFFF</color>
+
+    <!-- Legacy / Compatibility Aliases -->
+    <color name="textColorPrimary">@color/text_primary</color>
+    <color name="textColorSecondary">@color/text_secondary</color>
+    <color name="onBackground">#FFFFFF</color>
+    <color name="window_background">@color/background</color>
+    <color name="colorBackground">@color/background</color>
+    <color name="bar_background">@color/surface</color>
+    <color name="surface_card">@color/surface</color>
+    <color name="text_hint">#666666</color>
+    <color name="soft_text_secondary">#888888</color>
+
+    <!-- Essential Custom Colors -->
+    <color name="elite_dark">#0A0A0C</color>
+    <color name="elite_purple">#8B5CF6</color>
+    <color name="elite_glass_border">#22FFFFFF</color>
+    <color name="pro_card_bg">#252525</color>
+    <color name="folder_icon">#E0E0E0</color>
+    <color name="file_icon">#BDBDBD</color>
+    <color name="brand_green">#10B981</color>
+    <color name="colorHeader">#10B981</color>
+
+    <!-- Vault & Cleaner -->
+    <color name="vault_accent">#10B981</color>
+    <color name="cleaner_bg">@color/background</color>
+    <color name="cleaner_card_bg">#1E293B</color>
+    <color name="cleaner_card_stroke">#2EFFFFFF</color>
+    <color name="cleaner_gradient_start">#10B981</color>
+    <color name="cleaner_gradient_end">#34D399</color>
+    <color name="cleaner_progress_bg">#334155</color>
+    <color name="tab_indicator_color">#10B981</color>
+
+    <!-- State Colors -->
+    <color name="success">#10B981</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+    <color name="info">#3B82F6</color>
+    <color name="pure_red">#FF0000</color>
+    <color name="red">#FF4444</color>
+    <color name="purple">#673AB7</color>
+    <color name="pumpkin_orange">#ff8017</color>
+    <color name="blue_mountain">#09868b</color>
+    <color name="lilac_bush_purple">#8267b8</color>
+    <color name="badge_cpu_64">#818CF8</color>
+    <color name="badge_target_high">#10B981</color>
+
+    <!-- PDF Related -->
+    <color name="doc_pdf">#FF5252</color>
+    <color name="doc_word">#42A5F5</color>
+    <color name="doc_text">#9E9E9E</color>
+    <color name="doc_code">#AB47BC</color>
+    <color name="doc_archive">#FFA726</color>
+    <color name="pdf_cat_creation">#252525</color>
+    <color name="pdf_cat_modification">#252525</color>
+    <color name="pdf_cat_security">#252525</color>
+    <color name="pdf_cat_conversion">#252525</color>
+</resources>

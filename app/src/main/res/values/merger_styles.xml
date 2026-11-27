@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme_MyApp_Light" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/merger_colorPrimary</item>
+        <item name="colorAccent">@color/merger_colorAccent</item>
+    </style>
+    <style name="Theme_MyApp_Dark" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/merger_colorPrimary</item>
+        <item name="colorAccent">@color/merger_colorAccent</item>
+    </style>
+    <style name="Theme_MyApp_Black" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/merger_colorPrimary</item>
+        <item name="colorAccent">@color/merger_colorAccent</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

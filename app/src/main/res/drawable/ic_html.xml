@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Premium Shield with Vibrant Linear Gradient -->
+    <path android:pathData="M3,2L21,2 19.35,20.12 12,22 4.65,20.12z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="21"
+                android:endY="22"
+                android:startX="3"
+                android:startY="2"
+                android:type="linear">
+                <item android:color="#F16529" android:offset="0.0" />
+                <item android:color="#E44D26" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Right-Side Depth Layer -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.05"
+        android:pathData="M12,2L21,2 19.35,20.12 12,22z" />
+
+    <!-- Pure White '5' Logo - Corrected Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6.8,5.4H17.2L17,7.4H8.6L8.85,10.1H16.75L16.15,17L12,18.3L7.85,17L7.55,13.7H9.65L9.8,15.4L12,16L14.2,15.4L14.45,12.1H7.4z" />
+
+    <!-- Top Highlight Edge for Glassy Effect -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.1"
+        android:pathData="M3,2L21,2 20.8,3 3.2,3z" />
+
+</vector>

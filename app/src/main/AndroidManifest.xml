@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <!-- Sensitive: Required for file management features across all storage -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:ignore="ScopedStorage" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+
+    <!-- Sensitive: Required for Captain Tools features -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" tools:ignore="QueryAllPackagesPermission" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" tools:node="remove" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".ZApp"
+        android:allowBackup="false"
+        tools:replace="android:allowBackup"
+        android:largeHeap="true"
+        android:hardwareAccelerated="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Z">
+
+        <!-- Smart Dispatcher for All External Files -->
+        <activity
+            android:name="io.captain.tools.ui.common.DeepLinkDispatcherActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Z.Translucent">
+
+            <!-- APK, ZIP, Archives & General Files -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="application/vnd.android.package-archive" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/x-zip-compressed" />
+                <data android:mimeType="application/x-7z-compressed" />
+                <data android:mimeType="application/x-rar-compressed" />
+                <data android:mimeType="application/x-tar" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/vnd.apkm" />
+                <data android:mimeType="application/x-xapk" />
+                <data android:mimeType="application/x-apks" />
+            </intent-filter>
+
+            <!-- Extension-based Filter (For browsers and file managers with generic MIME types) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:host="*" />
+                <data android:pathPattern=".*\\.xapk" />
+                <data android:pathPattern=".*\\.apks" />
+                <data android:pathPattern=".*\\.7z" />
+                <data android:pathPattern=".*\\.zip" />
+                <data android:pathPattern=".*\\.rar" />
+                <data android:pathPattern=".*\\.zapk" />
+                <data android:pathPattern=".*\\.apkm" />
+            </intent-filter>
+
+            <!-- Text & Code Files -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="text/markdown" />
+                <data android:mimeType="text/x-python" />
+                <data android:mimeType="text/x-java-source" />
+                <data android:mimeType="text/x-c++src" />
+                <data android:mimeType="text/x-csrc" />
+                <data android:mimeType="text/x-sh" />
+                <data android:mimeType="application/x-javascript" />
+                <data android:mimeType="application/json" />
+                <data android:mimeType="application/xml" />
+                <data android:mimeType="text/xml" />
+            </intent-filter>
+
+            <!-- PDF Files -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="application/pdf" />
+            </intent-filter>
+
+            <!-- Global Share Receiver -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+
+            <!-- Multi-file Share (Split APKs / Modder) -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/vnd.android.package-archive" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/vnd.apkm" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+
+        </activity>
+
+        <activity
+            android:name="io.captain.tools.ui.main.MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Z.Splash"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity>
+
+        <activity android:name="io.captain.tools.ui.apps.AppsActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.apps.details.AppDetailsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.apps.details.AppOpsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity android:name="io.captain.tools.ui.apps.details.SsaidActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity android:name="io.captain.tools.ui.apps.usage.AppUsageActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.DebloaterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.apps.details.ManifestViewerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.editor.TextEditorActivityV2"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.common.ExplorerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.editor.MarkdownPreviewActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.editor.XmlEditorActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.editor.ArscEditorActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity android:name="io.captain.tools.ui.editor.AIAnalysisActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.editor.ManifestEditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.editor.ManifestQuickEditActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfOrganizeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfPageNumbersActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.common.KeyManagementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.common.CrashActivity"
+            android:process=":crash_process"
+            android:theme="@style/Theme.Z" />
+        <activity android:name="io.captain.tools.ui.common.ImageViewerActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.common.VideoViewerActivity"
+            android:theme="@style/Theme.Z.VideoReels"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize"
+            android:supportsPictureInPicture="true"
+            android:hardwareAccelerated="true"
+            android:launchMode="singleTop" />
+        <activity android:name="io.captain.tools.ui.common.AudioPlayerActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.common.PdfViewerActivity"
+            android:theme="@style/Theme.Z"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.common.SettingsActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity android:name="io.captain.tools.ui.common.CustomizationActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.device.DeviceInfoActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+
+        <activity android:name="io.captain.tools.ui.tools.ToolsActivity"
+            android:theme="@style/Theme.Z"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.cleaner.JunkCleanerActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.cleaner.JunkDetailActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.cleaner.StudioCleanerActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.cleaner.StudioDetailActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfCreatorActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfToolsActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.ImageToPdfActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfMergeActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfSplitActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfLockActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfUnlockActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfToJpgActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfRotateActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfCompressActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfWatermarkActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfSignActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.PdfExtractActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.tools.ImagePickerActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+
+        <activity android:name="io.captain.tools.ui.tools.CropActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity android:name="io.captain.tools.ui.tools.TrashActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity android:name="io.captain.tools.ui.vault.VaultActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.vault.VaultSetupActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.vault.VaultLoginActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.studio.StudioActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.main.DocumentsActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.main.ApkActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.main.AudioActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.main.ArchiveActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.main.LargeFilesActivity"
+            android:theme="@style/Theme.Z"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name="io.captain.tools.ui.main.QuickExplorerActivity"
+            android:theme="@style/Theme.Z"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <activity
+            android:name="io.captain.tools.ui.merger.ApkMergerActivity"
+            android:label="Captain Modder"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|uiMode|keyboard|keyboardHidden" />
+
+        <activity
+            android:name="io.captain.tools.ui.dex.DexEliteEditorActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:theme="@style/Theme.Z"
+            android:windowSoftInputMode="adjustResize" />
+
+        <service
+            android:name="io.captain.tools.core.system.WorkerService"
+            android:process=":worker"
+            android:enabled="true"
+            android:exported="false" />
+
+        <service
+            android:name="io.captain.tools.core.system.FileTransferService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:multiprocess="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+
+
+
+        <receiver
+            android:name="io.captain.tools.core.system.InstallReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="io.captain.tools.ACTION_INSTALL_COMMIT" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="io.captain.tools.core.video.SleepModeService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+
+
+        <activity
+            android:name=".ui.common.IntegrityErrorActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.NoActionBar" />
+    </application>
+
+</manifest>

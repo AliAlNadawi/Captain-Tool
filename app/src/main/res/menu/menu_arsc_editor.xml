@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- حفظ — دائماً ظاهر -->
+    <item
+        android:id="@+id/action_save"
+        android:title="@string/save"
+        android:icon="@drawable/ic_save"
+        app:showAsAction="always" />
+
+    <!-- Undo — ظاهر في الـ Toolbar -->
+    <item
+        android:id="@+id/action_undo"
+        android:title="@string/undo"
+        android:icon="@drawable/ic_undo"
+        android:enabled="false"
+        app:showAsAction="always" />
+
+    <!-- Redo — ظاهر في الـ Toolbar -->
+    <item
+        android:id="@+id/action_redo"
+        android:title="@string/redo"
+        android:icon="@drawable/ic_redo"
+        android:enabled="false"
+        app:showAsAction="always" />
+
+    <!-- خيارات إضافية في القائمة المنسدلة -->
+    <item
+        android:id="@+id/action_auto_translate"
+        android:title="@string/action_auto_translate"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_export_translation"
+        android:title="@string/action_export_translation"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_import_translation"
+        android:title="@string/action_import_translation"
+        app:showAsAction="never" />
+
+</menu>

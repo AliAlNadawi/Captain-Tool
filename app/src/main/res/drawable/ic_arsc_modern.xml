@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Background Square matching app style - Updated to Blue as requested -->
+    <path
+        android:fillColor="#0078D4"
+        android:pathData="M6,2h12a4,4 0,0 1,4 4v12a4,4 0,0 1,-4 4H6a4,4 0,0 1,-4 -4V6a4,4 0,0 1,4 -4z"/>
+
+    <!-- ARSC Text centered and scaled to stay within boundaries -->
+    <group
+        android:translateX="5.5"
+        android:translateY="9.5"
+        android:scaleX="0.65"
+        android:scaleY="0.8">
+
+        <!-- A -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M2,0 L1,0 C0.45,0 0,0.45 0,1 L0,6 L1.5,6 L1.5,4 L2.5,4 L2.5,6 L4,6 L4,1 C4,0.45 3.55,0 3,0 L2,0 Z M1.5,1.5 L2.5,1.5 L2.5,2.5 L1.5,2.5 L1.5,1.5 Z"/>
+
+        <!-- R -->
+        <group android:translateX="5">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M0,0 L3,0 C3.55,0 4,0.45 4,1 L4,3 C4,3.55 3.55,4 3,4 L4,6 L2.5,6 L1.5,4 L1.5,6 L0,6 L0,0 Z M1.5,1.5 L1.5,2.5 L2.5,2.5 L2.5,1.5 L1.5,1.5 Z"/>
+        </group>
+
+        <!-- S -->
+        <group android:translateX="10">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M1,0 L3,0 C3.55,0 4,0.45 4,1 L4,2 L1.5,2 L1.5,2.5 L4,2.5 L4,5 C4,5.55 3.55,6 3,6 L1,6 C0.45,6 0,5.55 0,5 L0,4 L2.5,4 L2.5,3.5 L0,3.5 L0,1 C0,0.45 0.45,0 1,0 Z"/>
+        </group>
+
+        <!-- C -->
+        <group android:translateX="15">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M1,0 L3,0 C3.55,0 4,0.45 4,1 L4,2 L2.5,2 L2.5,1.5 L1.5,1.5 L1.5,4.5 L2.5,4.5 L2.5,4 L4,4 L4,5 C4,5.55 3.55,6 3,6 L1,6 C0.45,6 0,5.55 0,5 L0,1 C0,0.45 0.45,0 1,0 Z"/>
+        </group>
+    </group>
+
+</vector>

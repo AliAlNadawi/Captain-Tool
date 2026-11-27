@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:layoutDirection="ltr"
+    tools:context="io.captain.tools.ui.main.MainActivity">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/background"
+        android:layoutDirection="ltr">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/appBarLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/bar_background"
+            app:elevation="0dp">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@color/bar_background"
+                app:contentInsetStart="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="12dp">
+
+                    <ImageView
+                        android:id="@+id/btnNavMenu"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:padding="8dp"
+                        android:src="@android:drawable/ic_menu_sort_by_size"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        app:tint="?attr/colorOnSurface" />
+
+                    <!-- Main Container for Path and Action Icons -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="8dp">
+
+                        <!-- Path & Details Info -->
+                        <LinearLayout
+                            android:id="@+id/pathInfoContainer"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:id="@+id/tvPathLeft"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="start"
+                                android:singleLine="true"
+                                android:text="/storage/emulated/0"
+                                android:textColor="?attr/colorOnSurface"
+                                android:textSize="15sp"
+                                android:textStyle="bold"
+                                android:textDirection="ltr" />
+
+                            <TextView
+                                android:id="@+id/tvDetails"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="#9E9E9E"
+                                android:textSize="11sp"
+                                tools:text="Folder: 0  File: 0" />
+                        </LinearLayout>
+
+                        <!-- Action Icons on the Right -->
+
+
+                        <ImageView
+                            android:id="@+id/btnSearch"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="2dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:padding="8dp"
+                            android:src="@drawable/ic_search"
+                            app:tint="?attr/colorOnSurfaceVariant" />
+
+                        <ImageView
+                            android:id="@+id/ivPathDropdown"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="2dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:padding="8dp"
+                            android:src="@drawable/ic_more_elegant"
+                            app:tint="?attr/colorOnSurfaceVariant" />
+
+                        <ImageView
+                            android:id="@+id/btnCloseSearch"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_marginStart="4dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:padding="6dp"
+                            android:src="@drawable/ic_close_small"
+                            android:visibility="gone"
+                            app:tint="#F44336" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </com.google.android.material.appbar.MaterialToolbar>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:background="#333333" />
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+            <!-- Content Area -->
+            <FrameLayout
+                android:id="@+id/contentContainer"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <!-- Dual Pane Layout (Default) -->
+                <LinearLayout
+                    android:id="@+id/layoutDualPane"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:visibility="visible">
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1">
+                        <androidx.fragment.app.FragmentContainerView
+                            android:id="@+id/containerLeft"
+                            android:name="io.captain.tools.ui.main.FileFragment"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            tools:layout="@layout/fragment_file_pane" />
+
+                        <View
+                            android:id="@+id/indicatorActiveLeft"
+                            android:layout_width="match_parent"
+                            android:layout_height="2dp"
+                            android:layout_gravity="top"
+                            android:background="#00BCD4"
+                            android:visibility="visible" />
+
+                        <View
+                            android:id="@+id/overlayInactiveLeft"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="#30000000"
+                            android:clickable="false"
+                            android:focusable="false"
+                            android:visibility="gone" />
+                    </FrameLayout>
+
+                    <View
+                        android:id="@+id/dividerLine"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="#333333" />
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1">
+                        <androidx.fragment.app.FragmentContainerView
+                            android:id="@+id/containerRight"
+                            android:name="io.captain.tools.ui.main.FileFragment"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            tools:layout="@layout/fragment_file_pane" />
+
+                        <View
+                            android:id="@+id/indicatorActiveRight"
+                            android:layout_width="match_parent"
+                            android:layout_height="2dp"
+                            android:layout_gravity="top"
+                            android:background="#00BCD4"
+                            android:visibility="gone" />
+
+                        <View
+                            android:id="@+id/overlayInactiveRight"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="#30000000"
+                            android:clickable="false"
+                            android:focusable="false"
+                            android:visibility="visible" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <!-- Single Pane Layout (ViewPager2) -->
+                <androidx.viewpager2.widget.ViewPager2
+                    android:id="@+id/viewPagerMain"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:visibility="gone" />
+
+                <!-- Navigation Indicator for Single Pane -->
+                <include
+                    android:id="@+id/paneIndicator"
+                    layout="@layout/layout_pane_indicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:layout_marginBottom="80dp"
+                    android:visibility="gone" />
+
+                <!-- Cinematic Permission Overlay -->
+                <include
+                    android:id="@+id/permissionOverlayLayout"
+                    layout="@layout/layout_permission_overlay"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:visibility="gone" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/loadingProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:indeterminate="true"
+                    android:visibility="gone"
+                    app:indicatorColor="@color/colorAccent"
+                    app:trackColor="@color/background"
+                    app:trackThickness="2dp" />
+
+            </FrameLayout>
+        </FrameLayout>
+
+        <com.google.android.material.bottomappbar.BottomAppBar
+            android:id="@+id/bottomAppBar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom"
+            android:backgroundTint="@color/black"
+            app:contentInsetStart="0dp"
+            app:contentInsetEnd="0dp"
+            android:padding="0dp"
+            app:hideOnScroll="true">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <!-- Filter Field (Overlay mode to keep bar height fixed) -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilBottomFilter"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="4dp"
+                    android:layout_marginVertical="4dp"
+                    android:visibility="gone"
+                    app:boxBackgroundColor="#2C2C2E"
+                    app:boxCornerRadiusBottomEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="0dp"
+                    app:hintEnabled="false"
+                    app:startIconDrawable="@drawable/ic_search"
+                    app:startIconTint="#80D8FF"
+                    app:endIconMode="clear_text"
+                    app:endIconTint="#999999">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etBottomFilter"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:hint="@string/filter_hint"
+                        android:inputType="text"
+                        android:paddingVertical="0dp"
+                        android:gravity="center_vertical"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#555555"
+                        android:textSize="14sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <LinearLayout
+                    android:id="@+id/bottomActionLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false"
+                    android:gravity="center_vertical">
+
+                    <FrameLayout
+                        android:id="@+id/btnBottomAdd"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="?attr/selectableItemBackgroundBorderless">
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_add"
+                            app:tint="?attr/colorOnSurface" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:id="@+id/btnQuickReels"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="?attr/selectableItemBackgroundBorderless">
+                        <ImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_reels"
+                            app:tint="?attr/colorOnSurface" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:id="@+id/btnBottomFilter"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="?attr/selectableItemBackgroundBorderless">
+                        <ImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_filter"
+                            app:tint="?attr/colorOnSurface" />
+                    </FrameLayout>
+
+                </LinearLayout>
+            </RelativeLayout>
+        </com.google.android.material.bottomappbar.BottomAppBar>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="false"
+        android:background="?attr/colorSurface">
+
+        <include
+            android:id="@+id/navDrawerLayout"
+            layout="@layout/nav_drawer_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </com.google.android.material.navigation.NavigationView>
+
+</androidx.drawerlayout.widget.DrawerLayout>

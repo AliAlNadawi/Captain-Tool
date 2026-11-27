@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text Appearances -->
+    <style name="TextAppearance.AppTheme.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextAppearance.AppTheme.BodyMedium.Secondary" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.AppTheme.BodySmall" parent="TextAppearance.Material3.BodySmall"/>
+
+    <!-- Base Shapes -->
+    <style name="ShapeAppearance.AppTheme.None" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.AppTheme.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.AppTheme.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="ShapeAppearance.AppTheme.LargeComponent" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="ShapeAppearance.AppTheme.MediumComponent.RoundedTop" parent="ShapeAppearance.AppTheme.MediumComponent">
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.AppTheme.LeftRounded" parent="ShapeAppearance.AppTheme.MediumComponent">
+        <item name="cornerSizeTopRight">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.AppTheme.RightRounded" parent="ShapeAppearance.AppTheme.MediumComponent">
+        <item name="cornerSizeTopLeft">0dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.AppTheme.MediumComponent.DiagonallyRounded" parent="ShapeAppearance.AppTheme.MediumComponent">
+        <item name="cornerSizeTopLeft">12dp</item>
+        <item name="cornerSizeBottomRight">12dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+    </style>
+
+    <!-- Card Styles -->
+    <style name="Widget.AppTheme.CardView.ListItem" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLow</item>
+        <item name="cardElevation">0dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.AppTheme.MediumComponent</item>
+    </style>
+
+    <style name="Widget.AppTheme.CardView.ListItem.Outlined" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLow</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.AppTheme.MediumComponent</item>
+    </style>
+
+    <style name="Widget.AppTheme.CardView.Outlined.DiagonallyRounded" parent="Widget.Material3.CardView.Outlined">
+        <item name="shapeAppearance">@style/ShapeAppearance.AppTheme.MediumComponent.DiagonallyRounded</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Widget.AppTheme.Button.OutlinedButton" parent="Widget.Material3.Button.OutlinedButton"/>
+
+    <style name="Widget.AppTheme.Button.OutlinedButton.Dense" parent="Widget.AppTheme.Button.OutlinedButton">
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+        <item name="android:minHeight">32dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.AppTheme.Button.TextButton" parent="Widget.Material3.Button.TextButton" />
+
+    <style name="Widget.AppTheme.Button.TextIconButton" parent="Widget.AppTheme.Button.TextButton">
+        <item name="android:minWidth">120dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textAppearance">?android:attr/textAppearanceListItem</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textSize">14sp</item>
+        <item name="iconGravity">textTop</item>
+        <item name="iconSize">30dp</item>
+        <item name="iconTint">?attr/colorOnSurfaceVariant</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.AppTheme.None</item>
+    </style>
+
+    <style name="Widget.AppTheme.Button.IconButton" parent="Widget.Material3.Button.IconButton">
+        <item name="iconGravity">textStart</item>
+    </style>
+
+    <!-- Chip Styles -->
+    <style name="Widget.AppTheme.Chip.Assist.Elevated" parent="Widget.Material3.Chip.Assist.Elevated">
+        <item name="chipMinHeight">24dp</item>
+        <item name="chipMinTouchTargetSize">24dp</item>
+        <item name="chipIconSize">18dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.AppTheme.BodySmall</item>
+    </style>
+
+    <style name="Widget.AppTheme.Chip.Assist.Elevated.Padded" parent="Widget.AppTheme.Chip.Assist.Elevated">
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:layout_marginStart">4dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+    </style>
+
+    <!-- Progress Indicator -->
+    <style name="Widget.AppTheme.LinearProgressIndicator" parent="Widget.Material3.LinearProgressIndicator" />
+
+</resources>

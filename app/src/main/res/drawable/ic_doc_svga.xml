@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Background Square: Pink with a light pink border -->
+    <path
+        android:fillColor="#D81B60"
+        android:strokeColor="#F48FB1"
+        android:strokeWidth="0.8"
+        android:pathData="M6,2h12a4,4 0,0 1,4 4v12a4,4 0,0 1,-4 4H6a4,4 0,0 1,-4 -4V6a4,4 0,0 1,4 -4z"/>
+
+    <!-- SVGA Text perfectly centered with mathematical precision -->
+    <!-- Total width of letters (4+4.5+4.5+4.5) = 17.5. At 0.7 scale = 12.25.
+         Center X: (24 - 12.25) / 2 = 5.875
+         Height 6. At 0.8 scale = 4.8.
+         Center Y: (24 - 4.8) / 2 = 9.6 -->
+    <group
+        android:translateX="5.875"
+        android:translateY="9.6"
+        android:scaleX="0.7"
+        android:scaleY="0.8">
+
+        <!-- S (Width 4) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeColor="#000000"
+            android:strokeWidth="0.2"
+            android:pathData="M1,0 L3,0 C3.5,0 4,0.5 4,1 L4,2 L1.5,2 L1.5,2.5 L4,2.5 L4,5 C4,5.5 3.5,6 3,6 L1,6 C0.5,6 0,5.5 0,5 L0,4 L2.5,4 L2.5,3.5 L0,3.5 L0,1 C0,0.5 0.5,0 1,0 Z"/>
+
+        <!-- V (Width 4, gap 0.5) -->
+        <group android:translateX="4.5">
+            <path
+                android:fillColor="#FFFFFF"
+                android:strokeColor="#000000"
+                android:strokeWidth="0.2"
+                android:pathData="M0,0 L1.5,0 L2,4 L2.5,0 L4,0 L2.5,6 L1.5,6 L0,0 Z"/>
+        </group>
+
+        <!-- G (Width 4, gap 0.5) -->
+        <group android:translateX="9">
+            <path
+                android:fillColor="#FFFFFF"
+                android:strokeColor="#000000"
+                android:strokeWidth="0.2"
+                android:pathData="M1,0 L3,0 C3.5,0 4,0.5 4,1 L4,2 L2.5,2 L2.5,1.5 L1.5,1.5 L1.5,4.5 L2.5,4.5 L2.5,3.5 L4,3.5 L4,5 C4,5.5 3.5,6 3,6 L1,6 C0.5,6 0,5.5 0,5 L0,1 C0,0.5 0.5,0 1,0 Z"/>
+        </group>
+
+        <!-- A (Width 4, gap 0.5) -->
+        <group android:translateX="13.5">
+            <path
+                android:fillColor="#FFFFFF"
+                android:strokeColor="#000000"
+                android:strokeWidth="0.2"
+                android:pathData="M2,0 L1,0 C0.5,0 0,0.5 0,1 L0,6 L1.5,6 L1.5,4 L2.5,4 L2.5,6 L4,6 L4,1 C4,0.5 3.5,0 3,0 L2,0 Z M1.5,1.5 L2.5,1.5 L2.5,2.5 L1.5,2.5 L1.5,1.5 Z"/>
+        </group>
+    </group>
+
+</vector>

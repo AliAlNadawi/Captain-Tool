@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="merger_black">#FF000000</color>
+    <color name="merger_white">#FFFFFFFF</color>
+    <color name="merger_colorPrimary">#3F51B5</color>
+    <color name="merger_colorAccent">#3F51B5</color>
+    <color name="merger_textColorPrimary">#FFFFFF</color>
+    <color name="merger_textColorSecondary">#FFFFFF</color>
+    <color name="merger_colorHeader">@color/merger_colorPrimary</color>
+    <color name="merger_main_500">@color/merger_colorPrimary</color>
+    <color name="merger_secondary_600">@color/merger_colorPrimary</color>
+    <color name="merger_main_dark_800">@color/merger_colorPrimary</color>
+</resources>

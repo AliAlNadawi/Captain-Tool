@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_internal_storage"
+            android:icon="@drawable/ic_storage"
+            android:title="@string/storage" />
+        <item
+            android:id="@+id/nav_quick_explorer"
+            android:icon="@drawable/ic_quick_explorer"
+            android:title="@string/quick_explorer" />
+
+        <item
+            android:id="@+id/nav_downloads"
+            android:icon="@drawable/ic_download"
+            android:title="@string/downloads" />
+        <item
+            android:id="@+id/nav_tools_hub"
+            android:icon="@drawable/ic_hammer"
+            android:title="@string/tools_hub" />
+        <item
+            android:id="@+id/nav_trash_bin"
+            android:icon="@drawable/ic_trash_bin"
+            android:title="@string/trash_bin" />
+        <item
+            android:id="@+id/nav_secure_vault"
+            android:icon="@drawable/ic_lock"
+            android:title="@string/nav_secure_vault" />
+        <item
+            android:id="@+id/nav_studio"
+            android:icon="@drawable/ic_nav_studio"
+            android:title="@string/nav_studio" />
+    </group>
+
+    <item android:title="@string/tools">
+        <menu>
+
+            <item
+                android:id="@+id/nav_extract_apk"
+                android:icon="@drawable/ic_apk"
+                android:title="@string/system_apps_extract" />
+            <item
+                android:id="@+id/nav_device_info"
+                android:icon="@drawable/ic_device"
+                android:title="@string/nav_device_info" />
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/settings" />
+        </menu>
+    </item>
+
+
+    <item android:id="@+id/menu_bookmarks" android:title="@string/bookmarks">
+        <menu>
+            <!-- ستضاف العلامات المرجعية هنا برمجياً -->
+        </menu>
+    </item>
+
+</menu>
