@@ -394,21 +394,9 @@ class MainActivity : BaseActivity(), FileFragment.OnPaneInteractionListener, Fil
 
     private fun checkPrivacyPolicy(savedInstanceState: Bundle?) {
         val prefs = getSharedPreferences("app_prefs", MODE_PRIVATE)
-        if (!prefs.getBoolean("policy_accepted", false)) {
-            showPrivacyPolicyDialog(
-                onAccepted = {
-                    prefs.edit().putBoolean("policy_accepted", true).apply()
-                    initializeAfterPolicy(savedInstanceState)
-                    checkForUpdates()
-                },
-                onExit = {
-                    finish()
-                }
-            )
-        } else {
-            initializeAfterPolicy(savedInstanceState)
-            checkForUpdates()
-        }
+        prefs.edit().putBoolean("policy_accepted", true).apply()
+        initializeAfterPolicy(savedInstanceState)
+        checkForUpdates()
     }
 
     private fun setupUI() {
