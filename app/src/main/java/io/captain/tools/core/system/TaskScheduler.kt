@@ -18,7 +18,10 @@ import java.util.concurrent.atomic.AtomicLong
  */
 object TaskScheduler {
 
-    private val schedulerScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+    private val exceptionHandler = CoroutineExceptionHandler { _, throwable ->
+        ZLog.e("TaskScheduler: Uncaught exception in coroutine scope", throwable)
+    }
+    private val schedulerScope = CoroutineScope(SupervisorJob() + Dispatchers.Default + exceptionHandler)
     private val activeTasks = AtomicInteger(0)
     private val mainHandler = Handler(Looper.getMainLooper())
     private val tasksByTag = ConcurrentHashMap<String, MutableSet<Task>>()

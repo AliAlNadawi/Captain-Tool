@@ -141,7 +141,11 @@ class FileTransferService : Service() {
             ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC
         } else 0
 
-        ServiceCompat.startForeground(this, NOTIFICATION_ID, notification, foregroundType)
+        try {
+            ServiceCompat.startForeground(this, NOTIFICATION_ID, notification, foregroundType)
+        } catch (e: Exception) {
+            ZLog.e("Failed to start foreground service: ${e.message}", e)
+        }
     }
 
     fun updateProgressNotification(info: FileTransferEngine.ProgressInfo) {

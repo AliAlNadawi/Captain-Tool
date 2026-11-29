@@ -263,7 +263,7 @@
 
         <activity android:name="io.captain.tools.ui.tools.ToolsActivity"
             android:theme="@style/Theme.Z"
-            android:exported="true"
+            android:exported="false"
             android:configChanges="orientation|screenSize|keyboardHidden" />
         <activity android:name="io.captain.tools.ui.tools.cleaner.JunkCleanerActivity"
             android:theme="@style/Theme.Z"
@@ -358,7 +358,7 @@
             android:configChanges="orientation|screenSize|keyboardHidden" />
         <activity android:name="io.captain.tools.ui.main.QuickExplorerActivity"
             android:theme="@style/Theme.Z"
-            android:exported="true"
+            android:exported="false"
             android:configChanges="orientation|screenSize|keyboardHidden" />
 
         <activity

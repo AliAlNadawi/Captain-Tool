@@ -470,8 +470,14 @@ object ArchiveEngine {
             if (zip.isEncrypted && password != null) zip.setPassword(password.toCharArray())
             val totalSize = archiveFile.length() 
             var processedBytes = 0L
+            val destCanonical = destDir.canonicalPath
             zip.fileHeaders.forEach { header ->
-                val destFile = File(destDir, header.fileName)
+                val sanitizedName = header.fileName.replace("\\", "/")
+                val destFile = File(destDir, sanitizedName)
+                if (!destFile.canonicalPath.startsWith(destCanonical)) {
+                    Log.w(TAG, "Zip Slip attack detected in entry: ${header.fileName}, skipping")
+                    return@forEach
+                }
                 if (header.isDirectory) destFile.mkdirs()
                 else {
                     destFile.parentFile?.mkdirs()
@@ -486,6 +492,7 @@ object ArchiveEngine {
     private fun extract7zJavaFallback(archiveFile: File, destDir: File, password: String?, listener: ProgressListener?) {
         val builder = SevenZFile.Builder().setFile(archiveFile)
         if (!password.isNullOrEmpty()) builder.setPassword(password)
+        val destCanonical = destDir.canonicalPath
         builder.get().use { sevenZFile ->
             val totalSize = archiveFile.length()
             var processedBytes = 0L
@@ -493,6 +500,11 @@ object ArchiveEngine {
             while (entry != null) {
                 val entryName = entry.name.replace("\\", "/")
                 val curFile = File(destDir, entryName)
+                if (!curFile.canonicalPath.startsWith(destCanonical)) {
+                    Log.w(TAG, "Zip Slip attack detected in entry: $entryName, skipping")
+                    entry = sevenZFile.nextEntry
+                    continue
+                }
                 if (entry.isDirectory) {
                     if (curFile.exists() && !curFile.isDirectory) curFile.delete()
                     curFile.mkdirs()
@@ -550,12 +562,18 @@ object ArchiveEngine {
     }
 
     private fun extractStream(ais: ArchiveInputStream<out ArchiveEntry>, totalSize: Long, destDir: File, listener: ProgressListener?) {
+        val destCanonical = destDir.canonicalPath
         ais.use { stream ->
             var processedBytes = 0L
             var entry = stream.nextEntry
             while (entry != null) {
                 val entryName = entry.name.replace("\\", "/")
                 val curFile = File(destDir, entryName)
+                if (!curFile.canonicalPath.startsWith(destCanonical)) {
+                    Log.w(TAG, "Zip Slip attack detected in entry: $entryName, skipping")
+                    entry = stream.nextEntry
+                    continue
+                }
                 if (entry.isDirectory) {
                     if (curFile.exists() && !curFile.isDirectory) curFile.delete()
                     curFile.mkdirs()

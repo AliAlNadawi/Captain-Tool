@@ -96,14 +96,15 @@ class FilePaneViewModel @Inject constructor(
     private var zipTreeCache: ZipTree? = null
 
     /**
-     * PRO-FIX: Invalidate in-memory cache to force reload after internal modifications.
+     * PRO-FIX: Invalidate in-memory and disk persistent cache to force reload after internal modifications.
      */
     fun invalidateZipCache(archivePath: String) {
+        ZLog.d("CACHE: Invalidating in-memory & persistent ZIP cache for $archivePath")
         if (zipCache?.path == archivePath) {
-            ZLog.d("CACHE: Invalidating in-memory ZIP cache for $archivePath")
             zipCache = null
             zipTreeCache = null
         }
+        ArchiveCacheManager.removeEntry(getApplication(), archivePath)
     }
 
 
@@ -430,7 +431,7 @@ class FilePaneViewModel @Inject constructor(
         val addedDirs = HashSet<String>()
         
         for (header in headers) {
-            val fileName = header.fileName
+            val fileName = header.fileName.replace('\\', '/')
             val isDir = header.isDirectory
             
             val parts = fileName.trim('/').split('/')

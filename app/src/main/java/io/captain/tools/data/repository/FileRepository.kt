@@ -91,6 +91,7 @@ class FileRepository @Inject constructor(@ApplicationContext private val context
                             TaskScheduler.runOnMain { callback.onProgress(progress, total.toLong(), "Batch") }
                         }
                     }
+                    io.captain.tools.core.archive.ArchiveCacheManager.removeEntry(context, zipPath)
                     currentCount += entries.size
                 }
 

@@ -422,6 +422,7 @@ class FileOperationManager(private val context: Context, private val repository:
                     }
 
                     TaskScheduler.runOnMain {
+                        pane.getViewModel().invalidateZipCache(zipFile.absolutePath)
                         pane.refresh()
                         operationHost?.markApkAsModified(zipFile.absolutePath)
                     }
@@ -485,6 +486,7 @@ class FileOperationManager(private val context: Context, private val repository:
                     val content = if (isDirectory) ByteArray(0) else "".toByteArray()
                     ArchiveEngine.updateEntry(zipFile, entryName, content, password)
                     TaskScheduler.runOnMain {
+                        pane.getViewModel().invalidateZipCache(zipFile.absolutePath)
                         pane.refresh()
                         checkAndShowSignPrompt(zipFile, pane)
                     }
@@ -724,6 +726,7 @@ class FileOperationManager(private val context: Context, private val repository:
                 try {
                     ArchiveEngine.addFilesToArchive(zipFile, filesToAdd, targetZipPath, password)
                     TaskScheduler.runOnMain {
+                        targetPane.getViewModel().invalidateZipCache(zipFile.absolutePath)
                         targetPane.refresh()
                         operationHost?.markApkAsModified(zipFile.absolutePath)
                     }

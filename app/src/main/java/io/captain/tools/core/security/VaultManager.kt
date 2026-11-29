@@ -270,22 +270,41 @@ class VaultManager(private val context: Context) {
 
     /**
      * Gets all items currently in the vault.
+     * Auto-migrates legacy plaintext index files to encrypted storage if found.
      */
     fun getVaultItems(): List<VaultItem> {
         val items = mutableListOf<VaultItem>()
         try {
             if (!indexFile.exists()) return items
 
-            val secureFile = EncryptedFile.Builder(
-                context,
-                indexFile,
-                masterKey,
-                EncryptedFile.FileEncryptionScheme.AES256_GCM_HKDF_4KB
-            ).build()
+            var jsonContent: String? = null
+            var isLegacyPlaintext = false
 
-            val content = secureFile.openFileInput().use { it.bufferedReader().readText() }
-            val jsonArray = JSONArray(content)
+            try {
+                val secureFile = EncryptedFile.Builder(
+                    context,
+                    indexFile,
+                    masterKey,
+                    EncryptedFile.FileEncryptionScheme.AES256_GCM_HKDF_4KB
+                ).build()
+                jsonContent = secureFile.openFileInput().use { it.bufferedReader().readText() }
+            } catch (e: Exception) {
+                // Fallback: Check if file is legacy plaintext JSON and migrate
+                try {
+                    val rawText = indexFile.readText().trim()
+                    if (rawText.startsWith("[")) {
+                        jsonContent = rawText
+                        isLegacyPlaintext = true
+                        ZLog.i("VaultManager: Migrating legacy plaintext vault index to AES-256 GCM...")
+                    }
+                } catch (ignored: Exception) {}
+                if (jsonContent == null) {
+                    ZLog.e("VaultManager: Failed to read index with encryption", e)
+                    return items
+                }
+            }
 
+            val jsonArray = JSONArray(jsonContent)
             for (i in 0 until jsonArray.length()) {
                 val obj = jsonArray.getJSONObject(i)
                 items.add(
@@ -301,8 +320,14 @@ class VaultManager(private val context: Context) {
                     )
                 )
             }
+
+            // Auto-migrate legacy plaintext index to encrypted storage
+            if (isLegacyPlaintext && items.isNotEmpty()) {
+                saveIndex(items)
+                ZLog.i("VaultManager: Legacy vault index successfully migrated and encrypted.")
+            }
         } catch (e: Exception) {
-            ZLog.e("VaultManager: Failed to read index", e)
+            ZLog.e("VaultManager: Failed to parse index items", e)
         }
         return items
     }

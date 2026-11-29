@@ -40,8 +40,8 @@ android {
         applicationId = "io.captain.tools"
         minSdk = 24
         targetSdk = 35
-        versionCode = 8
-        versionName = "2.5.1"
+        versionCode = 9
+        versionName = "2.5.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         
@@ -150,13 +150,19 @@ dependencies {
     implementation("org.apache.commons:commons-collections4:4.4")
     implementation(libs.apksig)
     implementation(libs.dexlib2)
-    implementation(libs.baksmali)
-    implementation(libs.smali)
+    implementation(libs.smali) {
+        exclude(group = "org.smali", module = "baksmali")
+        exclude(group = "com.android.tools.smali", module = "smali-baksmali")
+    }
     implementation(libs.jadx.core) {
         exclude(group = "com.google.protobuf", module = "protobuf-java")
+        exclude(group = "org.smali", module = "baksmali")
+        exclude(group = "com.android.tools.smali", module = "smali-baksmali")
     }
     implementation(libs.jadx.dex.input) {
         exclude(group = "com.google.protobuf", module = "protobuf-java")
+        exclude(group = "org.smali", module = "baksmali")
+        exclude(group = "com.android.tools.smali", module = "smali-baksmali")
     }
     implementation(libs.jcommander)
     implementation("com.github.luben:zstd-jni:${libs.versions.zstd.jni.get()}@aar")
