@@ -38,10 +38,6 @@ public class SettingsActivity extends BaseActivity {
             settingsManager.setHideBottomBarEnabled(isChecked);
         });
 
-        MaterialSwitch switchDataCollection = findViewById(R.id.switchDataCollection);
-        switchDataCollection.setChecked(false);
-        switchDataCollection.setEnabled(false);
-
         findViewById(R.id.btnCustomization).setOnClickListener(v -> {
             startActivity(new Intent(this, CustomizationActivity.class));
         });
