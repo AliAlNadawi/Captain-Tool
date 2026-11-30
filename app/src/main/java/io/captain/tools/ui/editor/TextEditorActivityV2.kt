@@ -40,6 +40,7 @@ class TextEditorActivityV2 : AppCompatActivity() {
     
     private var pendingSaveContent: String? = null
     private var pendingSaveTabId: String? = null
+    private var pendingSaveFileName: String? = null
 
     private val explorerLauncher = registerForActivityResult(androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult()) { result ->
         if (result.resultCode == RESULT_OK) {
@@ -52,7 +53,8 @@ class TextEditorActivityV2 : AppCompatActivity() {
         if (result.resultCode == RESULT_OK) {
             val dirPath = result.data?.getStringExtra("selectedPath")
             if (dirPath != null && pendingSaveContent != null && pendingSaveTabId != null) {
-                performFinalSave(File(dirPath), pendingSaveTabId!!, pendingSaveContent!!)
+                val fileName = pendingSaveFileName ?: viewModel.getTab(pendingSaveTabId!!)?.title ?: "Untitled.txt"
+                performFinalSave(File(dirPath), pendingSaveTabId!!, pendingSaveContent!!, fileName)
             }
         }
     }
@@ -500,7 +502,7 @@ class TextEditorActivityV2 : AppCompatActivity() {
                 true
             }
             R.id.action_save_as -> {
-                saveCurrentTab() // Reuse same logic as it already acts as Save As
+                saveCurrentTabAs()
                 true
             }
             R.id.action_export_pdf -> {
@@ -639,9 +641,54 @@ class TextEditorActivityV2 : AppCompatActivity() {
         })
     }
 
-    private fun performFinalSave(directory: File, tabId: String, content: String) {
+    fun saveCurrentTabAs() {
+        val tabs = viewModel.openTabs.value
+        val currentIdx = binding.editorViewPager.currentItem
+        
+        if (currentIdx !in tabs.indices) {
+            Toast.makeText(this, "No active tab found", Toast.LENGTH_SHORT).show()
+            return
+        }
+        
+        val tab = tabs[currentIdx]
+        val content = viewModel.getContent(tab.id) ?: getActiveFragment()?.getEditor()?.text?.toString() ?: ""
+        showSaveAsDialog(tab, content)
+    }
+
+    private fun showSaveAsDialog(tab: EditorTabModel, content: String) {
+        val container = android.widget.FrameLayout(this)
+        val input = android.widget.EditText(this).apply {
+            hint = "File Name (e.g. script.smali, config.json)"
+            setText(tab.title)
+            setTextColor(android.graphics.Color.WHITE)
+            setHintTextColor(android.graphics.Color.GRAY)
+            val padding = (16 * resources.displayMetrics.density).toInt()
+            setPadding(padding, padding, padding, padding)
+        }
+        container.addView(input)
+
+        androidx.appcompat.app.AlertDialog.Builder(this, R.style.CustomAlertDialog)
+            .setTitle(R.string.save_as)
+            .setView(container)
+            .setPositiveButton(R.string.choose_button_label) { _, _ ->
+                val fileName = input.text.toString().ifEmpty { tab.title }
+                pendingSaveContent = content
+                pendingSaveTabId = tab.id
+                pendingSaveFileName = fileName
+
+                val intent = Intent(this, io.captain.tools.ui.common.ExplorerActivity::class.java).apply {
+                    putExtra(io.captain.tools.ui.common.ExplorerActivity.EXTRA_MODE, io.captain.tools.ui.common.ExplorerActivity.MODE_PICK_DIRECTORY)
+                }
+                directoryPickerLauncher.launch(intent)
+            }
+            .setNegativeButton(R.string.cancel, null)
+            .show()
+    }
+
+    private fun performFinalSave(directory: File, tabId: String, content: String, fileName: String? = null) {
         val tab = viewModel.getTab(tabId) ?: return
-        val targetFile = File(directory, tab.title)
+        val targetName = fileName ?: tab.title
+        val targetFile = File(directory, targetName)
         
         TaskScheduler.submit(object : TaskScheduler.Task("Save File", TaskScheduler.Priority.HIGH) {
             override fun onExecute() {
@@ -671,6 +718,7 @@ class TextEditorActivityV2 : AppCompatActivity() {
         Toast.makeText(this, R.string.save_success, Toast.LENGTH_SHORT).show()
         pendingSaveContent = null
         pendingSaveTabId = null
+        pendingSaveFileName = null
     }
 
     fun updateUIForTab(tab: EditorTabModel) {
